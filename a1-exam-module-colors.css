@@ -13,7 +13,7 @@
 .exam-page .hub-module-card[data-exam-module] .skill-icon {background:var(--module-pale);color:var(--module-dark)}
 .exam-page .hub-module-card[data-exam-module]:hover {border-color:var(--module-accent)}
 
-html[data-exam-module],html[data-exam-module] body {background:var(--module-bg)}
+html[data-exam-module],html[data-exam-module] body,html[data-exam-module] body.exam-page {background:var(--module-bg)}
 html[data-exam-module] :is(.site-header,.exam-header,.site-footer,.exam-footer) {border-color:var(--module-border)}
 html[data-exam-module] :is(.exam-choice,.hoeren-set-card) {
   background:linear-gradient(125deg,#fff,var(--module-pale));border-color:var(--module-border);color:var(--module-ink)
@@ -43,7 +43,7 @@ html[data-exam-module] .listening-mock :is(.hoeren-intro-heading,.hoeren-exam-ba
   background:linear-gradient(125deg,var(--module-dark),var(--module-accent));border-color:var(--module-accent);color:#fff
 }
 html[data-exam-module] .exam-hero :is(.eyebrow,p,.hero-mark span,.hero-mark small),
-html[data-exam-module] :is(.session-kicker,.session-subtitle,.oral-kicker,.oral-session p),
+html[data-exam-module] :is(.session-kicker,.session-subtitle,.oral-session .oral-kicker,.oral-session p),
 html[data-exam-module] .listening-mock :is(.hoeren-intro-heading .hoeren-eyebrow,.hoeren-intro-heading h1 span,.hoeren-intro-label,.hoeren-intro-summary,.hoeren-hero-stats small,.hoeren-exam-bar .hoeren-eyebrow,.hoeren-bar-right) {
   color:#f1eef8
 }
@@ -81,3 +81,8 @@ html[data-exam-module] .listening-mock #exam-progress-bar {background:var(--modu
 html[data-exam-module] .listening-mock .hoeren-option:has(input:checked) {background:var(--module-pale);border-color:var(--module-accent);box-shadow:inset 4px 0 0 var(--module-accent)}
 html[data-exam-module] :is(.oral-progress,.option input,.hoeren-option input) {accent-color:var(--module-accent)}
 @media print {html[data-exam-module],html[data-exam-module] body{background:#fff}}
+
+html[data-exam-module] .oral-results .oral-kicker {color:var(--module-ink)}
+html[data-exam-module] .listening-mock .hoeren-part-result strong {color:var(--module-ink)}
+html[data-exam-module] .exam-page.hoeren-preparations .hoeren-set-card:not(.is-active) :is(.hoeren-set-number,.hoeren-set-status) {background:var(--module-pale);color:var(--module-ink)}
+html[data-exam-module] .oral-info-theme .oral-theme {color:var(--module-ink)}
