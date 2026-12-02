@@ -78,6 +78,7 @@
   function begin(){
     if (running || submitted) return;
     running = true;
+    window.HalloExamExit?.start();
     content.hidden = false;
     $('#bottom-actions').hidden = false;
     $('.exam-hero').hidden = true;
@@ -146,7 +147,7 @@
     if(submitted)return;
     const count=Object.keys(examAnswers).length;
     if(!timedOut && count<15 && !window.confirm(`You answered ${count} of 15 questions. Submit and review now?`))return;
-    submitted=true;stopClock();
+    submitted=true;stopClock();window.HalloExamExit?.finish();
     const totals=[0,0,0], answered=[0,0,0];
     readingQuestions.forEach((q,i)=>{const part=Math.floor(i/5);if(Object.hasOwn(examAnswers,q.number)){answered[part]++;if(examAnswers[q.number]===q.answer)totals[part]++;}});
     document.querySelectorAll('input[type=radio]').forEach(input=>input.disabled=true);
@@ -194,7 +195,7 @@
     const counter=one('p',{class:'subtle',id:'word-counter'},'0 words · aim for about 30 words');second.append(counter);
     textarea.addEventListener('input',()=>{const count=textarea.value.trim()?textarea.value.trim().split(/\s+/).length:0;counter.textContent=`${count} words · aim for about 30 words`;});
     const actions=$('#bottom-actions');const button=one('button',{class:'primary'},'Review my writing →');button.addEventListener('click',()=>{
-      if(!running)begin();stopClock();
+      submitted=true;stopClock();window.HalloExamExit?.finish();
       const panel=$('#writing-review')||one('section',{class:'result-card',id:'writing-review'});panel.replaceChildren();
       panel.append(one('span',{class:'eyebrow'},'MODEL ANSWERS & SELF-REVIEW'),one('h2',{},'Check your Schreiben practice'));
       panel.append(one('p',{},'Teil 1 · Compare each entry with the situation. Alternative spellings may also be correct.'));
@@ -235,7 +236,7 @@
     data.requests.forEach(([topic,word,request,response,picture],i)=>third.append(speakingCard(i+1,topic,word,request,response,'request',picture)));
     const lockNote=one('p',{class:'exam-locked-note'},'Speak without looking at the examples. The sample questions and responses will unlock when you finish.');first.insertBefore(lockNote,intro);
     const actions=$('#bottom-actions');const btn=one('button',{class:'primary'},'Finish speaking · Self-review →');btn.addEventListener('click',()=>{
-      if(!running)begin();stopClock();
+      submitted=true;stopClock();window.HalloExamExit?.finish();
       content.querySelectorAll('details[data-locked]').forEach(detail=>{detail.hidden=false;});
       content.classList.add('review-unlocked');
       let panel=$('#speaking-review');if(!panel){panel=one('section',{class:'result-card',id:'speaking-review'});content.append(panel);}
