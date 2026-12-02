@@ -16,6 +16,8 @@
   <script src="a1-sprechen-recorder.js?v=20261202-exit" defer></script>
   <script src="a1-sprechen-local-feedback.js?v=20261202-3" defer></script>
   <link rel="stylesheet" href="a1-exam-mobile.css?v=2">
+  <script>(() => { const m = new URLSearchParams(location.search).get('module'); if (['lesen','schreiben','sprechen'].includes(m)) document.documentElement.dataset.examModule = m; })();</script>
+  <link rel="stylesheet" href="a1-exam-module-colors.css?v=20261202-1">
 </head>
 <body data-view="exam">
   <a class="skip" href="#main">Skip to exam</a>
