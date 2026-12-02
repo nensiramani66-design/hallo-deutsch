@@ -191,3 +191,29 @@
   html { scroll-behavior: auto !important; }
   .exam-choice, .hoeren-set-card { transition: none !important; }
 }
+
+/* A1 overview: balanced 2 x 2 facts and safe mobile content widths. */
+@media (max-width: 800px) {
+  .exam-page.exam-landing .hero-inner { width:100%; max-width:100%; margin:0 auto; padding:32px clamp(14px,4vw,28px); grid-template-columns:minmax(0,1fr); gap:24px; }
+  .exam-page.exam-landing .hero-copy { min-width:0; max-width:100%; }
+  .exam-page.exam-landing .hero-facts { width:100%; max-width:100%; min-width:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px clamp(10px,3vw,20px); padding:clamp(12px,4vw,22px); }
+  .exam-page.exam-landing .facts-title { grid-column:1/-1; margin:0; font-size:clamp(14px,3.8vw,17px); }
+  .exam-page.exam-landing .fact { min-width:0; padding:12px 0; gap:5px; align-content:start; }
+  .exam-page.exam-landing .fact>strong { font-size:clamp(17px,5vw,25px); line-height:1.25; letter-spacing:-.4px; overflow-wrap:anywhere; }
+  .exam-page.exam-landing .fact>span { font-size:clamp(12px,3.5vw,15px); line-height:1.4; overflow-wrap:anywhere; }
+  .exam-page.exam-landing .hero-actions { min-width:0; gap:12px 16px; }
+  .exam-page.exam-landing .hero-actions>a { max-width:100%; min-width:0; overflow-wrap:anywhere; }
+}
+@media (max-width: 540px) {
+  .exam-page.exam-landing .exam-hero { min-height:0; padding:0; border-radius:16px 16px 0 0; }
+  .exam-page.exam-landing .hero-inner { padding:28px 17px; }
+  .exam-page.exam-landing .hero-copy h1 { font-size:clamp(28px,8vw,40px); line-height:1.15; letter-spacing:-1px; margin-bottom:14px; }
+  .exam-page.exam-landing .hero-lead { font-size:15px; line-height:1.55; margin-bottom:20px; }
+  .exam-page.exam-landing .exam-header { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px 12px; padding:12px 14px; }
+  .exam-page.exam-landing .header-actions { display:contents; }
+  .exam-page.exam-landing .exam-brand { grid-column:1; grid-row:1; min-width:0; }
+  .exam-page.exam-landing .language-control { grid-column:2; grid-row:1; }
+  .exam-page.exam-landing .back-link { grid-column:1/-1; grid-row:2; justify-self:start; }
+  .exam-page.exam-landing .hero-actions { align-items:flex-start; flex-wrap:wrap; }
+  .exam-page.exam-landing .hero-actions .primary-link { min-height:44px; align-items:center; justify-content:center; text-align:center; }
+}
