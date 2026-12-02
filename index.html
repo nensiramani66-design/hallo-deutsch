@@ -8,6 +8,14 @@
   <title>Hallo Deutsch — Learn German</title>
   <link rel="stylesheet" href="styles.css?v=a1-grid5">
   <link rel="stylesheet" href="a1-exam-preparation.css?v=1">
+  <style>
+    html:lang(hi), html:lang(gu) {font-family: system-ui, "Nirmala UI", "Noto Sans Devanagari", "Noto Sans Gujarati", sans-serif;}
+    html:is(:lang(hi),:lang(gu)) .hero-copy h1 {letter-spacing:0;line-height:1.28;}
+    html:is(:lang(hi),:lang(gu)) .a1-choice-copy {overflow-wrap:anywhere;line-height:1.5;}
+    html:is(:lang(hi),:lang(gu)) .a1-choice-card {height:auto;min-width:0;}
+    html:is(:lang(hi),:lang(gu)) #a1.a1-with-exam .a1-choice-card {height:auto;}
+    html:is(:lang(hi),:lang(gu)) .language-wrap select {max-width:100%;font-family:inherit;}
+  </style>
 </head>
 <body>
   <main class="stage" id="top">
@@ -28,6 +36,8 @@
         <select id="language" aria-label="Language">
           <option value="en">English</option>
           <option value="de">Deutsch</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+          <option value="gu" lang="gu">ગુજરાતી</option>
         </select>
       </label>
       <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Open menu">
@@ -180,17 +190,37 @@
       }
     });
 
-    document.getElementById("language").addEventListener("change", (event) => {
-      const language = event.target.value;
-      document.documentElement.lang = language;
-      document.querySelectorAll("[data-en][data-de]").forEach((element) => {
-        element.textContent = element.dataset[language];
-      });
-      document.querySelectorAll("[data-placeholder-en][data-placeholder-de]").forEach((element) => {
-        element.placeholder = element.dataset["placeholder" + (language === "en" ? "En" : "De")];
-      });
-      document.querySelector(".search input").setAttribute("aria-label", language === "en" ? "Search" : "Suche");
+    const translations = {"LEARNING LEVELS":{"hi":"भाषा के स्तर","gu":"ભાષાનાં સ્તર"},"Read vocabularies for A1":{"hi":"A1 शब्दावली पढ़ें","gu":"A1 શબ્દભંડોળ વાંચો"},"Quiz for A1 vocabularies":{"hi":"A1 शब्दावली प्रश्नोत्तरी","gu":"A1 શબ્દભંડોળ ક્વિઝ"},"A1 Exam Preparation":{"hi":"A1 परीक्षा की तैयारी","gu":"A1 પરીક્ષાની તૈયારી"},"German verbs for A1":{"hi":"A1 जर्मन क्रियाएँ","gu":"A1 જર્મન ક્રિયાપદો"},"German Verbs for A1":{"hi":"A1 जर्मन क्रियाएँ","gu":"A1 જર્મન ક્રિયાપદો"},"Café in Berlin game":{"hi":"बर्लिन कैफ़े खेल","gu":"બર્લિન કેફે રમત"},"Verb Detective game":{"hi":"क्रिया जासूस खेल","gu":"ક્રિયાપદ શોધક રમત"},"About us":{"hi":"हमारे बारे में","gu":"અમારા વિશે"},"Reviews":{"hi":"समीक्षाएँ","gu":"સમીક્ષાઓ"},"One new word today. More confidence tomorrow.":{"hi":"आज एक नया शब्द। कल अधिक आत्मविश्वास।","gu":"આજે એક નવો શબ્દ. આવતીકાલે વધુ આત્મવિશ્વાસ."},"Build your German step by step, at your own pace.":{"hi":"अपनी गति से धीरे-धीरे जर्मन सीखें।","gu":"તમારી ગતિએ ધીમે ધીમે જર્મન શીખો."},"Simple lessons. Encouraging practice. No rush.":{"hi":"सरल पाठ। उत्साहवर्धक अभ्यास। कोई जल्दबाज़ी नहीं।","gu":"સરળ પાઠ. પ્રોત્સાહક અભ્યાસ. કોઈ ઉતાવળ નહીં."},"Log in / Sign up":{"hi":"लॉग इन / पंजीकरण","gu":"લૉગ ઇન / નોંધણી"},"Log in or register":{"hi":"लॉग इन या पंजीकरण करें","gu":"લૉગ ઇન કરો અથવા નોંધણી કરો"},"Home":{"hi":"मुखपृष्ठ","gu":"મુખ્ય પૃષ્ઠ"},"YOUR GERMAN LEARNING PATH":{"hi":"जर्मन सीखने की आपकी यात्रा","gu":"જર્મન શીખવાની તમારી સફર"},"Your first steps in German.":{"hi":"जर्मन सीखने के आपके पहले कदम।","gu":"જર્મન શીખવાનાં તમારાં પ્રથમ પગલાં."},"Start with the words and phrases you need for everyday conversations.":{"hi":"रोज़मर्रा की बातचीत में काम आने वाले शब्दों और वाक्यांशों से शुरुआत करें।","gu":"રોજિંદી વાતચીતમાં ઉપયોગી શબ્દો અને શબ્દસમૂહોથી શરૂઆત કરો."},"Browse the chapter dictionary ten words at a time, with pronunciation.":{"hi":"हर अध्याय के दस-दस शब्द उच्चारण के साथ पढ़ें।","gu":"દરેક પ્રકરણના દસ-દસ શબ્દો ઉચ્ચાર સાથે વાંચો."},"Choose a chapter and practise one word at a time.":{"hi":"एक अध्याय चुनें और एक-एक शब्द का अभ्यास करें।","gu":"એક પ્રકરણ પસંદ કરો અને એક-એક શબ્દનો અભ્યાસ કરો."},"Study normal, T-D, and strong verbs with their forms and meanings.":{"hi":"सामान्य, T-D और प्रबल क्रियाओं के रूप और अर्थ सीखें।","gu":"સામાન્ય, T-D અને પ્રબળ ક્રિયાપદોનાં રૂપ અને અર્થ શીખો."},"Games":{"hi":"खेल","gu":"રમતો"},"Choose a game to practise A1 German.":{"hi":"A1 जर्मन का अभ्यास करने के लिए खेल चुनें।","gu":"A1 જર્મનનો અભ્યાસ કરવા રમત પસંદ કરો."},"Explore the exam sections, timing, scores and preparation tips.":{"hi":"परीक्षा के भाग, समय, अंक और तैयारी के सुझाव जानें।","gu":"પરીક્ષાના વિભાગો, સમય, ગુણ અને તૈયારીની ટિપ્સ જાણો."},"Read vocabularies for A2":{"hi":"A2 शब्दावली पढ़ें","gu":"A2 શબ્દભંડોળ વાંચો"},"Quiz for A2 vocabularies":{"hi":"A2 शब्दावली प्रश्नोत्तरी","gu":"A2 શબ્દભંડોળ ક્વિઝ"},"Read vocabularies for B1":{"hi":"B1 शब्दावली पढ़ें","gu":"B1 શબ્દભંડોળ વાંચો"},"Quiz for B1 vocabularies":{"hi":"B1 शब्दावली प्रश्नोत्तरी","gu":"B1 શબ્દભંડોળ ક્વિઝ"},"Build your confidence in German.":{"hi":"जर्मन में अपना आत्मविश्वास बढ़ाएँ।","gu":"જર્મનમાં તમારો આત્મવિશ્વાસ વધારો."},"Grow your vocabulary and speak with more confidence, one chapter at a time.":{"hi":"हर अध्याय के साथ शब्दावली बढ़ाएँ और अधिक आत्मविश्वास से बोलें।","gu":"દરેક પ્રકરણ સાથે શબ્દભંડોળ વધારો અને વધુ આત્મવિશ્વાસથી બોલો."},"Explore the chapter structure from your A2 German vocabulary guide.":{"hi":"A2 जर्मन शब्दावली के अध्याय देखें।","gu":"A2 જર્મન શબ્દભંડોળનાં પ્રકરણો જુઓ."},"Build on your German with focused practice by chapter.":{"hi":"अध्यायवार अभ्यास से अपनी जर्मन सुधारें।","gu":"પ્રકરણવાર અભ્યાસથી તમારી જર્મન સુધારો."},"Keep going. Your German is growing.":{"hi":"आगे बढ़ते रहें। आपकी जर्मन बेहतर हो रही है।","gu":"આગળ વધતા રહો. તમારી જર્મન સુધરી રહી છે."},"Explore richer vocabulary and express more of what you think, chapter by chapter.":{"hi":"हर अध्याय के साथ नई शब्दावली सीखें और अपने विचार बेहतर ढंग से व्यक्त करें।","gu":"દરેક પ્રકરણ સાથે નવી શબ્દાવલી શીખો અને તમારા વિચારો વધુ સારી રીતે વ્યક્ત કરો."},"Explore the chapter structure from your B1 German vocabulary guide.":{"hi":"B1 जर्मन शब्दावली के अध्याय देखें।","gu":"B1 જર્મન શબ્દભંડોળનાં પ્રકરણો જુઓ."},"Practise useful words and phrases from each chapter.":{"hi":"हर अध्याय के उपयोगी शब्दों और वाक्यांशों का अभ्यास करें।","gu":"દરેક પ્રકરણના ઉપયોગી શબ્દો અને શબ્દસમૂહોનો અભ્યાસ કરો."},"A1 · 12 CHAPTERS":{"hi":"A1 · 12 अध्याय","gu":"A1 · 12 પ્રકરણો"},"A2 · 12 CHAPTERS":{"hi":"A2 · 12 अध्याय","gu":"A2 · 12 પ્રકરણો"},"B1 · 12 CHAPTERS":{"hi":"B1 · 12 अध्याय","gu":"B1 · 12 પ્રકરણો"},"A1 · VERBS":{"hi":"A1 · क्रियाएँ","gu":"A1 · ક્રિયાપદો"},"A1 · PLAY & PRACTISE":{"hi":"A1 · खेल और अभ्यास","gu":"A1 · રમત અને અભ્યાસ"}};
+    const languageSelect = document.getElementById("language");
+    const storageKey = "hallo-deutsch-home-language";
+    const nodes = [];
+    // Translate direct text only: keep link icons, arrows and other markup intact.
+    document.querySelectorAll("body [data-en][data-de], .menu-panel a, .a1-home-link span, .a1-eyebrow, .a1-feature h2, .a1-description, .a1-choice-copy small, .a1-choice-copy strong, .a1-choice-copy > span").forEach(element => {
+      const node = Array.from(element.childNodes).find(n => n.nodeType === 3 && n.nodeValue.trim());
+      if (!node) return;
+      const en = element.dataset.en || node.nodeValue.trim();
+      const entry = translations[en];
+      if (!entry && !element.dataset.de) return;
+      nodes.push({node,en,de:element.dataset.de || en,hi:entry?.hi || en,gu:entry?.gu || en});
     });
+    function setLanguage(requested) {
+      const language = ["en","de","hi","gu"].includes(requested) ? requested : "en";
+      document.documentElement.lang = language;
+      languageSelect.value = language;
+      nodes.forEach(item => {item.node.nodeValue = item[language] + " ";});
+      const search = document.querySelector(".search input");
+      const labels = {en:["Search words or lessons","Search"],de:["Wörter oder Lektionen suchen","Suche"],hi:["शब्द या पाठ खोजें","खोजें"],gu:["શબ્દો અથવા પાઠ શોધો","શોધો"]};
+      search.placeholder = labels[language][0];
+      search.setAttribute("aria-label",labels[language][1]);
+      document.querySelector(".search button").setAttribute("aria-label",labels[language][1]);
+      const titles = {en:"Hallo Deutsch — Learn German",de:"Hallo Deutsch — Deutsch lernen",hi:"Hallo Deutsch — जर्मन सीखें",gu:"Hallo Deutsch — જર્મન શીખો"};
+      document.title=titles[language];
+      try {localStorage.setItem(storageKey,language);} catch (_) {}
+    }
+    let initial="en";
+    try {initial=localStorage.getItem(storageKey)||"en";}catch(_){}
+    setLanguage(initial);
+    languageSelect.addEventListener("change",event=>setLanguage(event.target.value));
 
   </script>
 </body>
