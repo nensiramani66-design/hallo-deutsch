@@ -87,10 +87,10 @@ html[data-exam-module] .listening-mock .hoeren-part-result strong {color:var(--m
 html[data-exam-module] .exam-page.hoeren-preparations .hoeren-set-card:not(.is-active) :is(.hoeren-set-number,.hoeren-set-status) {background:var(--module-pale);color:var(--module-ink)}
 html[data-exam-module] .oral-info-theme .oral-theme {color:var(--module-ink)}
 
-/* Lesen selector: all ten preparations use the same dark-green card style. */
-html[data-exam-module="lesen"] body[data-view="selector"] .exam-choice {
+/* Lesen, Schreiben and Sprechen: all ten preparations use their module's dark card style. */
+html:is([data-exam-module="lesen"],[data-exam-module="schreiben"],[data-exam-module="sprechen"]) body[data-view="selector"] .exam-choice {
   background:linear-gradient(125deg,var(--module-dark),var(--module-accent));
   border-color:var(--module-accent);color:#fff;
 }
-html[data-exam-module="lesen"] body[data-view="selector"] .exam-choice :is(.choice-title,.choice-copy,.choice-action) {color:#f5f4fa}
-html[data-exam-module="lesen"] body[data-view="selector"] .exam-choice :is(.choice-number,.choice-badge) {background:var(--module-pale);color:var(--module-ink)}
+html:is([data-exam-module="lesen"],[data-exam-module="schreiben"],[data-exam-module="sprechen"]) body[data-view="selector"] .exam-choice :is(.choice-title,.choice-copy,.choice-action) {color:#f5f4fa}
+html:is([data-exam-module="lesen"],[data-exam-module="schreiben"],[data-exam-module="sprechen"]) body[data-view="selector"] .exam-choice :is(.choice-number,.choice-badge) {background:var(--module-pale);color:var(--module-ink)}
