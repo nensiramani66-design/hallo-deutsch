@@ -3,6 +3,14 @@
   'use strict';
 
   const fixes = [
+    [/\baus\s+in\s+dir(?:\s+aus)?\b/gi,'aus [Land]','Unclear speech recognition; possibly Indien. Confirm the country.'],
+    [/\bich\s+spreche\s+Handy(?=\s|[,.!?]|$)/gi,'ich spreche [Sprache]','Handy is a mobile phone, not a language. Did you mean Hindi? Confirm the language.'],
+    [/\b(ich\s+spreche\s+[^.!?]{1,100}?\bDeutsch)\s+sprechen\b/gi,'$1','Do not repeat the infinitive sprechen after ich spreche.'],
+    [/\bmein\s+hobby\s+sind\s+dann\s+sind\s+das\s+oder\s+so\s+machen\b/gi,'Mein Hobby ist [Hobby]','The hobby could not be understood. Confirm what you said.'],
+    [/\bmein\s+hobby\s+sind\b/gi,'mein Hobby ist','Singular Hobby takes ist; plural Meine Hobbys takes sind.'],
+    [/\bmeine\s+hobbys\s+ist\b/gi,'meine Hobbys sind','Plural Hobbys takes sind.'],
+    [/\bich\s+bin\s+studentin\b/gi,'ich bin Studentin','Capitalize German nouns.'],
+    [/\bich\s+bin\s+student\b/gi,'ich bin Student','Capitalize German nouns.'],
     [/\bhello\b/gi,'Hallo','Use the German greeting Hallo.'],
     [/\b(?:I|ich)\s+([A-ZÄÖÜ][\p{L}-]+)(?=\s+ich\b|[.!?]|$)/gu,'ich heiße $1','Introduce your name with ich heiße.'],
     [/\bich\s+komme\s+aus\s+in\s+dir\b/gi,'ich komme aus [Land bestätigen]','Possible recognition error: did you mean Indien? Confirm your country before checking again.'],
@@ -48,15 +56,18 @@
         corrected=corrected.replace(pattern,(...args)=>{
           const original=args[0];
           const target=original.replace(new RegExp(pattern.source,pattern.flags.replace('g','')),replacement);
-          errors.push({original,replacement:target,explanation});
+          if(original!==target)errors.push({original,replacement:target,explanation});
           return target;
         });
         notes.push(explanation);
       }
       pattern.lastIndex=0;
     }
-    corrected=tidyGerman(corrected.replace(/\bHallo\s+(?=ich\b)/gi,'Hallo, ').replace(/(?<=[\p{L}\d\]])\s+(?=ich\s+(?:bin|heiße|komme|wohne|spreche|habe|arbeite|lerne|mag|möchte)\b)/giu,'. '));
-    if(corrected && !/[.!?]$/.test(corrected))corrected+='.';
+    corrected=tidyGerman(corrected
+      .replace(/\bHallo\s+(?=ich\b)/gi,'Hallo, ')
+      .replace(/(?<=[\p{L}\d\]])\s+(?=(?:ich\s+(?:bin|heiße|komme|wohne|spreche|habe|arbeite|lerne|mag|möchte)|mein(?:e)?\s+hobbys?\b|mein\s+name\b))/giu,'. ')
+      .replace(/\b(hobby|hobbys|name|jahre|studentin|student)\b/gi,w=>w[0].toUpperCase()+w.slice(1).toLowerCase()));
+    if(corrected && !/[.!?]$/.test(corrected))corrected+=/^(?:wie|wo|was|wann|warum|wer|welch\w*|können|kannst|haben|hast|ist|sind|möchten|möchtest)\b/i.test(corrected)?'?':'.';
     return {
       corrected, errors, complete:false, taskFeedback:'Topic and task completion require a contextual review. Compare your answer with the separate A1 example.',
       note: notes.length
