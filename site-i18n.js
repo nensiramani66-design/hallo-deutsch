@@ -1,0 +1,129 @@
+/* Shared local interface localisation. Never sends learner text to a translation service. */
+(() => {
+  'use strict';
+  const KEY='hallo-deutsch-language';
+  const LANGS=['en','de','hi','gu'];
+  const names={en:'English',de:'Deutsch',hi:'हिन्दी',gu:'ગુજરાતી'};
+  const dictionary={...window.HalloGuideTranslations,...window.HalloPracticeTranslations,...window.HalloCommonTranslations};
+  const page=location.pathname.split('/').pop()||'index.html';
+  const root=document.documentElement;
+  const legacy=document.getElementById('exam-language');
+  const home=document.getElementById('language');
+  let chosen='en';
+  try{chosen=localStorage.getItem(KEY)||localStorage.getItem('hallo-deutsch-home-language')||localStorage.getItem('hallo-deutsch-exam-language')||'en';}catch(_){}
+  if(!LANGS.includes(chosen))chosen='en';
+  const normalize=s=>String(s||'').replace(/&amp;/g,'&').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim();
+  const common={
+    en:{main:'Main menu',back:'Back',language:'Language',exam:'Exam Preparation',guide:'Read the MODULE guide →',choose:'Choose your MODULE exam preparation',prep:'Preparation',minutes:'minutes',questions:'questions',tasks:'tasks',parts:'parts',time:'Time left',practice:'Original A1 practice'},
+    de:{main:'Hauptmenü',back:'Zurück',language:'Sprache',exam:'Prüfungsvorbereitung',guide:'MODULE-Leitfaden lesen →',choose:'Wähle deine MODULE-Prüfungsvorbereitung',prep:'Vorbereitung',minutes:'Minuten',questions:'Fragen',tasks:'Aufgaben',parts:'Teile',time:'Restzeit',practice:'Eigene A1-Übung'},
+    hi:{main:'मुख्य मेनू',back:'वापस',language:'भाषा',exam:'परीक्षा अभ्यास',guide:'MODULE मार्गदर्शिका पढ़ें →',choose:'अपना MODULE परीक्षा अभ्यास चुनें',prep:'अभ्यास',minutes:'मिनट',questions:'प्रश्न',tasks:'कार्य',parts:'भाग',time:'शेष समय',practice:'मौलिक A1 अभ्यास'},
+    gu:{main:'મુખ્ય મેનુ',back:'પાછા',language:'ભાષા',exam:'પરીક્ષા અભ્યાસ',guide:'MODULE માર્ગદર્શિકા વાંચો →',choose:'તમારો MODULE પરીક્ષા અભ્યાસ પસંદ કરો',prep:'અભ્યાસ',minutes:'મિનિટ',questions:'પ્રશ્નો',tasks:'કાર્યો',parts:'ભાગો',time:'બાકી સમય',practice:'મૂળ A1 અભ્યાસ'}
+  };
+  const synopsis={
+    Lesen:{en:'Read short messages, find information online and understand everyday signs.',de:'Lies kurze Nachrichten, finde Informationen online und verstehe Alltagsschilder.',hi:'छोटे संदेश पढ़ें, ऑनलाइन जानकारी खोजें और रोज़मर्रा के संकेत समझें।',gu:'ટૂંકા સંદેશા વાંચો, ઑનલાઇન માહિતી શોધો અને રોજિંદા સંકેતો સમજો.'},
+    Schreiben:{en:'Complete a form and write a short German message of about 30 words.',de:'Fülle ein Formular aus und schreibe eine kurze deutsche Nachricht mit etwa 30 Wörtern.',hi:'फ़ॉर्म भरें और लगभग 30 शब्दों का छोटा जर्मन संदेश लिखें।',gu:'ફોર્મ ભરો અને આશરે 30 શબ્દોનો ટૂંકો જર્મન સંદેશ લખો.'},
+    Sprechen:{en:'Introduce yourself, ask for information and make polite requests.',de:'Stelle dich vor, frage nach Informationen und formuliere höfliche Bitten.',hi:'अपना परिचय दें, जानकारी पूछें और विनम्र अनुरोध करें।',gu:'તમારો પરિચય આપો, માહિતી પૂછો અને નમ્ર વિનંતી કરો.'}
+  };
+  function patterned(s,l){
+    const t=common[l];let m;
+    if((m=s.match(/^Exam Preparation (\d+)$/i)))return t.exam+' '+m[1];
+    if((m=s.match(/^Preparation (\d+)$/)))return t.prep+' '+m[1];
+    if((m=s.match(/^Read the (Lesen|Schreiben|Sprechen|Hören) guide →$/)))return t.guide.replace('MODULE',m[1]);
+    if((m=s.match(/^Choose your (Lesen|Schreiben|Sprechen|Hören) exam preparation$/)))return t.choose.replace('MODULE',m[1]);
+    if((m=s.match(/^(Lesen|Schreiben|Sprechen|Hören) · Original A1 practice · (\d+) min$/)))return m[1]+' · '+t.practice+' · '+m[2]+' '+t.minutes;
+    if((m=s.match(/^(\d+) minutes · (\d+) (questions|tasks|parts)$/)))return m[1]+' '+t.minutes+' · '+m[2]+' '+t[m[3]];
+    if((m=s.match(/^(\d+) (minutes|questions|tasks|parts)$/)))return m[1]+' '+t[m[2]];
+    if((m=s.match(/^Time left (\d+:\d+)$/)))return t.time+' '+m[1];
+    if((m=s.match(/^Ten different original A1 (reading|writing|speaking) practice exams\. Each exam follows the Goethe-Zertifikat A1: Start Deutsch 1 task types\. /))){
+      const mod={reading:'Lesen',writing:'Schreiben',speaking:'Sprechen'}[m[1]];
+      const intro={en:'Ten different original A1 '+m[1]+' practice exams. Each exam follows the Goethe-Zertifikat A1: Start Deutsch 1 task types.',de:'Zehn unterschiedliche eigene A1-Übungsprüfungen. Jede folgt den Aufgabenformaten des Goethe-Zertifikats A1: Start Deutsch 1.',hi:'दस अलग-अलग मौलिक A1 अभ्यास परीक्षाएँ। हर परीक्षा Goethe-Zertifikat A1: Start Deutsch 1 के कार्य प्रारूप का पालन करती है।',gu:'દસ અલગ મૂળ A1 અભ્યાસ પરીક્ષાઓ. દરેક પરીક્ષા Goethe-Zertifikat A1: Start Deutsch 1ના કાર્ય સ્વરૂપને અનુસરે છે.'};
+      return intro[l]+' '+synopsis[mod][l];
+    }
+    for(const entry of Object.values(synopsis)){if(s.endsWith(entry.en))return s.slice(0,-entry.en.length)+entry[l];}
+    return null;
+  }
+  function translate(s,l=chosen,explicitDe){
+    const key=normalize(s);
+    if(l==='en')return key;
+    if(l==='de'&&explicitDe!==undefined)return normalize(explicitDe);
+    return dictionary[key]?.[l]??patterned(key,l)??key;
+  }
+  window.HalloI18n={t:translate,getLanguage:()=>chosen};
+  // Keep the existing homepage's curated translation system and menu.
+  if(home&&page==='index.html'){return;}
+  const nav=document.createElement('nav');nav.className='hallo-global-nav';nav.setAttribute('aria-label','Site navigation');
+  const links=document.createElement('div');links.className='hallo-global-links';
+  const menu=document.createElement('a');menu.className='hallo-global-menu';
+  const back=document.createElement('a');back.className='hallo-global-back';
+  const prefix=page.startsWith('a2-')?'a2':page.startsWith('b1-')?'b1':page==='login.html'?'top':'a1';
+  menu.href='index.html#'+prefix;
+  const fallback=document.querySelector('#back-link,.header-back,.back-link,.back-button,.back-btn,.back-home');
+  let backHref=fallback?.getAttribute('href')||menu.href;
+  if(!backHref||backHref==='#'||backHref.startsWith('javascript:'))backHref=menu.href;
+  try {
+    const prev=new URL(document.referrer);
+    const base=new URL('./',location.href);
+    if(prev.origin===location.origin&&prev.pathname.startsWith(base.pathname)&&prev.href!==location.href)backHref=prev.href;
+  }catch(_){}
+  back.href=backHref;
+  links.append(menu,back);
+  const label=document.createElement('label');label.className='hallo-global-language';
+  const labelText=document.createElement('span');
+  const select=document.createElement('select');select.id='hallo-global-language';
+  for(const l of LANGS){const option=document.createElement('option');option.value=l;option.lang=l;option.textContent=names[l];select.append(option);}
+  label.append(labelText,select);nav.append(links,label);
+  // Place directly in normal document flow, not over exam headers or timers.
+  document.body.prepend(nav);
+  if(legacy){
+    for(const l of LANGS)if(![...legacy.options].some(o=>o.value===l)){const o=document.createElement('option');o.value=l;o.textContent=names[l];legacy.append(o);}
+    (legacy.closest('label')||legacy).classList.add('hallo-legacy-language');
+  }
+  const memory=new WeakMap();
+  const protectedSelectors='[translate="no"],[data-no-translate],[lang="de"],script,style,select,option,textarea,input,pre,code,svg,.source-copy,.source-heading,.website-title,.website-copy,.question h3,.question .option,.hoeren-answer-options,.hoeren-question-title-row + h2,.hoeren-transcript,.hoeren-correct-line,.hoeren-answer-highlight,.oral-keyword,.oral-theme,.oral-correction-text,.oral-transcript-preview,.oral-model blockquote,.oral-example-text,.reader-row,.verb-table tbody,.speak-picture,.keyword,.word-tile,.sentence-tile,.speaking-prompt';
+  function protectedNode(parent){return parent.closest(protectedSelectors)!==null;}
+  function applyText(node){
+    const parent=node.parentElement;if(!parent||parent.closest('.hallo-global-nav')||protectedNode(parent))return;
+    const raw=node.nodeValue||'',current=normalize(raw);if(!current)return;
+    const explicit=parent.hasAttribute('data-en')&&parent.hasAttribute('data-de')&&Array.from(parent.childNodes).filter(n=>n.nodeType===3&&normalize(n.nodeValue)).length===1;
+    let entry=memory.get(node);
+    if(explicit){
+      // Data attributes may be updated by an existing exam controller.
+      const en=parent.dataset.en,de=parent.dataset.de;
+      if(!entry||entry.en!==en||entry.de!==de)entry={en,de,last:null};
+    }else if(!entry||current!==entry.last){
+      if(!dictionary[current]&&patterned(current,chosen)===null)return;
+      entry={en:current,last:null};
+    }
+    memory.set(node,entry);
+    const translated=translate(entry.en,chosen,entry.de);
+    entry.last=normalize(translated);
+    if(current!==entry.last)node.nodeValue=(raw.match(/^\s*/)||[''])[0]+translated+(raw.match(/\s*$/)||[''])[0];
+  }
+  function walk(scope){
+    if(scope.nodeType===3){applyText(scope);return;}
+    if(scope.nodeType!==1&&scope.nodeType!==9)return;
+    const walker=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT);
+    let n;while((n=walker.nextNode()))applyText(n);
+  }
+  function setLanguage(requested,notify=true){
+    chosen=LANGS.includes(requested)?requested:'en';root.lang=chosen;select.value=chosen;
+    menu.textContent='☰ '+common[chosen].main;back.textContent='← '+common[chosen].back;
+    labelText.textContent=common[chosen].language;
+    select.setAttribute('aria-label',common[chosen].language);
+    try{localStorage.setItem(KEY,chosen);}catch(_){}
+    if(legacy){legacy.value=chosen;if(notify)legacy.dispatchEvent(new Event('change'));}
+    walk(document.body);
+    // Keep original German title on pages lacking a curated translation.
+    if(document.body.dataset.titleEn){document.title=translate(document.body.dataset.titleEn,chosen,document.body.dataset.titleDe);}
+  }
+  setLanguage(chosen,false);
+  select.addEventListener('change',()=>setLanguage(select.value));
+  // Localise new controls generated by practice scripts, not arbitrary German/user content.
+  const observer=new MutationObserver(records=>{
+    for(const record of records){
+      if(record.type==='characterData')applyText(record.target);
+      else for(const n of record.addedNodes)walk(n);
+    }
+  });
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true});
+})();
