@@ -353,17 +353,27 @@
           ? 'Automatic transcript — please correct any misheard words.'
           : (entry.transcriptionMessage||'Nothing was transcribed. Type what you said to receive feedback.')));
         card.append(transcriptPanel);
+        const mistakes=el('div','oral-feedback-panel');
+        mistakes.style.background='#fff1f1';mistakes.style.border='1px solid #e6baba';
+        mistakes.append(el('strong','','2 · Mistakes in your answer'));
+        const marked=el('p','');marked.lang='de';marked.style.overflowWrap='anywhere';
+        const explanations=el('ul','');explanations.style.paddingInlineStart='1.3em';
+        mistakes.append(marked,explanations);card.append(mistakes);
         const correctedPanel=el('div','oral-feedback-panel oral-panel-corrected');
-        correctedPanel.append(el('strong','','2 · Your corrected German'));
+        correctedPanel.append(el('strong','','3 · Your corrected German — suggested revision'));
         const correction=el('p','oral-correction-text','Check my German to review this answer.');
         const notes=el('p','oral-feedback-hint');
         correctedPanel.append(correction,notes);card.append(correctedPanel);
-        editableReviews.push({task,field,correction,notes});
+        const taskPanel=el('div','oral-feedback-panel');
+        taskPanel.append(el('strong','','4 · Task completion'));
+        const taskFeedback=el('p','oral-feedback-hint','Check your German to review task completion.');
+        taskPanel.append(taskFeedback);card.append(taskPanel);
+        editableReviews.push({task,field,correction,notes,marked,explanations,taskFeedback});
       }else{
         card.append(el('p','oral-skipped','Not answered — you can still review the model answer below.'));
       }
       const details=el('details','oral-model');details.open=true;
-      details.append(el('summary','',saved.get(task.id)?'3 · A1 example':'A1 example'));
+      details.append(el('summary','',saved.get(task.id)?'5 · A1 example (not your personal answer)':'A1 example'));
       const inner=el('div','oral-model-body');
       inner.append(el('strong','','Example sentence'));
       const answer=el('p','oral-german-example',task.example);answer.lang='de';inner.append(answer);
@@ -374,6 +384,35 @@
       details.append(inner);card.append(details);results.append(card);
     }
     if(!editableReviews.length){reviewButton.disabled=true;reviewStatus.textContent='There are no recorded answers to check.';}
+    function renderReview(item,result,spoken){
+      item.marked.replaceChildren();item.explanations.replaceChildren();
+      const errors=result.errors||[];
+      const ranges=[];
+      for(const error of errors){
+        const original=error.original;
+        if(!original)continue;
+        let start=0;
+        while((start=spoken.toLocaleLowerCase('de').indexOf(original.toLocaleLowerCase('de'),start))!==-1){
+          ranges.push({start,end:start+original.length});start+=original.length;
+        }
+        const li=el('li','');
+        const bad=el('strong','',original);bad.style.color='#b42318';
+        li.append(bad,document.createTextNode(' → '+error.replacement+' — '+error.explanation));
+        item.explanations.append(li);
+      }
+      let pos=0;
+      for(const range of ranges.sort((a,b)=>a.start-b.start||b.end-a.end)){
+        if(range.start<pos)continue;
+        item.marked.append(document.createTextNode(spoken.slice(pos,range.start)));
+        const mark=el('strong','',spoken.slice(range.start,range.end));
+        mark.style.color='#b42318';item.marked.append(mark);pos=range.end;
+      }
+      item.marked.append(document.createTextNode(spoken.slice(pos)));
+      if(!errors.length)item.explanations.append(el('li','','No specific error identified by this checker. This is not a guarantee of correctness.'));
+      item.correction.textContent=result.complete||errors.length?result.corrected:'No reliable corrected sentence available. Please verify the transcript and use the A1 example.';
+      item.notes.textContent=result.note;
+      item.taskFeedback.textContent=result.taskFeedback||'Task completion has not been evaluated.';
+    }
     async function reviewAll(){
       if(reviewButton.disabled)return;
       const feedback=window.A1_SPEAK_FEEDBACK;
@@ -386,10 +425,9 @@
         const spoken=item.field.value.trim();
         if(!spoken)continue;
         const basic=feedback.basicReview(spoken);
-        item.correction.textContent=basic.corrected;
-        item.notes.textContent=basic.note;
+        renderReview(item,basic,spoken);
       }
-      reviewStatus.textContent='Basic checks ready. Looking for a stronger on-device German checker…';
+      reviewStatus.textContent='Limited checks ready. Looking for contextual on-device AI…';
       try{
         model=await feedback.createModel();
         for(const item of editableReviews){
@@ -403,10 +441,9 @@
           reviewed++;
           if(model)reviewStatus.textContent=`On-device AI: reviewing ${reviewed} of ${editableReviews.length}…`;
           const result=await feedback.review(spoken,item.task,model);
-          item.correction.textContent=result.corrected;
-          item.notes.textContent=result.note;
+          renderReview(item,result,spoken);
         }
-        reviewStatus.textContent=(model?'On-device AI review complete. ':'Basic offline grammar checks complete; full AI correction is unavailable on this device. ')
+        reviewStatus.textContent=(model?'On-device AI review complete. ':'Limited offline suggestions only; contextual AI correction is unavailable on this device. ')
           + `${reviewed} checked, ${withoutTranscript} need a transcript. Edit any text and check again if needed.`;
       }catch(error){reviewStatus.textContent='The checker stopped unexpectedly. Please try again.';}
       finally{try{model?.destroy?.();}catch(_){}reviewButton.disabled=false;}
