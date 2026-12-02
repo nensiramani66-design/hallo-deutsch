@@ -276,6 +276,7 @@
     deadline = Date.now() + remaining * 1000;
     started = true;
     finished = false;
+    window.HalloExamExit?.start();
     timedOutResult = false;
     byId('exam-intro').hidden = true;
     byId('exam-results').hidden = true;
@@ -355,6 +356,7 @@
     if (!started || finished) return;
     stopAudio();
     finished = true;
+    window.HalloExamExit?.finish();
     timedOutResult = timedOut;
     if (timerId !== null) window.clearInterval(timerId);
     timerId = null;
@@ -382,7 +384,7 @@
     timerId = null;
   });
   window.addEventListener('pageshow', event => {
-    if (event.persisted && started && !finished && timerId === null) {
+    if (event.persisted && !window.HalloExamExit?.wasAbandoned() && started && !finished && timerId === null) {
       tick();
       if (!finished) timerId = window.setInterval(tick, 500);
     }
