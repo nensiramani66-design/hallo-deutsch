@@ -1,0 +1,17 @@
+/* Shared navigation stays in document flow; no sticky overlay or horizontal overflow. */
+.hallo-global-nav{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;max-width:100%;padding:10px max(16px,calc((100vw - 1200px)/2));background:#fcfdf9;color:#183e32;border-bottom:1px solid #d6e3d0;font:500 14px/1.45 system-ui,"Nirmala UI","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif;position:relative;z-index:11;flex-shrink:0;grid-column:1/-1}
+.hallo-global-nav *{box-sizing:border-box;min-width:0}
+.hallo-global-links{display:grid;gap:3px;align-items:start;justify-items:start;min-width:0}
+.hallo-global-nav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;border-radius:8px;color:#183e32;text-decoration:none;font-size:14px;font-weight:650;overflow-wrap:anywhere;max-width:100%}
+.hallo-global-menu{background:#e8f0df;border:1px solid #d5e3c9}
+.hallo-global-back{border:1px solid transparent}
+.hallo-global-nav a:hover,.hallo-global-nav a:focus-visible{background:#dcebd4}
+.hallo-global-language{display:grid;gap:4px;justify-items:start;font-size:12px;color:#415b4d;flex:0 1 152px;min-width:0}
+.hallo-global-language select{font:inherit;font-size:14px;min-height:44px;width:100%;max-width:100%;padding:7px 10px;color:#183e32;background:#fff;border:1px solid #c5d5bf;border-radius:9px}
+.hallo-legacy-language{display:none!important}
+html:is(:lang(hi),:lang(gu)) body{font-family:system-ui,"Nirmala UI","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif}
+html:is(:lang(hi),:lang(gu)) :is(h1,h2,h3,.choice-title,.hub-module-card,.oral-role,.eyebrow){letter-spacing:normal;overflow-wrap:anywhere}
+html:is(:lang(hi),:lang(gu)) :is(.hero-copy h1,.exam-page h1,.choice-title){line-height:1.35}
+html:is(:lang(hi),:lang(gu)) :is(.exam-choice,.hub-module-card,.hoeren-set-card,.a1-choice-card){height:auto;min-width:0;overflow-wrap:anywhere}
+@media(max-width:540px){.hallo-global-nav{padding:9px 13px;gap:9px;align-items:center}.hallo-global-links{flex:1 1 auto}.hallo-global-language{flex:0 1 125px;max-width:46%}.hallo-global-nav a{font-size:13px;min-height:44px;padding:6px 9px}.hallo-global-language select{font-size:14px}.exam-page .header-actions:has(.hallo-legacy-language){gap:0}.exam-page .exam-header{min-width:0}.exam-page .exam-brand{max-width:100%}}
+@media print{.hallo-global-nav{display:none!important}}
