@@ -40,6 +40,22 @@
       return intro[l]+' '+synopsis[mod][l];
     }
     for(const entry of Object.values(synopsis)){if(s.endsWith(entry.en))return s.slice(0,-entry.en.length)+entry[l];}
+    if((m=s.match(/^(Question|Quiz|Sentence) (\d+) of (\d+)$/i))){
+      const labels={en:{question:'Question',quiz:'Quiz',sentence:'Sentence',of:'of'},de:{question:'Frage',quiz:'Quiz',sentence:'Satz',of:'von'},hi:{question:'प्रश्न',quiz:'प्रश्नोत्तरी',sentence:'वाक्य',of:'में से'},gu:{question:'પ્રશ્ન',quiz:'ક્વિઝ',sentence:'વાક્ય',of:'માંથી'}}[l];
+      return labels[m[1].toLowerCase()]+' '+m[2]+' '+labels.of+' '+m[3];
+    }
+    if((m=s.match(/^(\d+) correct$/)))return m[1]+' '+({en:'correct',de:'richtig',hi:'सही',gu:'સાચા'}[l]);
+    if((m=s.match(/^(\d+) chapters$/)))return m[1]+' '+({en:'chapters',de:'Kapitel',hi:'अध्याय',gu:'પ્રકરણો'}[l]);
+    if((m=s.match(/^(\d+) of (\d+) (answered|answers selected)$/)))return ({en:m[1]+' of '+m[2]+' '+m[3],de:m[1]+' von '+m[2]+' beantwortet',hi:m[2]+' में से '+m[1]+' उत्तर दिए',gu:m[2]+' માંથી '+m[1]+' જવાબ આપ્યા'})[l];
+    if((m=s.match(/^(\d+) \/ (\d+) answers saved$/)))return m[1]+' / '+m[2]+' '+({en:'answers saved',de:'Antworten gespeichert',hi:'उत्तर सहेजे गए',gu:'જવાબો સાચવ્યા'}[l]);
+    if((m=s.match(/^Your (Lesen|Schreiben|Sprechen|Hören) result$/)))return ({en:'Your '+m[1]+' result',de:'Dein '+m[1]+'-Ergebnis',hi:'आपका '+m[1]+' परिणाम',gu:'તમારું '+m[1]+' પરિણામ'})[l];
+    if((m=s.match(/^(Lesen|Schreiben|Sprechen|Hören) exams$/)))return m[1]+' '+({en:'exams',de:'Prüfungen',hi:'परीक्षाएँ',gu:'પરીક્ષાઓ'}[l]);
+    if((m=s.match(/^(A1|A2|B1) · (CHAPTER (\d+)|READ AND LISTEN|QUIZ REVIEW|QUIZ)$/))){
+      const tail=m[2],labels={en:['CHAPTER','READ AND LISTEN','QUIZ REVIEW','QUIZ'],de:['KAPITEL','LESEN UND HÖREN','QUIZ-RÜCKBLICK','QUIZ'],hi:['अध्याय','पढ़ें और सुनें','प्रश्नोत्तरी समीक्षा','प्रश्नोत्तरी'],gu:['પ્રકરણ','વાંચો અને સાંભળો','ક્વિઝ સમીક્ષા','ક્વિઝ']}[l];
+      return m[1]+' · '+(m[3]?labels[0]+' '+m[3]:labels[['READ AND LISTEN','QUIZ REVIEW','QUIZ'].indexOf(tail)+1]);
+    }
+    if((m=s.match(/^(A1|A2|B1) VOCABULARY$/)))return m[1]+' '+({en:'VOCABULARY',de:'WORTSCHATZ',hi:'शब्दावली',gu:'શબ્દભંડોળ'}[l]);
+    if((m=s.match(/^(.+) · Hallo Deutsch$/))&&dictionary[m[1]])return (l==='en'?m[1]:dictionary[m[1]][l]||m[1])+' · Hallo Deutsch';
     return null;
   }
   function translate(s,l=chosen,explicitDe){
@@ -79,7 +95,7 @@
     (legacy.closest('label')||legacy).classList.add('hallo-legacy-language');
   }
   const memory=new WeakMap();
-  const protectedSelectors='[translate="no"],[data-no-translate],[lang="de"]:not(html):not(body),script,style,select,option,textarea,input,pre,code,svg,.source-copy,.source-heading,.website-title,.website-copy,.question h3,.question .option,.hoeren-answer-options,.hoeren-question-title-row + h2,.hoeren-transcript,.hoeren-correct-line,.hoeren-answer-highlight,.oral-keyword,.oral-theme,.oral-correction-text,.oral-transcript-preview,.oral-model blockquote,.oral-example-text,.reader-row,.verb-table tbody,.speak-picture,.keyword,.word-tile,.sentence-tile,.speaking-prompt';
+  const protectedSelectors='[translate="no"],[data-no-translate],[lang="de"]:not(html):not(body),script,style,select,option,textarea,input,pre,code,svg,.source-copy,.source-heading,.website-title,.website-copy,.question h3,.question .option,.hoeren-answer-options,.hoeren-question-title-row + h2,.hoeren-transcript,.hoeren-correct-line,.hoeren-answer-highlight,.oral-keyword,.oral-theme,.oral-correction-text,.oral-transcript-preview,.oral-model blockquote,.oral-example-text,.oral-german-example,.review-selection,.review-correct-answer,.answer-key,.example,.reader-row,.verb-table tbody,.speak-picture,.keyword,.word-tile,.sentence-tile,.speaking-prompt';
   function protectedNode(parent){return parent.closest(protectedSelectors)!==null;}
   function applyText(node){
     const parent=node.parentElement;if(!parent||parent.closest('.hallo-global-nav')||protectedNode(parent))return;
@@ -105,6 +121,19 @@
     const walker=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT);
     let n;while((n=walker.nextNode()))applyText(n);
   }
+  const attributeMemory=new WeakMap();
+  function localiseAttributes(){
+    document.querySelectorAll('input[placeholder],textarea[placeholder],button[aria-label],a[aria-label]').forEach(element=>{
+      if(element.closest('.hallo-global-nav,[translate="no"],[data-no-translate],[lang="de"]:not(html):not(body)'))return;
+      let records=attributeMemory.get(element);if(!records){records={};attributeMemory.set(element,records);}
+      for(const attr of ['placeholder','aria-label']){
+        const current=element.getAttribute(attr);if(!current)continue;
+        let record=records[attr];
+        if(!record||record.last!==current){if(!dictionary[normalize(current)]&&patterned(normalize(current),chosen)===null)continue;record={original:current};records[attr]=record;}
+        record.last=translate(record.original,chosen);element.setAttribute(attr,record.last);
+      }
+    });
+  }
   function setLanguage(requested,notify=true){
     chosen=LANGS.includes(requested)?requested:'en';root.lang=chosen;select.value=chosen;
     menu.textContent='☰ '+common[chosen].main;back.textContent='← '+common[chosen].back;
@@ -112,7 +141,7 @@
     select.setAttribute('aria-label',common[chosen].language);
     try{localStorage.setItem(KEY,chosen);}catch(_){}
     if(legacy){legacy.value=chosen;if(notify)legacy.dispatchEvent(new Event('change'));}
-    walk(document.body);
+    walk(document.body);localiseAttributes();
     // Keep original German title on pages lacking a curated translation.
     if(document.body.dataset.titleEn){document.title=translate(document.body.dataset.titleEn,chosen,document.body.dataset.titleDe);}
   }
