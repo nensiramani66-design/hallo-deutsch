@@ -318,6 +318,7 @@
   replacement.addEventListener('click',()=>{
     if(started)return;
     started=true;
+    window.HalloExamExit?.start();
     content.hidden=false;
     footer.hidden=false;
     document.querySelector('.exam-hero').hidden=true;
@@ -347,6 +348,7 @@
       return;
     }
     submitted=true;
+    window.HalloExamExit?.finish();
     clearInterval(examClock);
     const results=el('section','oral-results');
     results.id='oral-results';
