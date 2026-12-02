@@ -393,5 +393,325 @@ window.HalloExtraTranslations = {
     "de": "Vollständige A1-Verbliste. Suche nach Form oder englischer Bedeutung.",
     "hi": "पूरी A1 क्रिया सूची। जर्मन रूप या अंग्रेज़ी अर्थ से खोजें।",
     "gu": "સંપૂર્ણ A1 ક્રિયાપદ યાદી. જર્મન રૂપ કે અંગ્રેજી અર્થથી શોધો."
+  },
+  "Back to A2": {
+    "de": "Zurück zu A2",
+    "hi": "A2 पर वापस",
+    "gu": "A2 પર પાછા"
+  },
+  "Back to B1": {
+    "de": "Zurück zu B1",
+    "hi": "B1 पर वापस",
+    "gu": "B1 પર પાછા"
+  },
+  "Back to verb table": {
+    "de": "Zurück zur Verbtabelle",
+    "hi": "क्रिया तालिका पर वापस",
+    "gu": "ક્રિયાપદ કોષ્ટક પર પાછા"
+  },
+  "Browse the verb forms and English meanings.": {
+    "de": "Sieh dir die Verbformen und englischen Bedeutungen an.",
+    "hi": "क्रिया रूप और अंग्रेज़ी अर्थ देखें।",
+    "gu": "ક્રિયાપદનાં રૂપો અને અંગ્રેજી અર્થ જુઓ."
+  },
+  "Select “See example sentences” to practise the verb in context.": {
+    "de": "Wähle „Beispielsätze ansehen“, um das Verb im Kontext zu üben.",
+    "hi": "संदर्भ में क्रिया का अभ्यास करने के लिए “उदाहरण वाक्य देखें” चुनें।",
+    "gu": "સંદર્ભમાં ક્રિયાપદનો અભ્યાસ કરવા “ઉદાહરણ વાક્યો જુઓ” પસંદ કરો."
+  },
+  "See example sentences": {
+    "de": "Beispielsätze ansehen",
+    "hi": "उदाहरण वाक्य देखें",
+    "gu": "ઉદાહરણ વાક્યો જુઓ"
+  },
+  "Back to Sentence Builder": {
+    "de": "Zurück zum Satzbau",
+    "hi": "वाक्य निर्माण पर वापस",
+    "gu": "વાક્યરચના પર પાછા"
+  },
+  "How are these sentences built?": {
+    "de": "Wie werden diese Sätze gebildet?",
+    "hi": "ये वाक्य कैसे बनते हैं?",
+    "gu": "આ વાક્યો કેવી રીતે બને છે?"
+  },
+  "Small steps: find the subject, the verb, and the other information.": {
+    "de": "Kleine Schritte: Finde Subjekt, Verb und weitere Angaben.",
+    "hi": "छोटे कदम: कर्ता, क्रिया और अन्य जानकारी पहचानें।",
+    "gu": "નાના પગલાં: કર્તા, ક્રિયાપદ અને અન્ય માહિતી ઓળખો."
+  },
+  "← Return to the sentence game": {
+    "de": "← Zurück zum Satzspiel",
+    "hi": "← वाक्य खेल पर वापस",
+    "gu": "← વાક્ય રમત પર પાછા"
+  },
+  "Back to the game": {
+    "de": "Zurück zum Spiel",
+    "hi": "खेल पर वापस",
+    "gu": "રમત પર પાછા"
+  },
+  "Select a question to open it directly.": {
+    "de": "Wähle eine Frage, um sie direkt zu öffnen.",
+    "hi": "सीधे खोलने के लिए प्रश्न चुनें।",
+    "gu": "સીધો ખોલવા પ્રશ્ન પસંદ કરો."
+  },
+  "Your sentence review": {
+    "de": "Deine Satzüberprüfung",
+    "hi": "आपके वाक्यों की समीक्षा",
+    "gu": "તમારા વાક્યોની સમીક્ષા"
+  },
+  "Mistakes are highlighted in red with the correct sentence below. Correct answers are highlighted in green.": {
+    "de": "Fehler sind rot markiert, der richtige Satz steht darunter. Richtige Antworten sind grün markiert.",
+    "hi": "गलतियाँ लाल रंग में हैं और सही वाक्य नीचे है। सही उत्तर हरे रंग में हैं।",
+    "gu": "ભૂલો લાલ રંગમાં છે અને સાચું વાક્ય નીચે છે. સાચા જવાબો લીલા રંગમાં છે."
+  },
+  "Go back home": {
+    "de": "Zur Startseite",
+    "hi": "मुखपृष्ठ पर वापस",
+    "gu": "મુખ્ય પૃષ્ઠ પર પાછા"
+  },
+  "Go back to games": {
+    "de": "Zurück zu den Spielen",
+    "hi": "खेलों पर वापस",
+    "gu": "રમતો પર પાછા"
+  },
+  "Choose another level": {
+    "de": "Andere Stufe auswählen",
+    "hi": "दूसरा स्तर चुनें",
+    "gu": "બીજું સ્તર પસંદ કરો"
+  },
+  "Finish & Submit": {
+    "de": "Beenden & abgeben",
+    "hi": "समाप्त करें और जमा करें",
+    "gu": "પૂર્ણ કરો અને સબમિટ કરો"
+  },
+  "← Back to all 12 chapters": {
+    "de": "← Zurück zu allen 12 Kapiteln",
+    "hi": "← सभी 12 अध्यायों पर वापस",
+    "gu": "← બધા 12 પ્રકરણો પર પાછા"
+  },
+  "← Back to question ranges": {
+    "de": "← Zurück zu den Fragebereichen",
+    "hi": "← प्रश्न समूहों पर वापस",
+    "gu": "← પ્રશ્નોના જૂથો પર પાછા"
+  },
+  "Email address": {
+    "de": "E-Mail-Adresse",
+    "hi": "ईमेल पता",
+    "gu": "ઈમેઇલ સરનામું"
+  },
+  "YOUR GERMAN LEARNING PATH": {
+    "de": "DEIN DEUTSCH-LERNWEG",
+    "hi": "जर्मन सीखने की आपकी यात्रा",
+    "gu": "જર્મન શીખવાની તમારી સફર"
+  },
+  "PRESENT TENSE": {
+    "de": "PRÄSENS",
+    "hi": "वर्तमान काल",
+    "gu": "વર્તમાનકાળ"
+  },
+  "Verb": {
+    "de": "Verb",
+    "hi": "क्रिया",
+    "gu": "ક્રિયાપદ"
+  },
+  "A1 · GERMAN VERBS": {
+    "de": "A1 · DEUTSCHE VERBEN",
+    "hi": "A1 · जर्मन क्रियाएँ",
+    "gu": "A1 · જર્મન ક્રિયાપદો"
+  },
+  "A1 · SIMPLE GRAMMAR GUIDE": {
+    "de": "A1 · GRAMMATIKLEITFADEN",
+    "hi": "A1 · सरल व्याकरण मार्गदर्शिका",
+    "gu": "A1 · સરળ વ્યાકરણ માર્ગદર્શિકા"
+  },
+  "A1 · SENTENCE BUILDER": {
+    "de": "A1 · SATZBAU",
+    "hi": "A1 · वाक्य निर्माण",
+    "gu": "A1 · વાક્યરચના"
+  },
+  "A1 · PDF VERB TABLE": {
+    "de": "A1 · PDF-VERBTABELLE",
+    "hi": "A1 · PDF क्रिया तालिका",
+    "gu": "A1 · PDF ક્રિયાપદ કોષ્ટક"
+  },
+  "A1 · VERB EXAMPLES": {
+    "de": "A1 · VERBBEISPIELE",
+    "hi": "A1 · क्रिया उदाहरण",
+    "gu": "A1 · ક્રિયાપદ ઉદાહરણો"
+  },
+  "A1 · BUILD YOUR GERMAN": {
+    "de": "A1 · DEUTSCH AUFBAUEN",
+    "hi": "A1 · जर्मन में सुधार करें",
+    "gu": "A1 · જર્મન સુધારો"
+  },
+  "5 form fields · 3 writing points": {
+    "de": "5 Formularfelder · 3 Inhaltspunkte",
+    "hi": "5 फ़ॉर्म फ़ील्ड · 3 लेखन बिंदु",
+    "gu": "5 ફોર્મ ખાણા · 3 લેખન મુદ્દા"
+  },
+  "Complete from the given information": {
+    "de": "Mit den gegebenen Angaben ausfüllen",
+    "hi": "दी गई जानकारी से पूरा करें",
+    "gu": "આપેલી માહિતીથી પૂર્ણ કરો"
+  },
+  "Greeting, 3 points and closing": {
+    "de": "Anrede, 3 Punkte und Gruß",
+    "hi": "अभिवादन, 3 बिंदु और समापन",
+    "gu": "અભિવાદન, 3 મુદ્દા અને સમાપન"
+  },
+  "Introduce yourself; spelling/numbers": {
+    "de": "Sich vorstellen; Buchstabieren/Zahlen",
+    "hi": "परिचय दें; वर्तनी और संख्याएँ",
+    "gu": "પરિચય આપો; જોડણી અને સંખ્યાઓ"
+  },
+  "Ask and answer with topic cards": {
+    "de": "Mit Themenkarten fragen und antworten",
+    "hi": "विषय कार्ड से प्रश्न और उत्तर",
+    "gu": "વિષય કાર્ડથી પ્રશ્ન અને જવાબ"
+  },
+  "Make requests and respond": {
+    "de": "Bitten formulieren und reagieren",
+    "hi": "अनुरोध करें और उत्तर दें",
+    "gu": "વિનંતી કરો અને જવાબ આપો"
+  },
+  "About 30 words": {
+    "de": "Etwa 30 Wörter",
+    "hi": "लगभग 30 शब्द",
+    "gu": "આશરે 30 શબ્દો"
+  },
+  "About 5 minutes": {
+    "de": "Etwa 5 Minuten",
+    "hi": "लगभग 5 मिनट",
+    "gu": "આશરે 5 મિનિટ"
+  },
+  "5 statements": {
+    "de": "5 Aussagen",
+    "hi": "5 कथन",
+    "gu": "5 વિધાનો"
+  },
+  "5 missing entries": {
+    "de": "5 fehlende Angaben",
+    "hi": "5 छूटी जानकारियाँ",
+    "gu": "5 ખૂટતી વિગતો"
+  },
+  "in this practice": {
+    "de": "in dieser Übung",
+    "hi": "इस अभ्यास में",
+    "gu": "આ અભ્યાસમાં"
+  },
+  "exam parts": {
+    "de": "Prüfungsteile",
+    "hi": "परीक्षा के भाग",
+    "gu": "પરીક્ષાના વિભાગો"
+  },
+  "Three parts · group-speaking practice": {
+    "de": "Drei Teile · Sprechen in der Gruppe",
+    "hi": "तीन भाग · समूह में बोलने का अभ्यास",
+    "gu": "ત્રણ ભાગ · સમૂહમાં બોલવાનો અભ્યાસ"
+  },
+  "Reading text:": {
+    "de": "Lesetext:",
+    "hi": "पढ़ने का पाठ:",
+    "gu": "વાંચન લખાણ:"
+  },
+  "Your answer:": {
+    "de": "Deine Antwort:",
+    "hi": "आपका उत्तर:",
+    "gu": "તમારો જવાબ:"
+  },
+  "Correct answer:": {
+    "de": "Richtige Antwort:",
+    "hi": "सही उत्तर:",
+    "gu": "સાચો જવાબ:"
+  },
+  "My message is understandable and about 30 words.": {
+    "de": "Meine Nachricht ist verständlich und etwa 30 Wörter lang.",
+    "hi": "मेरा संदेश समझने योग्य और लगभग 30 शब्दों का है।",
+    "gu": "મારો સંદેશ સમજાય એવો અને આશરે 30 શબ્દોનો છે."
+  },
+  "I answered the first content point.": {
+    "de": "Ich habe den ersten Inhaltspunkt beantwortet.",
+    "hi": "मैंने पहला बिंदु पूरा किया।",
+    "gu": "મેં પ્રથમ મુદ્દો પૂર્ણ કર્યો."
+  },
+  "I answered the second content point.": {
+    "de": "Ich habe den zweiten Inhaltspunkt beantwortet.",
+    "hi": "मैंने दूसरा बिंदु पूरा किया।",
+    "gu": "મેં બીજો મુદ્દો પૂર્ણ કર્યો."
+  },
+  "I answered the third content point.": {
+    "de": "Ich habe den dritten Inhaltspunkt beantwortet.",
+    "hi": "मैंने तीसरा बिंदु पूरा किया।",
+    "gu": "મેં ત્રીજો મુદ્દો પૂર્ણ કર્યો."
+  },
+  "I used an appropriate greeting and closing.": {
+    "de": "Ich habe eine passende Anrede und einen Gruß verwendet.",
+    "hi": "मैंने उचित अभिवादन और समापन किया।",
+    "gu": "મેં યોગ્ય અભિવાદન અને સમાપન કર્યું."
+  },
+  "Stop recording": {
+    "de": "Aufnahme stoppen",
+    "hi": "रिकॉर्डिंग रोकें",
+    "gu": "રેકોર્ડિંગ રોકો"
+  },
+  "Re-record": {
+    "de": "Neu aufnehmen",
+    "hi": "फिर रिकॉर्ड करें",
+    "gu": "ફરી રેકોર્ડ કરો"
+  },
+  "Waiting for microphone permission…": {
+    "de": "Warte auf Mikrofonfreigabe…",
+    "hi": "माइक्रोफ़ोन अनुमति की प्रतीक्षा…",
+    "gu": "માઇક્રોફોન મંજૂરીની રાહ…"
+  },
+  "Microphone permission was denied. Allow microphone access in your browser to record.": {
+    "de": "Mikrofonzugriff wurde verweigert. Erlaube ihn im Browser.",
+    "hi": "माइक्रोफ़ोन की अनुमति नहीं मिली। रिकॉर्ड करने के लिए ब्राउज़र में अनुमति दें।",
+    "gu": "માઇક્રોફોનની મંજૂરી મળી નથી. રેકોર્ડ કરવા બ્રાઉઝરમાં મંજૂરી આપો."
+  },
+  "Finish the current recording first.": {
+    "de": "Beende zuerst die aktuelle Aufnahme.",
+    "hi": "पहले वर्तमान रिकॉर्डिंग पूरी करें।",
+    "gu": "પહેલાં વર્તમાન રેકોર્ડિંગ પૂર્ણ કરો."
+  },
+  "All answers saved. You can submit your speaking exam.": {
+    "de": "Alle Antworten gespeichert. Du kannst abgeben.",
+    "hi": "सभी उत्तर सहेजे गए। बोलने की परीक्षा जमा कर सकते हैं।",
+    "gu": "બધા જવાબો સાચવ્યા. બોલવાની પરીક્ષા સબમિટ કરી શકો છો."
+  },
+  "Preparing your recording…": {
+    "de": "Aufnahme wird vorbereitet…",
+    "hi": "रिकॉर्डिंग तैयार हो रही है…",
+    "gu": "રેકોર્ડિંગ તૈયાર થઈ રહ્યું છે…"
+  },
+  "There are no recorded answers to check.": {
+    "de": "Keine aufgenommenen Antworten zum Prüfen.",
+    "hi": "जाँचने के लिए कोई रिकॉर्ड उत्तर नहीं है।",
+    "gu": "તપાસવા માટે કોઈ રેકોર્ડ કરેલો જવાબ નથી."
+  },
+  "Answer saved in this tab. You can still re-record it before submitting.": {
+    "de": "Antwort in diesem Tab gespeichert. Du kannst vor der Abgabe neu aufnehmen.",
+    "hi": "उत्तर इस टैब में सहेजा गया। जमा करने से पहले फिर रिकॉर्ड कर सकते हैं।",
+    "gu": "જવાબ આ ટૅબમાં સાચવ્યો. સબમિટ કરતાં પહેલાં ફરી રેકોર્ડ કરી શકો છો."
+  },
+  "Recording ready. Listen, save this answer or re-record it.": {
+    "de": "Aufnahme fertig. Höre sie an, speichere sie oder nimm neu auf.",
+    "hi": "रिकॉर्डिंग तैयार है। सुनें, उत्तर सहेजें या फिर रिकॉर्ड करें।",
+    "gu": "રેકોર્ડિંગ તૈયાર છે. સાંભળો, જવાબ સાચવો કે ફરી રેકોર્ડ કરો."
+  },
+  "No words transcribed. You can type or correct your words on the results page.": {
+    "de": "Keine Wörter transkribiert. Du kannst sie auf der Ergebnisseite eingeben.",
+    "hi": "कोई शब्द लिप्यंतरित नहीं हुआ। परिणाम पृष्ठ पर शब्द लिख या सुधार सकते हैं।",
+    "gu": "કોઈ શબ્દ લખાણમાં આવ્યો નથી. પરિણામ પૃષ્ઠ પર શબ્દો લખી કે સુધારી શકો છો."
+  },
+  "The checker stopped unexpectedly. Please try again.": {
+    "de": "Die Prüfung wurde unerwartet beendet. Versuche es erneut.",
+    "hi": "जाँच अचानक बंद हुई। फिर प्रयास करें।",
+    "gu": "તપાસ અચાનક બંધ થઈ. ફરી પ્રયત્ન કરો."
+  },
+  "Transcript missing — type the words you said and run the check again.": {
+    "de": "Transkript fehlt – tippe deine Antwort ein und prüfe erneut.",
+    "hi": "पाठ उपलब्ध नहीं — जो कहा वह लिखें और फिर जाँचें।",
+    "gu": "લખાણ ઉપલબ્ધ નથી — જે કહ્યું તે લખો અને ફરી તપાસો."
   }
 };
