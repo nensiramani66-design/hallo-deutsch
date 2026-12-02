@@ -89,3 +89,15 @@
   .oral-review-controls button{width:100%}
   .oral-feedback-panel{padding:14px}
 }
+
+/* Compact word-card groups for Teil 2 only. */
+.oral-info-group{margin:18px 0 24px;min-width:0}
+.oral-info-theme{background:#e8f1df;border:1px solid #d0e0c6;border-radius:14px;padding:16px 19px;margin:0 0 12px}
+.oral-info-theme .oral-theme{font-size:clamp(1.35rem,3vw,1.8rem);margin:5px 0 3px;overflow-wrap:anywhere}
+.oral-info-translation{margin:0;color:#415d4d;font-size:.95rem}
+.oral-info-card{margin:10px 0;padding:clamp(13px,2.4vw,20px)}
+.oral-info-card .oral-card-heading{margin-bottom:10px;gap:8px}
+.oral-info-card .oral-keyword{font-size:clamp(1.15rem,2.8vw,1.4rem);line-height:1.35;margin:5px 0 12px;max-width:100%;overflow-wrap:anywhere;box-sizing:border-box}
+.oral-info-card .oral-recorder{padding:12px 14px}
+.oral-info-card .oral-record-status{margin-top:8px}
+@media(max-width:480px){.oral-info-theme{padding:12px 14px}.oral-info-card .oral-recorder{padding:10px}.oral-info-card .oral-record-controls button{max-width:100%;white-space:normal}}
