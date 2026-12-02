@@ -130,6 +130,11 @@
     });
     if(extra.length){fallback=basicReview(revised);fallback.errors=[...extra,...fallback.errors];}
     fallback={...fallback,points:null,taskFeedback:'Not graded: contextual review unavailable. A different valid question or request is acceptable.'};
+    const normalize=s=>s.toLocaleLowerCase('de').replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim();
+    const known=task.kind==='question'?[task.example]:[];
+    if(task.kind==='question'&&task.word==='Frühstück')known.push('Was essen Sie zum Frühstück?','Wann frühstücken Sie?','Was trinken Sie zum Frühstück?','Frühstücken Sie jeden Morgen?','Wo frühstücken Sie normalerweise?');
+    const exact=known.find(s=>s&&normalize(s)===normalize(transcript));
+    if(exact)return {corrected:exact,errors:[],complete:true,points:2,taskFeedback:'Accepted: relevant and understandable information question. Task: 1/1 · Expression: 1/1.',note:'Matched a verified valid practice question; other formulations are also allowed.'};
     if(!model)return fallback;
     try{
       const prompt=[
