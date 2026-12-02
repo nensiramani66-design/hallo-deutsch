@@ -1,0 +1,83 @@
+/* Module identity: four palettes, shared by hub, selectors and all practice sets.
+   Correct/incorrect, warning, transcript and model-answer feedback retain their own colours. */
+[data-exam-module="hoeren"] {--module-dark:#234b76;--module-accent:#376a9b;--module-pale:#dcebf9;--module-bg:#f0f5fb;--module-border:#b9cfe5;--module-ink:#193f65}
+[data-exam-module="lesen"] {--module-dark:#28533b;--module-accent:#397754;--module-pale:#dceedd;--module-bg:#f0f7ef;--module-border:#bdd8bf;--module-ink:#244d35}
+[data-exam-module="schreiben"] {--module-dark:#754a1e;--module-accent:#96642d;--module-pale:#f6e5ca;--module-bg:#fcf6ec;--module-border:#e3cda9;--module-ink:#68451e}
+[data-exam-module="sprechen"] {--module-dark:#514076;--module-accent:#715a98;--module-pale:#eae0f7;--module-bg:#f6f1fb;--module-border:#d5c5e8;--module-ink:#4b386f}
+
+.exam-page .hub-module-card[data-exam-module] {
+  background:linear-gradient(130deg,#fff 0%,var(--module-pale) 100%);
+  border-color:var(--module-border);color:var(--module-ink);
+}
+.exam-page .hub-module-card[data-exam-module] :is(h2,h3) {color:var(--module-ink)}
+.exam-page .hub-module-card[data-exam-module] .skill-icon {background:var(--module-pale);color:var(--module-dark)}
+.exam-page .hub-module-card[data-exam-module]:hover {border-color:var(--module-accent)}
+
+html[data-exam-module],html[data-exam-module] body {background:var(--module-bg)}
+html[data-exam-module] :is(.site-header,.exam-header,.site-footer,.exam-footer) {border-color:var(--module-border)}
+html[data-exam-module] :is(.exam-choice,.hoeren-set-card) {
+  background:linear-gradient(125deg,#fff,var(--module-pale));border-color:var(--module-border);color:var(--module-ink)
+}
+html[data-exam-module] .exam-choice:first-child,
+html[data-exam-module] .exam-page.hoeren-preparations .hoeren-set-card.is-active {
+  background:linear-gradient(125deg,var(--module-dark),var(--module-accent));border-color:var(--module-accent);color:#fff
+}
+html[data-exam-module] .exam-page.hoeren-preparations .hoeren-set-card:not(.is-active) {
+  background:linear-gradient(125deg,#fff,var(--module-pale));border-color:var(--module-border);color:var(--module-ink)
+}
+html[data-exam-module] :is(.choice-number,.choice-badge,.hoeren-set-number,.hoeren-set-status) {
+  background:var(--module-pale);color:var(--module-ink)
+}
+html[data-exam-module] .exam-choice:first-child :is(.choice-number,.choice-badge),
+html[data-exam-module] .exam-page.hoeren-preparations .is-active :is(.hoeren-set-number,.hoeren-set-status) {
+  background:var(--module-pale);color:var(--module-ink)
+}
+html[data-exam-module] .exam-choice:not(:first-child) :is(.choice-copy,.choice-action) {color:var(--module-ink)}
+html[data-exam-module] .exam-choice:first-child :is(.choice-copy,.choice-action) {color:#f5f4fa}
+html[data-exam-module] .exam-page.hoeren-preparations .hoeren-set-card.is-active :is(.hoeren-set-description,.hoeren-set-action) {color:#f2f6fc}
+html[data-exam-module] .exam-page.hoeren-preparations .hoeren-set-card:not(.is-active) :is(.hoeren-set-description,.hoeren-set-action) {color:var(--module-ink)}
+html[data-exam-module] :is(.exam-choice,.hoeren-set-card):hover {border-color:var(--module-accent)}
+
+html[data-exam-module] :is(.exam-hero,.exam-session,.oral-session),
+html[data-exam-module] .listening-mock :is(.hoeren-intro-heading,.hoeren-exam-bar) {
+  background:linear-gradient(125deg,var(--module-dark),var(--module-accent));border-color:var(--module-accent);color:#fff
+}
+html[data-exam-module] .exam-hero :is(.eyebrow,p,.hero-mark span,.hero-mark small),
+html[data-exam-module] :is(.session-kicker,.session-subtitle,.oral-kicker,.oral-session p),
+html[data-exam-module] .listening-mock :is(.hoeren-intro-heading .hoeren-eyebrow,.hoeren-intro-heading h1 span,.hoeren-intro-label,.hoeren-intro-summary,.hoeren-hero-stats small,.hoeren-exam-bar .hoeren-eyebrow,.hoeren-bar-right) {
+  color:#f1eef8
+}
+html[data-exam-module] :is(.hero-mark,.exam-session) {border-color:var(--module-border)}
+html[data-exam-module] :is(.session-timer,.oral-clock,.metric,.task-points,.oral-number,.oral-keyword) {
+  background:var(--module-pale);color:var(--module-ink);border-color:var(--module-border)
+}
+html[data-exam-module] :is(.exam-info,.part-card,.result-card,.oral-part,.oral-results,.oral-review-card),
+html[data-exam-module] .listening-mock :is(.hoeren-format,.hoeren-results,.hoeren-answer-box,.hoeren-question-index) {
+  border-color:var(--module-border)
+}
+html[data-exam-module] :is(.exam-info,.part-card,.oral-part) {background:linear-gradient(145deg,#fff 70%,var(--module-bg))}
+html[data-exam-module] :is(.oral-task,.oral-info-theme,.oral-recorder) {
+  background:linear-gradient(135deg,#fff,var(--module-bg));border-color:var(--module-border)
+}
+html[data-exam-module] :is(.oral-info-theme,.oral-recorder) {background:var(--module-pale)}
+html[data-exam-module] :is(.oral-theme-label,.oral-role,.oral-info-translation) {color:var(--module-ink)}
+html[data-exam-module] :is(.oral-record,.oral-again,.oral-use) {border-color:var(--module-border)}
+html[data-exam-module] .oral-record {background:var(--module-dark)!important;border-color:var(--module-dark)!important;color:#fff}
+html[data-exam-module] .oral-record:hover {background:var(--module-accent)!important}
+html[data-exam-module] :is(.exam-hero .primary,.bottom-actions .primary,.oral-final-actions .primary,.oral-review-all) {
+  background:var(--module-pale);color:var(--module-ink)
+}
+html[data-exam-module] :is(.exam-hero .primary,.bottom-actions .primary,.oral-final-actions .primary,.oral-review-all):hover {background:#fff}
+html[data-exam-module] .listening-mock :is(.hoeren-primary,.hoeren-play,.hoeren-index-button.is-current) {
+  background:var(--module-dark);border-color:var(--module-dark);color:#fff
+}
+html[data-exam-module] .listening-mock :is(.hoeren-primary,.hoeren-play):hover {background:var(--module-accent)}
+html[data-exam-module] .listening-mock #exam-timer:not(.is-urgent),
+html[data-exam-module] .listening-mock :is(.hoeren-audio-symbol,.hoeren-number-tag,.hoeren-one-mark,.hoeren-part-result,.hoeren-format-table thead) {
+  background:var(--module-pale);color:var(--module-ink);border-color:var(--module-border)
+}
+html[data-exam-module] .listening-mock .hoeren-audio-box {background:linear-gradient(135deg,var(--module-pale),var(--module-bg));border-color:var(--module-border)}
+html[data-exam-module] .listening-mock #exam-progress-bar {background:var(--module-accent)}
+html[data-exam-module] .listening-mock .hoeren-option:has(input:checked) {background:var(--module-pale);border-color:var(--module-accent);box-shadow:inset 4px 0 0 var(--module-accent)}
+html[data-exam-module] :is(.oral-progress,.option input,.hoeren-option input) {accent-color:var(--module-accent)}
+@media print {html[data-exam-module],html[data-exam-module] body{background:#fff}}
