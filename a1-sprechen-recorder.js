@@ -69,7 +69,7 @@
 
   const descriptions = {
     1:['Teil 1 · Sich vorstellen','Introduce yourself using the seven German prompts.'],
-    2:['Teil 2 · Informationen','Ask one simple German question about the Thema using the word on your card. Then give a short example answer, as if practising both sides with a partner.'],
+    2:['Teil 2 · Informationen','For each Wortkarte (keyword), ask one German question that fits the Thema (general topic). You do not need to say the theme title or every word in it. Then give a short possible reply to practise both roles.'],
     3:['Teil 3 · Bitten','Each picture card asks you to make a polite request.']
   };
   const parts = new Map();
@@ -240,15 +240,20 @@
     const heading=el('div','oral-card-heading');
     heading.append(el('span','oral-number',`TASK ${String(number).padStart(2,'0')}`),el('span','oral-role',task.part===1?'INTRODUCTION':task.part===2?'ASK & ANSWER':'REQUEST & RESPOND'));
     card.append(heading);
-    card.append(el('span','oral-theme-label','THEMA'));
-    const thema=el('h3','oral-theme',task.thema);thema.lang='de';card.append(thema);
+    if(task.part!==2){
+      card.append(el('span','oral-theme-label','THEMA'));
+      const thema=el('h3','oral-theme',task.thema);thema.lang='de';card.append(thema);
+    }else{
+      card.classList.add('oral-info-card');
+      card.append(el('span','oral-theme-label','WORTKARTE · KEYWORD'));
+    }
     if(task.picture) {
       const picture=el('div','oral-picture',task.picture);
       picture.setAttribute('role','img');
       picture.setAttribute('aria-label',task.word);
       card.append(picture);
     }
-    const keyword=el('div','oral-keyword',task.word);keyword.lang='de';card.append(keyword);
+    const keyword=el(task.part===2?'h4':'div','oral-keyword',task.word);keyword.lang='de';card.append(keyword);
     if(task.instruction)card.append(el('p','oral-instruction',task.instruction));
     const recorderBox=el('div','oral-recorder');
     const controls=el('div','oral-record-controls');
@@ -272,7 +277,29 @@
     entries.set(task.id,entry);
     return card;
   }
-  tasks.forEach((task,i)=>parts.get(task.part).append(buildTask(task,i+1)));
+  const themeTranslations={
+    'Essen und Trinken':'Food and drinks','Schule':'School','Deutschlernen':'Learning German',
+    'Urlaub':'Holidays','Familie':'Family','Wohnen':'Housing','Möbel':'Furniture',
+    'Beruf und Arbeit':'Jobs and work','Sport und Freizeit':'Sports and leisure',
+    'Einkaufen':'Shopping','Wochenende':'Weekend','Freunde':'Friends'
+  };
+  let infoGroup=null, previousTheme=null;
+  tasks.forEach((task,i)=>{
+    const card=buildTask(task,i+1);
+    if(task.part!==2){parts.get(task.part).append(card);return;}
+    if(!infoGroup||previousTheme!==task.thema){
+      infoGroup=el('section','oral-info-group');
+      const themeHead=el('header','oral-info-theme');
+      themeHead.append(el('span','oral-theme-label','THEMA · GENERAL TOPIC'));
+      const themeTitle=el('h3','oral-theme',task.thema);themeTitle.lang='de';
+      themeHead.append(themeTitle);
+      if(themeTranslations[task.thema])themeHead.append(el('p','oral-info-translation',themeTranslations[task.thema]));
+      infoGroup.append(themeHead);
+      parts.get(2).append(infoGroup);
+      previousTheme=task.thema;
+    }
+    infoGroup.append(card);
+  });
 
   const submitStatus=el('p','oral-submit-status');
   submitStatus.setAttribute('role','status');
