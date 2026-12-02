@@ -326,13 +326,40 @@
     const answered=tasks.length-missing.length;
     results.append(el('span','oral-kicker','YOUR SPRECHEN REVIEW'),el('h2','','Your speaking practice results'));
     results.append(el('p','oral-result-count',`${answered} of ${tasks.length} answers recorded · ${missing.length} not answered`));
-    results.append(el('p','', 'The German check starts automatically. Edit any misheard words in your transcript, then select “Check my German” to update the corrections. A separate A1 example is shown below each task.'));
+    results.append(el('p','', 'The German check starts automatically. Edit any misheard words in your transcript, then select “Check my German” to update the corrections. Use the separate answer key to review all question cards after submission.'));
     results.append(el('p','oral-privacy','Recording files and transcripts disappear when you leave or refresh. Download your audio if you want to keep it. This is practice feedback, not an official Goethe score.'));
     const reviewControls=el('div','oral-review-controls');
     const reviewButton=button('primary oral-review-all','Check my German',()=>reviewAll());
     const reviewStatus=el('p','oral-review-status');reviewStatus.setAttribute('role','status');
     reviewControls.append(reviewButton,reviewStatus);results.append(reviewControls);
     const editableReviews=[];
+    const cardTasks=tasks.filter(t=>t.part!==1);
+    const marks=new Map(cardTasks.filter(t=>!saved.get(t.id)).map(t=>[t.id,0]));
+    const scorePanel=el('div','oral-review-controls');
+    scorePanel.append(el('strong','','Practice marks · Teil 2 and Teil 3'));
+    const scoreText=el('p','oral-result-count');scoreText.setAttribute('role','status');
+    scorePanel.append(scoreText,el('p','oral-feedback-hint','Each card: 1 point for task fulfilment and 1 for understandable German expression. Transcript-only practice marks, not an official Goethe score. Task 1 is excluded to preserve its existing assessment.'));
+    results.append(scorePanel);
+    function refreshMarks(){
+      const graded=cardTasks.filter(t=>Number.isFinite(marks.get(t.id)));
+      const points=graded.reduce((sum,t)=>sum+marks.get(t.id),0);
+      const pending=cardTasks.length-graded.length;
+      scoreText.textContent=pending
+        ? points+' / '+(graded.length*2)+' assessed points · '+pending+' card(s) not graded · Maximum '+(cardTasks.length*2)
+        : points+' / '+(cardTasks.length*2)+' points · '+Math.round(points/(cardTasks.length*2)*100)+'%';
+    }
+    refreshMarks();
+    const key=el('section','oral-review-card');key.hidden=true;key.id='oral-answer-key';
+    key.style.display='none';
+    key.append(el('h3','','All questions and possible A1 answers'),el('p','','These are examples, not the only accepted answers. They do not affect your marks.'));
+    const keyButton=button('secondary','See all questions and model answers',()=>{
+      key.hidden=!key.hidden;key.style.display=key.hidden?'none':'';
+      keyButton.textContent=key.hidden?'See all questions and model answers':'Hide questions and model answers';
+      keyButton.setAttribute('aria-expanded',String(!key.hidden));
+      if(!key.hidden)key.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    keyButton.setAttribute('aria-expanded','false');keyButton.setAttribute('aria-controls',key.id);
+    scorePanel.append(keyButton);
     for(const [i,task] of tasks.entries()){
       const entry=entries.get(task.id);
       const card=el('article','oral-review-card');
@@ -368,9 +395,12 @@
         taskPanel.append(el('strong','','4 · Task completion'));
         const taskFeedback=el('p','oral-feedback-hint','Check your German to review task completion.');
         taskPanel.append(taskFeedback);card.append(taskPanel);
-        editableReviews.push({task,field,correction,notes,marked,explanations,taskFeedback});
+        const markLabel=el('p','oral-result-count');
+        if(task.part!==1){markLabel.textContent='Marks: pending review';taskPanel.append(markLabel);
+          field.addEventListener('input',()=>{marks.delete(task.id);markLabel.textContent='Marks: recheck edited transcript';refreshMarks();});}
+        editableReviews.push({task,field,correction,notes,marked,explanations,taskFeedback,markLabel});
       }else{
-        card.append(el('p','oral-skipped','Not answered — you can still review the model answer below.'));
+        card.append(el('p','oral-skipped',task.part===1?'Not answered — you can still review the model answer below.':'Not answered · 0 / 2 points. Model answer available in the separate answer key.'));
       }
       const details=el('details','oral-model');details.open=true;
       details.append(el('summary','',saved.get(task.id)?'5 · A1 example (not your personal answer)':'A1 example'));
@@ -381,8 +411,16 @@
         inner.append(el('strong','','Possible partner response'));
         const response=el('p','oral-german-example',task.reply);response.lang='de';inner.append(response);
       }
-      details.append(inner);card.append(details);results.append(card);
+      details.append(inner);
+      if(task.part===1)card.append(details);
+      else {
+        const solution=el('article','oral-feedback-panel');
+        solution.append(el('strong','', 'Task '+String(i+1).padStart(2,'0')+' · '+task.thema+' · '+task.word),inner);
+        key.append(solution);
+      }
+      results.append(card);
     }
+    results.append(key);
     if(!editableReviews.length){reviewButton.disabled=true;reviewStatus.textContent='There are no recorded answers to check.';}
     function renderReview(item,result,spoken){
       item.marked.replaceChildren();item.explanations.replaceChildren();
@@ -412,6 +450,11 @@
       item.correction.textContent=result.complete||errors.length?result.corrected:'No reliable corrected sentence available. Please verify the transcript and use the A1 example.';
       item.notes.textContent=result.note;
       item.taskFeedback.textContent=result.taskFeedback||'Task completion has not been evaluated.';
+      if(item.task.part!==1){
+        if(Number.isFinite(result.points)){marks.set(item.task.id,result.points);item.markLabel.textContent='Marks: '+result.points+' / 2';}
+        else {marks.delete(item.task.id);item.markLabel.textContent='Marks: not graded — contextual evaluation needed';}
+        refreshMarks();
+      }
     }
     async function reviewAll(){
       if(reviewButton.disabled)return;
@@ -424,7 +467,7 @@
       for(const item of editableReviews){
         const spoken=item.field.value.trim();
         if(!spoken)continue;
-        const basic=feedback.basicReview(spoken);
+        const basic=item.task.part===1?feedback.basicReview(spoken):await feedback.reviewCard(spoken,item.task,null);
         renderReview(item,basic,spoken);
       }
       reviewStatus.textContent='Limited checks ready. Looking for contextual on-device AI…';
@@ -434,13 +477,14 @@
           const spoken=item.field.value.trim();
           if(!spoken){
             withoutTranscript++;
+            if(item.task.part!==1){marks.delete(item.task.id);item.markLabel.textContent='Marks: not graded — transcript missing';refreshMarks();}
             item.correction.textContent='Transcript missing — type the words you said and run the check again.';
             item.notes.textContent='Your recording was saved, but the browser could not hear its text.';
             continue;
           }
           reviewed++;
           if(model)reviewStatus.textContent=`On-device AI: reviewing ${reviewed} of ${editableReviews.length}…`;
-          const result=await feedback.review(spoken,item.task,model);
+          const result=await (item.task.part===1?feedback.review(spoken,item.task,model):feedback.reviewCard(spoken,item.task,model));
           renderReview(item,result,spoken);
         }
         reviewStatus.textContent=(model?'On-device AI review complete. ':'Limited offline suggestions only; contextual AI correction is unavailable on this device. ')
