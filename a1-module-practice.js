@@ -27,14 +27,14 @@
     return;
   }
   const data = bank[index-1];
-  let running = false, submitted = false, timeRemaining = module.minutes * 60, ticker = null;
+  let running = false, submitted = false, timeRemaining = module.minutes * 60, ticker = null, deadline = 0;
   const examAnswers = {};
 
   function renderSelector(){
     document.title = `${module.name} · 10 Exam Preparations · Hallo Deutsch`;
     $('#crumb-module').textContent = module.name;
     $('#page-title').textContent = `Choose your ${module.name} exam preparation`;
-    $('#page-description').textContent = `Ten different original A1 ${module.english.toLowerCase()} practice exams. Each exam follows the Goethe-Zertifikat A1: Start Deutsch 1 task types. ${module.synopsis}`;
+    $('#page-description').textContent = `Ten different original A1 ${module.english.toLowerCase()} practice exams. Each exam uses original everyday A1 tasks. ${module.synopsis}`;
     $('#module-meta').textContent = `${module.minutes} minutes · ${module.tasks}`;
     $('#guide-link').href = module.guide;
     $('#guide-link').textContent = `Read the ${module.name} guide →`;
@@ -57,20 +57,31 @@
   $('#crumb-back').href = selectorURL;
   $('#crumb-back').textContent = `${module.name} exams`;
   $('#crumb-current').textContent = `Preparation ${index}`;
-  $('#exam-eyebrow').textContent = `GOETHE A1 · ${module.english.toUpperCase()} PRACTICE`;
+  $('#exam-eyebrow').textContent = `HALLO DEUTSCH A1 · ${module.english.toUpperCase()} PRACTICE`;
   $('#exam-title').textContent = `${module.name} · Exam ${index}`;
   $('#exam-subtitle').textContent = `${data.title}. ${module.synopsis}`;
   $('#hero-icon').textContent = module.icon;
   $('#metric-row').innerHTML = `<div class="metric"><strong>${module.minutes}</strong><small>minutes</small></div><div class="metric"><strong>${module.tasks}</strong><small>in this practice</small></div><div class="metric"><strong>${module.parts}</strong><small>exam parts</small></div>`;
   $('#parts-rows').innerHTML = parts[key].map(([part,task,format]) => `<tr><td>${part}</td><td>${task}</td><td>${format}</td></tr>`).join('');
-  $('#exam-note').textContent = key === 'sprechen' ? 'The official Goethe A1 speaking exam is a group exam without preparation time. These original topic and picture cards are for partner practice; sample answers are examples, not sentences you must memorise.' : key === 'schreiben' ? 'Goethe A1 Schreiben contains a 5-point form task and a 10-point message task. Model answers are examples only; this page does not automatically grade your German.' : 'Like the Goethe A1 model: 3 parts with 5 questions each. One point is awarded for each correct answer in this original practice.';
+  $('#exam-note').textContent = key === 'sprechen' ? 'This independent A1 speaking practice uses topic and picture cards. Sample answers are examples, not sentences you must memorise.' : key === 'schreiben' ? 'This independent A1 writing practice contains a 5-point form task and a 10-point message task. Model answers are examples only; this page does not automatically grade your German.' : 'Independent A1 reading practice: 3 parts with 5 questions each. One point is awarded for each correct answer in this original practice.';
   const heroButton = $('.exam-hero .primary');
   heroButton.addEventListener('click', begin);
   const content = $('#exam-content');
   let readingQuestions = [];
   if (key === 'lesen') renderLesen(content);
   if (key === 'schreiben') renderSchreiben(content);
-  if (key === 'sprechen') renderSprechen(content);
+  if (key === 'sprechen') {
+    renderSprechen(content);
+    const startControl=$('.exam-hero .primary');
+    startControl.hidden=true;
+    const loadingNote=one('p',{role:'status'},'Loading speaking practice…');
+    startControl.after(loadingNote);
+    const loadScript=src=>new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=reject;document.head.append(script);});
+    loadScript('a1-sprechen-local-feedback.js?v=a1qa3')
+      .then(()=>loadScript('a1-sprechen-recorder.js?v=a1qa3'))
+      .catch(()=>{loadingNote.textContent='Recorder unavailable. You can still practise speaking with a partner.';})
+      .finally(()=>{const current=$('.exam-hero .primary');if(current)current.hidden=false;if(loadingNote.textContent==='Loading speaking practice…')loadingNote.remove();});
+  }
   // A mock exam begins when the student presses Start, not while they are reading the format guide.
   content.hidden = true;
   $('#bottom-actions').hidden = true;
@@ -91,8 +102,9 @@
     const clock = one('span',{class:'session-timer',id:'clock',role:'timer','aria-live':'off','aria-label':'Time remaining'},'');
     bar.append(copy,clock);
     content.prepend(bar);
+    deadline=Date.now()+timeRemaining*1000;
     updateClock();
-    ticker = setInterval(() => {if (timeRemaining>0) timeRemaining--; updateClock(); if(timeRemaining===0){stopClock(); if(key==='lesen'){submitLesen(true);}else {const msg=one('p',{class:'notice'},'Practice time is over. You may still review your work.'); content.prepend(msg);}}},1000);
+    ticker = setInterval(() => {timeRemaining=Math.max(0,Math.ceil((deadline-Date.now())/1000)); updateClock(); if(timeRemaining===0){stopClock(); if(key==='lesen'){submitLesen(true);}else {const msg=one('p',{class:'notice'},'Practice time is over. You may still review your work.'); content.prepend(msg);}}},1000);
   }
   function updateClock(){const el=$('#clock');if(el)el.textContent=`Time left ${String(Math.floor(timeRemaining/60)).padStart(2,'0')}:${String(timeRemaining%60).padStart(2,'0')}`;}
   function stopClock(){running=false;clearInterval(ticker);}
@@ -198,13 +210,13 @@
       submitted=true;stopClock();window.HalloExamExit?.finish();
       const panel=$('#writing-review')||one('section',{class:'result-card',id:'writing-review'});panel.replaceChildren();
       panel.append(one('span',{class:'eyebrow'},'MODEL ANSWERS & SELF-REVIEW'),one('h2',{},'Check your Schreiben practice'));
-      panel.append(one('p',{},'Teil 1 · Compare each entry with the situation. Alternative spellings may also be correct.'));
+      panel.append(one('p',{},'Teil 1 · Compare each entry with the situation. Alternative spellings and equivalent answers may also be correct; compare meaning, not only exact text.'));
       const list=one('div',{class:'self-check'});
       data.fields.forEach(([label,answer],i)=>{const row=one('div',{class:'answer-key'});row.append(one('strong',{},`${i+1}. ${label}: ${answer}`));row.append(one('p',{},`Your answer: ${$(`#form${i}`).value.trim()||'—'}`));list.append(row);});panel.append(list);
       panel.append(one('h3',{},'Teil 2 · Example of a suitable message'));
       const example=one('div',{class:'answer-key'});example.append(one('p',{},data.model));panel.append(example);
-      panel.append(one('p',{},'Check your message against this list. There is no automatic Goethe grade. Ask a teacher or fluent speaker to check grammar and whether your message is understandable.'));
-      panel.append(one('p',{class:'task-hint'},'Official-style self-check: each of the three content points can contribute up to 3 marks, plus up to 1 mark for an appropriate greeting and closing. Only an examiner or teacher can assess your text reliably.'));
+      panel.append(one('p',{},'Check your message against this list. There is no automatic grade for your written message. Ask a teacher or fluent speaker to check grammar and whether your message is understandable.'));
+      panel.append(one('p',{class:'task-hint'},'Independent practice self-check: each of the three content points can contribute up to 3 marks, plus up to 1 mark for an appropriate greeting and closing. Only an examiner or teacher can assess your text reliably.'));
       const checks=one('div',{class:'self-check'});['I answered the first content point.','I answered the second content point.','I answered the third content point.','I used an appropriate greeting and closing.','My message is understandable and about 30 words.'].forEach((item,i)=>{const label=one('label');label.append(one('input',{type:'checkbox',id:`writing-check-${i}`}));label.append(one('span',{},item));checks.append(label);});panel.append(checks);
       const existing=$('#writing-review');if(!existing)content.append(panel);
       panel.scrollIntoView({behavior:'smooth'});
@@ -224,7 +236,7 @@
       'Guten Tag. Ich bin Hiro Tanaka. Ich bin 23 und komme aus Japan. Ich wohne in München. Ich spreche Japanisch, Englisch und etwas Deutsch. Ich bin Student. Ich wandere gern.',
       'Hallo. Ich heiße Fatima Hassan. Ich bin 29 Jahre alt. Ich komme aus Marokko und wohne in Nürnberg. Ich spreche Arabisch, Französisch und etwas Deutsch. Ich bin Lehrerin. Mein Hobby ist Fotografieren.'
     ];
-    const first=section(1,'Teil 1 · Sich vorstellen','Sprechen Sie laut. In der Goethe-Prüfung stellen Sie sich kurz vor. Sagen Sie Ihre persönlichen Angaben und beantworten Sie eine kurze Zusatzfrage.');
+    const first=section(1,'Teil 1 · Sich vorstellen','Sprechen Sie laut. Stellen Sie sich kurz vor. Sagen Sie Ihre persönlichen Angaben und beantworten Sie eine kurze Zusatzfrage.');
     const prompt=one('div',{class:'task-hint'},data.warmup);first.append(prompt);
     const intro=one('div',{class:'speak-card'});intro.innerHTML='<span class="topic">YOUR INTRODUCTION CARD</span><div class="keyword">Name · Alter · Land · Wohnort · Sprachen · Beruf · Hobby</div>';
     const introDetails=one('details');introDetails.append(one('summary',{},'See an A1 example introduction'));introDetails.append(one('div',{class:'example'},introductions[index-1]));intro.append(introDetails);first.append(intro);

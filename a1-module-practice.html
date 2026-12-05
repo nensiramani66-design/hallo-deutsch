@@ -4,17 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183e32">
-  <meta name="description" content="Original A1 Goethe-style reading, writing and speaking practice tests.">
+  <meta name="description" content="Original A1 independent reading, writing and speaking practice tests.">
   <title>A1 Exam Practice · Hallo Deutsch</title>
   <link rel="stylesheet" href="a1-module-practice.css?v=1">
   <link rel="stylesheet" href="a1-module-exam-enhancements.css?v=1">
-  <link rel="stylesheet" href="a1-sprechen-cards.css?v=1">
-  <link rel="stylesheet" href="a1-sprechen-recorder.css?v=20261202-4">
-  <script src="a1-module-data.js?v=20261202-audit" defer></script>
-  <script src="a1-exam-exit-guard.js?v=20261202-1" defer></script>
-  <script src="a1-module-practice.js?v=20261202-exit" defer></script>
-  <script src="a1-sprechen-recorder.js?v=20261202-exit" defer></script>
-  <script src="a1-sprechen-local-feedback.js?v=20261202-3" defer></script>
+  <script src="a1-module-data.js?v=a1qa3" defer></script>
+  <script src="a1-exam-exit-guard.js?v=a1qa3" defer></script>
+  <script src="a1-module-practice.js?v=a1qa3" defer></script>
+  <script>if(new URLSearchParams(location.search).get("module")==="sprechen"){for(const href of ["a1-sprechen-cards.css?v=1","a1-sprechen-recorder.css?v=20261202-4"]){const link=document.createElement("link");link.rel="stylesheet";link.href=href;document.head.append(link);}}</script>
   <link rel="stylesheet" href="a1-exam-mobile.css?v=2">
   <script>(() => { const m = new URLSearchParams(location.search).get('module'); if (['lesen','schreiben','sprechen'].includes(m)) document.documentElement.dataset.examModule = m; })();</script>
   <link rel="stylesheet" href="a1-exam-module-colors.css?v=20261202-1">
@@ -30,7 +27,7 @@
   <header class="site-header"><a class="brand" href="./"><span class="brand-icon">H</span><span>hallo <strong>deutsch</strong></span></a><a id="back-link" class="header-back" href="a1-exam-hub.html">← All practice exams</a></header>
   <main id="main" class="wrap">
     <nav class="crumb" aria-label="Breadcrumb"><a href="a1-exam-hub.html">Preparation menu</a><span>›</span><a id="crumb-back" href="#">Exam choices</a><span>›</span><span id="crumb-current">Exam</span></nav>
-    <section class="exam-hero"><div><span class="eyebrow" id="exam-eyebrow">GOETHE A1 · MOCK PRACTICE</span><h1 id="exam-title">A1 exam practice</h1><p id="exam-subtitle"></p><a class="primary" href="#exam-content">Start your exam <span aria-hidden="true">→</span></a></div><div class="hero-mark" aria-hidden="true"><span id="hero-icon">A1</span><small>HALLO DEUTSCH</small></div></section>
+    <section class="exam-hero"><div><span class="eyebrow" id="exam-eyebrow">HALLO DEUTSCH A1 · MOCK PRACTICE</span><h1 id="exam-title">A1 exam practice</h1><p id="exam-subtitle"></p><a class="primary" href="#exam-content">Start your exam <span aria-hidden="true">→</span></a></div><div class="hero-mark" aria-hidden="true"><span id="hero-icon">A1</span><small>HALLO DEUTSCH</small></div></section>
     <section class="exam-info" id="exam-info" aria-label="Exam format"><div class="info-head"><div><span class="eyebrow">BEFORE YOU BEGIN</span><h2>Exam at a glance</h2></div><div class="metric-row" id="metric-row"></div></div><div class="table-scroll"><table><thead><tr><th>Part</th><th>Task</th><th>Practice format</th></tr></thead><tbody id="parts-rows"></tbody></table></div><p class="subtle" id="exam-note"></p></section>
     <section id="exam-content" class="exam-content" aria-live="polite"></section>
     <div id="bottom-actions" class="bottom-actions"></div>

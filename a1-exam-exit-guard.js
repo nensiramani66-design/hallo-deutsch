@@ -31,9 +31,14 @@
   }
   function ask(url){
     if(dialog)return;
-    const de=document.documentElement.lang==='de';
-    const title=de?'Prüfung verlassen?':'Leave exam?';
-    const explanation=de?'Deine bisherigen Antworten gehen verloren. Beim nächsten Start beginnt die Zeit von vorne.':'Your current answers will be lost. The timer will restart from the beginning the next time you start an exam.';
+    const lang=document.documentElement.lang.split('-')[0];
+    const strings={
+      en:['Leave exam?','Your current answers will be lost. The timer will restart the next time you start an exam.','No, stay','Yes, leave'],
+      de:['Prüfung verlassen?','Deine bisherigen Antworten gehen verloren. Beim nächsten Start beginnt die Zeit von vorne.','Nein, bleiben','Ja, verlassen'],
+      hi:['परीक्षा छोड़ें?','आपके वर्तमान उत्तर मिट जाएंगे। अगली बार परीक्षा शुरू करने पर समय फिर से शुरू होगा।','नहीं, रुकें','हाँ, छोड़ें'],
+      gu:['પરીક્ષા છોડવી?','તમારા હાલના જવાબો ગુમાશે. આગલી વખતે પરીક્ષા શરૂ કરશો ત્યારે સમય ફરીથી શરૂ થશે.','ના, રહો','હા, છોડો']
+    };
+    const [title,explanation,stayText,leaveText]=strings[lang]||strings.en;
     if(typeof HTMLDialogElement==='undefined'||typeof HTMLDialogElement.prototype.showModal!=='function'){
       if(window.confirm(title+'\n\n'+explanation))leave(url);
       return;
@@ -45,9 +50,9 @@
     const h=document.createElement('h2');h.id='exam-exit-title';h.textContent=title;h.style.cssText='margin:0 0 12px;font-size:1.35rem';
     const p=document.createElement('p');p.id='exam-exit-copy';p.textContent=explanation;p.style.cssText='line-height:1.5;margin:0 0 22px';
     const buttons=document.createElement('div');buttons.style.cssText='display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px';
-    const no=document.createElement('button');no.type='button';no.textContent=de?'Nein, bleiben':'No, stay';
+    const no=document.createElement('button');no.type='button';no.textContent=stayText;
     no.style.cssText='min-height:44px;padding:10px 15px;border:1px solid #b9cbb4;border-radius:9px;background:#fff;color:#183e32;font:inherit;font-weight:700;cursor:pointer';
-    const yes=document.createElement('button');yes.type='button';yes.textContent=de?'Ja, verlassen':'Yes, leave';
+    const yes=document.createElement('button');yes.type='button';yes.textContent=leaveText;
     yes.style.cssText='min-height:44px;padding:10px 15px;border:1px solid #215f47;border-radius:9px;background:#215f47;color:#fff;font:inherit;font-weight:700;cursor:pointer';
     no.addEventListener('click',closeDialog);yes.addEventListener('click',()=>leave(url));
     d.addEventListener('cancel',e=>{e.preventDefault();closeDialog();});

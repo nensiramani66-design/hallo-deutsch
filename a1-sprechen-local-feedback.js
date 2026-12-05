@@ -12,7 +12,6 @@
     [/\bich\s+bin\s+studentin\b/gi,'ich bin Studentin','Capitalize German nouns.'],
     [/\bich\s+bin\s+student\b/gi,'ich bin Student','Capitalize German nouns.'],
     [/\bhello\b/gi,'Hallo','Use the German greeting Hallo.'],
-    [/\b(?:I|ich)\s+([A-ZÄÖÜ][\p{L}-]+)(?=\s+ich\b|[.!?]|$)/gu,'ich heiße $1','Introduce your name with ich heiße.'],
     [/\bich\s+komme\s+aus\s+in\s+dir\b/gi,'ich komme aus [Land bestätigen]','Possible recognition error: did you mean Indien? Confirm your country before checking again.'],
     [/\bich\s+bin\s+(\d{1,2})\s+jahr\s+alt\b/gi,'ich bin $1 Jahre alt','Use Jahre for age.'],
     [/\bich\s+möchte\s+ein\s+kaffee\b/gi,'ich möchte einen Kaffee','Kaffee is masculine; use einen in the accusative.'],
@@ -42,8 +41,6 @@
   function tidyGerman(text) {
     return text.replace(/\s+([,.!?;:])/g,'$1')
       .replace(/(^|[.!?]\s+)([a-zäöü])/g,(_,start,letter)=>start+letter.toUpperCase())
-      .replace(/\b(deutsch|englisch|spanisch|französisch|hindi)\b/gi,match=>match[0].toUpperCase()+match.slice(1).toLowerCase())
-      .replace(/\b(ich|sie|er|wir|du)\b(?=\s)/g,word=>word)
       .trim();
   }
 
@@ -65,7 +62,6 @@
     }
     corrected=tidyGerman(corrected
       .replace(/\bHallo\s+(?=ich\b)/gi,'Hallo, ')
-      .replace(/(?<=[\p{L}\d\]])\s+(?=(?:ich\s+(?:bin|heiße|komme|wohne|spreche|habe|arbeite|lerne|mag|möchte)|mein(?:e)?\s+hobbys?\b|mein\s+name\b))/giu,'. ')
       .replace(/\b(hobby|hobbys|name|jahre|studentin|student)\b/gi,w=>w[0].toUpperCase()+w.slice(1).toLowerCase()));
     if(corrected && !/[.!?]$/.test(corrected))corrected+=/^(?:wie|wo|was|wann|warum|wer|welch\w*|können|kannst|haben|hast|ist|sind|möchten|möchtest)\b/i.test(corrected)?'?':'.';
     return {
@@ -87,14 +83,14 @@
     }catch(_){return Promise.resolve(null);}
   }
 
-  function parseReview(raw) {
+  function parseReview(raw,transcript) {
     const source=String(raw).trim();
     const json=source.match(/\{[\s\S]*\}/)?.[0];
     if(!json)return null;
     try{
       const data=JSON.parse(json);
       if(typeof data.corrected!=='string'||!data.corrected.trim())return null;
-      const errors=Array.isArray(data.errors)?data.errors.filter(e=>e&&typeof e.original==='string'&&typeof e.replacement==='string'&&typeof e.explanation==='string').slice(0,30):[];
+      const errors=Array.isArray(data.errors)?data.errors.filter(e=>e&&typeof e.original==='string'&&typeof e.replacement==='string'&&typeof e.explanation==='string'&&e.original.trim()&&transcript.includes(e.original)).slice(0,30):[];
       return {corrected:data.corrected.trim(),errors,complete:true,taskFeedback:typeof data.taskFeedback==='string'?data.taskFeedback:'Review the task and model answer.',note:'Contextual on-device AI suggestion; verify uncertain transcription and grammar.'};
     }catch(_){return null;}
   }
@@ -113,7 +109,7 @@
         `Learner transcript: ${JSON.stringify(transcript.slice(0,1600))}`
       ].join('\n');
       const result=await model.prompt(prompt);
-      return parseReview(result)||fallback;
+      return parseReview(result,transcript)||fallback;
     }catch(_){return fallback;}
   }
 
@@ -121,7 +117,7 @@
   async function reviewCard(transcript,task,model){
     let fallback=basicReview(transcript);
     // Correct common inverted question patterns without comparing with a model answer.
-    const re=/\b(was|wo|wann|wie|warum)\s+sie\s+(essen|trinken|kaufen|machen|wohnen|arbeiten|lernen|spielen|lesen|fahren|frühstücken)\b/gi;
+    const re=/^\s*(was|wo|wann|wie|warum)\s+sie\s+(essen|trinken|kaufen|machen|wohnen|arbeiten|lernen|spielen|lesen|fahren|frühstücken)\b/gi;
     const extra=[];
     const revised=transcript.replace(re,(original,w,v)=>{
       const replacement=w+' '+v.toLowerCase()+' Sie';
@@ -147,7 +143,7 @@
         'Learner transcript: '+JSON.stringify(transcript.slice(0,1600))
       ].join('\n');
       const raw=await model.prompt(prompt);
-      const parsed=parseReview(raw);
+      const parsed=parseReview(raw,transcript);
       const data=JSON.parse(String(raw).match(/\{[\s\S]*\}/)[0]);
       const allowed=[0,0.5,1];
       if(!parsed)return fallback;

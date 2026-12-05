@@ -48,7 +48,7 @@
   let examClock = null;
 
   const title = el('div','oral-session');
-  title.innerHTML = '<div><span class="oral-kicker">GOETHE A1 · SPRECHEN PRACTICE</span><h2>Speak your answers</h2><p>Read the German Thema, then record what you would say.</p></div>';
+  title.innerHTML = '<div><span class="oral-kicker">HALLO DEUTSCH A1 · SPRECHEN PRACTICE</span><h2>Speak your answers</h2><p>Read the German Thema, then record what you would say.</p></div>';
   const timer = el('span','oral-clock','15:00');
   timer.setAttribute('role','timer');
   timer.setAttribute('aria-label','Practice time remaining');
@@ -323,8 +323,9 @@
     footer.hidden=false;
     document.querySelector('.exam-hero').hidden=true;
     document.querySelector('.exam-info').hidden=true;
+    const deadline=Date.now()+remaining*1000;
     examClock=setInterval(()=>{
-      if(remaining>0)remaining--;
+      remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));
       const minutes=String(Math.floor(remaining/60)).padStart(2,'0');
       const seconds=String(remaining%60).padStart(2,'0');
       timer.textContent=`${minutes}:${seconds}`;
