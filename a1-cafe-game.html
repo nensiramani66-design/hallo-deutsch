@@ -7,6 +7,7 @@
 <meta name="description" content="Practise a friendly A1 café conversation: order a drink, ask for food, and pay politely.">
 <title>Café in Berlin | Hallo Deutsch A1</title>
 <link rel="stylesheet" href="a1-games.css?v=layout2">
+<link rel="stylesheet" href="a1-cafe-game-scenes.css?v=1">
   <link rel="stylesheet" href="site-i18n.css?v=1">
   <script src="site-i18n-guides.js?v=1" defer></script>
   <script src="site-i18n-practice.js?v=1" defer></script>
@@ -25,21 +26,22 @@
 <h1>Café in Berlin</h1>
 <p>Practise a friendly A1 café conversation: order a drink, ask for food, and pay politely.</p>
 </section>
-<section class="game-panel game-start" id="game-start">
-<h2>Your table is ready.</h2><p>You are visiting a Berlin café. Read the server’s line, then choose a natural German reply. Take your time and use a hint whenever you need one.</p>
+<section class="game-panel game-start cafe-instructions" id="game-start">
+<h2>Your café adventure</h2><p>Explore ten everyday café situations. Look at each scene, read or listen to the German conversation, and choose a polite reply. Use a hint if you need help.</p>
 <div class="game-facts"><span>10 conversation turns</span><span>Everyday A1 phrases</span><span>Hints and pronunciation</span></div>
-<button class="game-primary" id="start-button" type="button">Start game <span aria-hidden="true">→</span></button>
+
 </section>
 <section class="game-panel game-play" id="game-play" aria-label="Game" hidden>
 <div class="game-progress-head"><span id="round-label" data-no-translate="true">Round 1</span><span id="score-label" data-no-translate="true">Score: 0</span></div>
 <div class="game-progress-track" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="game-progress-fill" id="progress-fill"></div></div>
+<img id="cafe-photo" class="cafe-photo" width="600" height="216" alt="" decoding="async">
 <div class="game-scene">
-<p class="game-scene-label" id="scene-label">THE SERVER SAYS</p>
+<p class="game-scene-label" id="scene-label" data-no-translate="true">THE SERVER SAYS</p>
 <p class="game-scene-line" id="scene-line" lang="de" translate="no"></p>
 <button class="game-audio" id="listen-button" type="button">🔊 Listen in German</button>
 </div>
 <p class="game-task" id="task-text" data-no-translate="true"></p>
-<p class="game-sentence" id="sentence-text"></p>
+<p class="game-sentence" id="sentence-text" hidden></p>
 <div class="game-options" id="game-options" lang="de" translate="no" role="group" aria-label="Choose your answer"></div>
 <div class="game-hint-row"><button class="game-hint-button" id="hint-button" type="button">Show a hint</button><p class="game-hint" id="hint-text" data-no-translate="true" hidden></p></div>
 <div class="game-feedback" id="game-feedback" data-no-translate="true" role="status" aria-live="polite" hidden></div>
@@ -53,6 +55,6 @@
 </section>
 <footer class="game-footer">Short practice. Real-life German. No timer.</footer>
 </main>
-<script src="a1-cafe-game.js?v=cafe10-v1" defer></script>
+<script src="a1-cafe-game.js?v=cafe-scenes-v2" defer></script>
 </body>
 </html>

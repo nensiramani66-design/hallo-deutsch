@@ -30,31 +30,31 @@ const turns=[
     }
   },
   {
-    "line": "Möchten Sie Milch und Zucker?",
-    "task": "You would like both milk and sugar.",
+    "line": "Welchen Kaffee möchten Sie?",
+    "task": "You would like a cappuccino.",
     "choices": [
-      "Ja, bitte. Ohne Milch und Zucker.",
-      "Ja, bitte. Mit Milch und Zucker.",
-      "Nein, danke. Nur Milch."
+      "Einen Espresso, bitte.",
+      "Einen Cappuccino, bitte.",
+      "Einen Tee, bitte."
     ],
     "answer": 1,
-    "hint": "Say yes, then name both things with “mit”.",
-    "note": "“Mit Milch und Zucker” means “with milk and sugar.”",
+    "hint": "Name the drink and add „bitte“.",
+    "note": "„Einen Cappuccino, bitte“ is a polite way to order a cappuccino.",
     "i18n": {
       "de": {
-        "task": "Du möchtest Milch und Zucker.",
-        "hint": "Sage Ja und nenne beides mit „mit“.",
-        "note": "„Mit Milch und Zucker“ bedeutet, dass du beides möchtest."
+        "task": "Du möchtest einen Cappuccino.",
+        "hint": "Nenne das Getränk und sage „bitte“.",
+        "note": "„Einen Cappuccino, bitte“ ist eine höfliche Bestellung."
       },
       "hi": {
-        "task": "आप दूध और चीनी दोनों चाहते हैं।",
-        "hint": "हाँ कहें और “mit” के साथ दोनों चीज़ें बोलें।",
-        "note": "“Mit Milch und Zucker” का अर्थ दूध और चीनी के साथ है।"
+        "task": "आप एक कैपुचीनो चाहते हैं।",
+        "hint": "पेय का नाम बोलें और „bitte“ जोड़ें।",
+        "note": "„Einen Cappuccino, bitte“ विनम्रता से कैपुचीनो मँगाने का तरीका है।"
       },
       "gu": {
-        "task": "તમારે દૂધ અને ખાંડ બંને જોઈએ છે.",
-        "hint": "હા કહો અને “mit” સાથે બંને વસ્તુ જણાવો.",
-        "note": "“Mit Milch und Zucker” એટલે દૂધ અને ખાંડ સાથે."
+        "task": "તમારે એક કૅપુચીનો જોઈએ છે.",
+        "hint": "પીણાનું નામ બોલો અને „bitte“ ઉમેરો.",
+        "note": "„Einen Cappuccino, bitte“ કૅપુચીનો મંગાવવાની નમ્ર રીત છે."
       }
     }
   },
@@ -62,7 +62,7 @@ const turns=[
     "line": "Und möchten Sie etwas essen?",
     "task": "You would like a croissant.",
     "choices": [
-      "Einen Croissant, bitte.",
+      "Ein Stück Kuchen, bitte.",
       "Zwei Croissants, bitte.",
       "Ein Croissant, bitte."
     ],
@@ -88,94 +88,123 @@ const turns=[
     }
   },
   {
-    "line": "Möchten Sie hier trinken oder zum Mitnehmen?",
-    "task": "You want to drink your coffee here.",
+    "line": "Kann ich Ihnen helfen?",
+    "task": "Ask politely for the menu.",
     "choices": [
-      "Ich trinke meinen Kaffee hier.",
-      "Ich nehme meinen Kaffee mit.",
-      "Ich trinke meinen Kaffee später."
+      "Die Speisekarte, bitte.",
+      "Die Rechnung, bitte.",
+      "Ein Glas Wasser, bitte."
     ],
     "answer": 0,
-    "hint": "Choose the sentence that says you are drinking your coffee here.",
-    "note": "“Ich trinke meinen Kaffee hier” means “I’m drinking my coffee here.”",
+    "hint": "„Speisekarte“ means menu.",
+    "note": "„Die Speisekarte, bitte“ is a polite way to ask for the menu.",
     "i18n": {
       "de": {
-        "task": "Du möchtest deinen Kaffee hier trinken.",
-        "hint": "Wähle die Antwort mit „hier“.",
-        "note": "„Ich trinke meinen Kaffee hier“ bedeutet, dass du im Café bleibst."
+        "task": "Bitte höflich um die Speisekarte.",
+        "hint": "Die Speisekarte zeigt Speisen und Getränke.",
+        "note": "„Die Speisekarte, bitte“ ist eine höfliche Bitte."
       },
       "hi": {
-        "task": "आप यहीं कॉफ़ी पीना चाहते हैं।",
-        "hint": "“hier” (यहाँ) वाला सही वाक्य चुनें।",
-        "note": "“Ich trinke meinen Kaffee hier” का अर्थ मैं अपनी कॉफ़ी यहीं पीता/पीती हूँ है।"
+        "task": "विनम्रता से मेन्यू माँगें।",
+        "hint": "„Speisekarte“ का अर्थ मेन्यू है।",
+        "note": "„Die Speisekarte, bitte“ मेन्यू माँगने का विनम्र तरीका है।"
       },
       "gu": {
-        "task": "તમારે કોફી અહીં જ પીવી છે.",
-        "hint": "“hier” (અહીં) વાળું સાચું વાક્ય પસંદ કરો.",
-        "note": "“Ich trinke meinen Kaffee hier” એટલે હું મારી કોફી અહીં પીઉં છું."
+        "task": "નમ્રતાથી મેનુ માગો.",
+        "hint": "„Speisekarte“ એટલે મેનુ.",
+        "note": "„Die Speisekarte, bitte“ મેનુ માગવાની નમ્ર રીત છે."
       }
     }
   },
   {
-    "line": "Möchten Sie noch etwas dazu?",
-    "task": "You would also like a glass of water.",
+    "line": "Was möchten Sie zum Kuchen trinken?",
+    "task": "You would like tea with your cake.",
     "choices": [
-      "Ein Glas Wasser, bitte.",
-      "Ein Glas Milch, bitte.",
-      "Nein, danke. Das ist alles."
+      "Einen Tee, bitte.",
+      "Einen Kaffee, bitte.",
+      "Einen Orangensaft, bitte."
     ],
     "answer": 0,
-    "hint": "Wasser means water. Use “ein Glas” for one glass.",
-    "note": "“Ein Glas Wasser, bitte” is a polite way to order a glass of water.",
+    "hint": "„Tee“ means tea.",
+    "note": "„Einen Tee, bitte“ politely orders a tea.",
     "i18n": {
       "de": {
-        "task": "Du möchtest auch ein Glas Wasser.",
-        "hint": "Wasser ist ein Getränk. Verwende „ein Glas“.",
+        "task": "Du möchtest Tee zum Kuchen trinken.",
+        "hint": "Tee ist ein Getränk.",
+        "note": "„Einen Tee, bitte“ ist eine höfliche Bestellung."
+      },
+      "hi": {
+        "task": "आप केक के साथ चाय पीना चाहते हैं।",
+        "hint": "„Tee“ का अर्थ चाय है।",
+        "note": "„Einen Tee, bitte“ चाय मँगाने का विनम्र तरीका है।"
+      },
+      "gu": {
+        "task": "તમારે કેક સાથે ચા પીવી છે.",
+        "hint": "„Tee“ એટલે ચા.",
+        "note": "„Einen Tee, bitte“ ચા મંગાવવાની નમ્ર રીત છે."
+      }
+    }
+  },
+  {
+    "line": "Trinkst du gern Kaffee?",
+    "task": "Your friend asks whether you like coffee. Say yes.",
+    "choices": [
+      "Nein, ich trinke keinen Kaffee.",
+      "Ja, sehr gern.",
+      "Ich wohne in Berlin."
+    ],
+    "answer": 1,
+    "hint": "„Gern“ expresses that you like doing something.",
+    "note": "„Ja, sehr gern“ means yes, very much.",
+    "i18n": {
+      "de": {
+        "task": "Dein Freund fragt, ob du gern Kaffee trinkst. Sage Ja.",
+        "hint": "Mit „gern“ sagst du, dass du etwas magst.",
+        "note": "„Ja, sehr gern“ ist eine natürliche bejahende Antwort."
+      },
+      "hi": {
+        "task": "आपका दोस्त पूछता है कि क्या आपको कॉफ़ी पसंद है। हाँ कहें।",
+        "hint": "„gern“ किसी काम को पसंद करने के लिए इस्तेमाल होता है।",
+        "note": "„Ja, sehr gern“ का अर्थ हाँ, बहुत पसंद है।"
+      },
+      "gu": {
+        "task": "તમારો મિત્ર પૂછે છે કે તમને કોફી ગમે છે કે નહીં. હા કહો.",
+        "hint": "„gern“ કોઈ કામ કરવું ગમે છે તે દર્શાવે છે.",
+        "note": "„Ja, sehr gern“ એટલે હા, ખૂબ ગમે છે."
+      }
+    }
+  },
+  {
+    "line": "Möchten Sie Wasser oder Orangensaft?",
+    "task": "You would like a glass of water.",
+    "choices": [
+      "Ein Glas Wasser, bitte.",
+      "Ein Glas Orangensaft, bitte.",
+      "Eine Tasse Kaffee, bitte."
+    ],
+    "answer": 0,
+    "hint": "„Wasser“ means water.",
+    "note": "„Ein Glas Wasser, bitte“ is a polite order.",
+    "i18n": {
+      "de": {
+        "task": "Du möchtest ein Glas Wasser.",
+        "hint": "Wasser ist ein Getränk.",
         "note": "„Ein Glas Wasser, bitte“ ist eine höfliche Bestellung."
       },
       "hi": {
-        "task": "आप एक गिलास पानी भी चाहते हैं।",
-        "hint": "Wasser का अर्थ पानी है। एक गिलास के लिए “ein Glas” कहें।",
-        "note": "“Ein Glas Wasser, bitte” विनम्रता से एक गिलास पानी माँगने का तरीका है।"
+        "task": "आप एक गिलास पानी चाहते हैं।",
+        "hint": "„Wasser“ का अर्थ पानी है।",
+        "note": "„Ein Glas Wasser, bitte“ पानी मँगाने का विनम्र तरीका है।"
       },
       "gu": {
-        "task": "તમારે એક ગ્લાસ પાણી પણ જોઈએ છે.",
-        "hint": "Wasser એટલે પાણી. એક ગ્લાસ માટે “ein Glas” વાપરો.",
-        "note": "“Ein Glas Wasser, bitte” નમ્ર રીતે પાણી મંગાવવાની રીત છે."
+        "task": "તમારે એક ગ્લાસ પાણી જોઈએ છે.",
+        "hint": "„Wasser“ એટલે પાણી.",
+        "note": "„Ein Glas Wasser, bitte“ પાણી મંગાવવાની નમ્ર રીત છે."
       }
     }
   },
   {
-    "line": "Haben Sie noch eine Frage?",
-    "task": "Ask how much everything costs together.",
-    "choices": [
-      "Wo ist die Toilette?",
-      "Was kostet das zusammen?",
-      "Wann schließen Sie?"
-    ],
-    "answer": 1,
-    "hint": "“Was kostet …?” asks about the price. “Zusammen” means altogether.",
-    "note": "“Was kostet das zusammen?” asks for the total price.",
-    "i18n": {
-      "de": {
-        "task": "Frage nach dem Gesamtpreis.",
-        "hint": "„Was kostet …?“ fragt nach dem Preis. „Zusammen“ bedeutet insgesamt.",
-        "note": "„Was kostet das zusammen?“ fragt nach dem Gesamtpreis."
-      },
-      "hi": {
-        "task": "पूछें कि सब मिलाकर कितने पैसे हुए।",
-        "hint": "“Was kostet …?” कीमत पूछता है। “Zusammen” का अर्थ कुल मिलाकर है।",
-        "note": "“Was kostet das zusammen?” कुल कीमत पूछने का तरीका है।"
-      },
-      "gu": {
-        "task": "બધું મળીને કેટલા પૈસા થાય તે પૂછો.",
-        "hint": "“Was kostet …?” ભાવ પૂછવા માટે છે. “Zusammen” એટલે કુલ મળીને.",
-        "note": "“Was kostet das zusammen?” કુલ કિંમત પૂછે છે."
-      }
-    }
-  },
-  {
-    "line": "Das macht sechs Euro fünfzig. Möchten Sie bar oder mit Karte zahlen?",
+    "line": "Möchten Sie bar oder mit Karte zahlen?",
     "task": "You want to pay by card.",
     "choices": [
       "Bar, bitte.",
@@ -183,81 +212,52 @@ const turns=[
       "Mit dem Handy, bitte."
     ],
     "answer": 1,
-    "hint": "“Karte” means card; answer with “mit”.",
-    "note": "“Mit Karte, bitte” means “By card, please.”",
+    "hint": "„Karte“ means card.",
+    "note": "„Mit Karte, bitte“ means by card, please.",
     "i18n": {
       "de": {
         "task": "Du möchtest mit Karte zahlen.",
         "hint": "Wähle die Antwort mit „Karte“.",
-        "note": "„Mit Karte, bitte“ ist eine höfliche Antwort an der Kasse."
+        "note": "„Mit Karte, bitte“ ist eine höfliche Antwort."
       },
       "hi": {
         "task": "आप कार्ड से भुगतान करना चाहते हैं।",
-        "hint": "“Karte” का अर्थ कार्ड है; “mit” के साथ उत्तर दें।",
-        "note": "“Mit Karte, bitte” का अर्थ कार्ड से भुगतान करना है।"
+        "hint": "„Karte“ का अर्थ कार्ड है।",
+        "note": "„Mit Karte, bitte“ का अर्थ कार्ड से भुगतान करना है।"
       },
       "gu": {
         "task": "તમારે કાર્ડથી ચૂકવણી કરવી છે.",
-        "hint": "“Karte” એટલે કાર્ડ; “mit” સાથે જવાબ આપો.",
-        "note": "“Mit Karte, bitte” એટલે કાર્ડથી ચૂકવણી કરવી છે."
+        "hint": "„Karte“ એટલે કાર્ડ.",
+        "note": "„Mit Karte, bitte“ એટલે કાર્ડથી ચૂકવણી કરવી છે."
       }
     }
   },
   {
-    "line": "Möchten Sie einen Kassenbon?",
-    "task": "You would like a receipt.",
+    "line": "Möchten Sie den Kaffee hier trinken oder zum Mitnehmen?",
+    "task": "You would like a coffee to take away.",
     "choices": [
-      "Nein, danke.",
-      "Ich möchte noch einen Kaffee.",
-      "Ja, bitte. Einen Kassenbon."
+      "Zum Mitnehmen, bitte.",
+      "Hier, bitte.",
+      "Nein, keinen Kaffee."
     ],
-    "answer": 2,
-    "hint": "“Kassenbon” means receipt. Say yes politely.",
-    "note": "“Ja, bitte. Einen Kassenbon” is a natural reply when the server offers a receipt.",
+    "answer": 0,
+    "hint": "„Zum Mitnehmen“ means to take away.",
+    "note": "„Zum Mitnehmen, bitte“ is a natural way to ask for takeaway.",
     "i18n": {
       "de": {
-        "task": "Du möchtest einen Kassenbon.",
-        "hint": "Ein Kassenbon ist der Beleg für deinen Einkauf. Sage höflich Ja.",
-        "note": "„Ja, bitte. Einen Kassenbon“ ist eine natürliche Antwort auf das Angebot."
+        "task": "Du möchtest den Kaffee mitnehmen.",
+        "hint": "„Zum Mitnehmen“ bedeutet, dass du den Kaffee mitnimmst.",
+        "note": "„Zum Mitnehmen, bitte“ ist eine natürliche Antwort."
       },
       "hi": {
-        "task": "आप रसीद चाहते हैं।",
-        "hint": "“Kassenbon” का अर्थ रसीद है। विनम्रता से हाँ कहें।",
-        "note": "रसीद की पेशकश पर “Ja, bitte. Einen Kassenbon” स्वाभाविक उत्तर है।"
+        "task": "आप कॉफ़ी साथ ले जाना चाहते हैं।",
+        "hint": "„Zum Mitnehmen“ का अर्थ साथ ले जाना है।",
+        "note": "„Zum Mitnehmen, bitte“ साथ ले जाने के लिए विनम्र अनुरोध है।"
       },
       "gu": {
-        "task": "તમારે રસીદ જોઈએ છે.",
-        "hint": "“Kassenbon” એટલે રસીદ. નમ્રતાથી હા કહો.",
-        "note": "રસીદની ઓફર પર “Ja, bitte. Einen Kassenbon” સ્વાભાવિક જવાબ છે."
-      }
-    }
-  },
-  {
-    "line": "Hier sind Ihr Kaffee, Ihr Croissant und Ihr Wasser. Guten Appetit!",
-    "task": "Thank the server.",
-    "choices": [
-      "Gern geschehen!",
-      "Bitte schön!",
-      "Danke schön!"
-    ],
-    "answer": 2,
-    "hint": "Use the short, friendly phrase for “Thank you very much.”",
-    "note": "“Danke schön” means “Thank you very much.”",
-    "i18n": {
-      "de": {
-        "task": "Bedanke dich bei der Bedienung.",
-        "hint": "Wähle eine freundliche Dankesformel.",
-        "note": "„Danke schön“ ist eine freundliche Art, sich zu bedanken."
-      },
-      "hi": {
-        "task": "सर्वर को धन्यवाद दें।",
-        "hint": "बहुत धन्यवाद कहने वाला छोटा वाक्य चुनें।",
-        "note": "“Danke schön” का अर्थ बहुत धन्यवाद है।"
-      },
-      "gu": {
-        "task": "સર્વરનો આભાર માનો.",
-        "hint": "ખૂબ આભાર કહેવા માટેનો ટૂંકો શબ્દસમૂહ પસંદ કરો.",
-        "note": "“Danke schön” એટલે ખૂબ આભાર."
+        "task": "તમારે કોફી સાથે લઈ જવી છે.",
+        "hint": "„Zum Mitnehmen“ એટલે સાથે લઈ જવા માટે.",
+        "note": "„Zum Mitnehmen, bitte“ સાથે લઈ જવા માટેનો નમ્ર જવાબ છે."
       }
     }
   },
@@ -306,10 +306,13 @@ const language=()=>document.documentElement.lang in L?document.documentElement.l
 const ui=()=>L[language()];
 const phrase=(q,k)=>q.i18n[language()]?.[k]||q[k];
 let answered=null;
+const sceneDescriptions=["A barista greets a customer at the café counter.","A customer looks at a coffee menu.","A customer looks at croissants and cakes in a display case.","A customer asks a server for the menu.","A slice of cake and a pot of tea on a café table.","Two friends talk over coffee.","A server offers water and orange juice.","A café bill and card payment terminal.","A customer holds a takeaway coffee.","A barista and customer wave goodbye."];
+const speakerLabels={en:["THE SERVER SAYS","YOUR FRIEND SAYS"],de:["DIE BEDIENUNG SAGT","DEIN FREUND SAGT"],hi:["सर्वर कहता है","आपका दोस्त कहता है"],gu:["સર્વર કહે છે","તમારો મિત્ર કહે છે"]};
 function updateLabels(){
  const q=turns[index],u=ui();
  document.getElementById("round-label").textContent=u.turn(index+1,turns.length);
  document.getElementById("score-label").textContent=u.score(score);
+ document.getElementById("scene-label").textContent=speakerLabels[language()][index===5?1:0];
  document.getElementById("task-text").textContent=phrase(q,"task");
  document.getElementById("hint-text").textContent=phrase(q,"hint");
  if(answered!==null){
@@ -345,6 +348,9 @@ function shuffleChoices(choices,correctAnswer,previousSlot){
 function say(text){if(!("speechSynthesis"in window)||!("SpeechSynthesisUtterance"in window))return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="de-DE";const v=window.speechSynthesis.getVoices().find(x=>x.lang.toLowerCase().startsWith("de"));if(v)u.voice=v;window.speechSynthesis.speak(u)}
 function render(){
  answered=null;
+ start.hidden=index!==0;
+ const photo=document.getElementById("cafe-photo");photo.alt=sceneDescriptions[index];photo.src="assets/cafe-game-scenes/question-"+String(index+1).padStart(2,"0")+".webp";
+ if("speechSynthesis" in window)window.speechSynthesis.cancel();
  const q=turns[index];const shuffled=shuffleChoices(q.choices,q.choices[q.answer],previousCorrectSlot);q.displayChoices=shuffled.ordered;q.displayAnswer=shuffled.correctSlot;previousCorrectSlot=q.displayAnswer;document.getElementById("round-label").textContent="Turn "+(index+1)+" of "+turns.length;
  document.getElementById("score-label").textContent="Score: "+score;
  const pct=Math.round(index/turns.length*100);document.getElementById("progress-fill").style.width=pct+"%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow",String(pct));
@@ -364,15 +370,16 @@ function choose(choice){
  document.getElementById("hint-button").hidden=true;document.getElementById("game-actions").hidden=false;
  answered=correct;updateLabels();
 }
-document.getElementById("start-button").addEventListener("click",()=>{start.hidden=true;play.hidden=false;render()});
+
 document.getElementById("hint-button").addEventListener("click",()=>{document.getElementById("hint-text").hidden=false});
 document.getElementById("listen-button").addEventListener("click",()=>say(turns[index].line));
 document.getElementById("next-button").addEventListener("click",()=>{
  if(answered===null||play.hidden)return;
  if(index<turns.length-1){index++;render();return}
- play.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
+ play.hidden=true;start.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
  updateResult();
 });
-document.getElementById("play-again-button").addEventListener("click",()=>{index=0;score=0;missed=[];previousCorrectSlot=-1;answered=null;results.hidden=true;start.hidden=false;document.getElementById("progress-fill").style.width="0";});
+document.getElementById("play-again-button").addEventListener("click",()=>{index=0;score=0;missed=[];previousCorrectSlot=-1;answered=null;results.hidden=true;play.hidden=false;render();});
 if(!("speechSynthesis"in window))document.getElementById("listen-button").hidden=true;
+play.hidden=false;render();
 })();

@@ -1,0 +1,16 @@
+/* Café in Berlin only. Preserve the existing café wallpaper and palette. */
+body[data-game="a1-cafe-game"] .game-hero{margin:clamp(16px,3vh,30px) 0 16px}
+body[data-game="a1-cafe-game"] .game-hero p:last-child{white-space:normal}
+body[data-game="a1-cafe-game"] .game-hero + .cafe-instructions{margin:0 0 16px;padding:16px 20px}
+body[data-game="a1-cafe-game"] .cafe-instructions h2{font-size:clamp(17px,2.4vw,22px)}
+body[data-game="a1-cafe-game"] .cafe-instructions p{margin:6px 0 10px}
+body[data-game="a1-cafe-game"] .cafe-instructions .game-facts{margin:10px 0 0}
+body[data-game="a1-cafe-game"] .game-panel.game-play{background:#faf7ed;color:#173b3b}
+body[data-game="a1-cafe-game"] .cafe-photo{display:block;width:100%;height:auto;aspect-ratio:25/9;object-fit:contain;background:#352d1f;border-radius:12px;margin:14px 0}
+body[data-game="a1-cafe-game"] .game-scene{padding:10px 0 0;border:0;background:transparent}
+body[data-game="a1-cafe-game"] .game-scene-label{font-size:11px;margin:0 0 8px;color:#79592e}
+body[data-game="a1-cafe-game"] .game-options{grid-template-columns:1fr}
+body[data-game="a1-cafe-game"] .game-choice{min-height:44px}
+body[data-game="a1-cafe-game"] .game-audio{font-size:14px;min-height:44px}
+body[data-game="a1-cafe-game"] .game-audio[hidden],body[data-game="a1-cafe-game"] .game-sentence[hidden]{display:none}
+@media(max-width:560px){body[data-game="a1-cafe-game"] .game-hero + .cafe-instructions{padding:12px 14px}}
