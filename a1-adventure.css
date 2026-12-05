@@ -194,3 +194,9 @@ body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level,body.adven
 body.adventure-page.adventure-listen.listen-first-scenes .adv-visual{padding:10px;overflow:hidden;}
 body.adventure-page.adventure-listen.listen-first-scenes .listen-question-scene{display:block;max-width:100%;width:auto;height:clamp(190px,29vw,320px);object-fit:contain;object-position:center;border-radius:10px;}
 @media(max-width:700px){body.adventure-page.adventure-listen.listen-first-scenes .listen-question-scene{height:clamp(150px,56vw,270px);}}
+
+/* Listen & Discover Level 1 only: landscape photo frame and accessible control icons. */
+body.adventure-page.adventure-listen.listen-first-scenes .adv-visual{display:block;padding:0;overflow:hidden;border-radius:12px;background:var(--light);}
+body.adventure-page.adventure-listen.listen-first-scenes .listen-question-scene{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:12px;}
+body.adventure-page.adventure-listen.listen-first-scenes .adv-actions button:is([data-act="audio"],[data-act="read"]){display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;}
+body.adventure-page.adventure-listen.listen-first-scenes .listen-control-icon{width:20px;height:20px;flex:0 0 20px;}
