@@ -982,3 +982,35 @@ Object.assign(window.HalloCommonTranslations, {
     "gu": "રમત પૂર્ણ"
   }
 });
+Object.assign(window.HalloCommonTranslations, {
+  "Solve a station mystery in ten clues by choosing the correct A1 present-tense verb forms.": {
+    "de": "Löse ein Bahnhofsrätsel in zehn Hinweisen mit den richtigen A1-Präsensformen.",
+    "hi": "सही A1 वर्तमानकाल क्रिया रूप चुनकर दस सुरागों में स्टेशन की पहेली सुलझाएँ।",
+    "gu": "સાચાં A1 વર્તમાનકાળનાં ક્રિયાપદ રૂપ પસંદ કરીને દસ સુરાગમાં સ્ટેશનની પહેલી ઉકેલો."
+  },
+  "10 clues": {
+    "de": "10 Hinweise",
+    "hi": "10 सुराग",
+    "gu": "10 સુરાગ"
+  },
+  "Standard endings, vowel changes and extra -e-": {
+    "de": "Normale Endungen, Vokalwechsel und zusätzliches -e-",
+    "hi": "सामान्य प्रत्यय, स्वर परिवर्तन और अतिरिक्त -e-",
+    "gu": "સામાન્ય પ્રત્યયો, સ્વર બદલાવ અને વધારાનું -e-"
+  },
+  "Solve a small A1 train-station mystery by choosing the correct German verb form.": {
+    "de": "Löse ein kleines A1-Bahnhofsrätsel mit der passenden deutschen Verbform.",
+    "hi": "सही जर्मन क्रिया रूप चुनकर A1 रेलवे स्टेशन की पहेली सुलझाएँ।",
+    "gu": "સાચું જર્મન ક્રિયાપદ રૂપ પસંદ કરીને A1 રેલવે સ્ટેશનની પહેલી ઉકેલો."
+  },
+  "Case file: The missing ticket.": {
+    "de": "Fallakte: Das verschwundene Ticket.",
+    "hi": "केस फ़ाइल: गुम हुआ टिकट।",
+    "gu": "કેસ ફાઇલ: ગુમ થયેલી ટિકિટ."
+  },
+  "Follow Anna through the station. Complete each clue with the correct present-tense verb form to discover what happened.": {
+    "de": "Begleite Anna durch den Bahnhof. Ergänze jeden Hinweis mit der passenden Präsensform und finde heraus, was passiert ist.",
+    "hi": "स्टेशन पर अन्ना के साथ चलें। हर सुराग में सही वर्तमानकाल क्रिया रूप भरें और जानें क्या हुआ।",
+    "gu": "સ્ટેશન પર અન્નાની સાથે ચાલો. દરેક સુરાગમાં યોગ્ય વર્તમાનકાળનું ક્રિયાપદ રૂપ ભરો અને જાણો શું થયું."
+  }
+});

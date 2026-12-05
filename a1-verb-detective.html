@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="site-i18n.css?v=1">
   <script src="site-i18n-guides.js?v=1" defer></script>
   <script src="site-i18n-practice.js?v=1" defer></script>
-  <script src="site-i18n-common.js?v=1" defer></script>
+  <script src="site-i18n-common.js?v=detective10" defer></script>
   <script src="site-i18n-extra.js?v=1" defer></script>
   <script src="site-i18n.js?v=1" defer></script>
 </head>
@@ -27,32 +27,32 @@
 </section>
 <section class="game-panel game-start" id="game-start">
 <h2>Case file: The missing ticket.</h2><p>Follow Anna through the station. Complete each clue with the correct present-tense verb form to discover what happened.</p>
-<div class="game-facts"><span>9 clues</span><span>Normal, T-D, and strong verbs</span><span>Hints and pronunciation</span></div>
+<div class="game-facts"><span>10 clues</span><span>Standard endings, vowel changes and extra -e-</span><span>Hints and pronunciation</span></div>
 <button class="game-primary" id="start-button" type="button">Start game <span aria-hidden="true">→</span></button>
 </section>
 <section class="game-panel game-play" id="game-play" aria-label="Game" hidden>
-<div class="game-progress-head"><span id="round-label">Round 1</span><span id="score-label">Score: 0</span></div>
+<div class="game-progress-head"><span id="round-label" data-no-translate="true">Round 1</span><span id="score-label" data-no-translate="true">Score: 0</span></div>
 <div class="game-progress-track" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="game-progress-fill" id="progress-fill"></div></div>
 <div class="game-scene">
-<p class="game-scene-label" id="scene-label">CLUE</p>
-<p class="game-scene-line" id="scene-line"></p>
+<p class="game-scene-label" id="scene-label" data-no-translate="true">CLUE</p>
+<p class="game-scene-line" id="scene-line" data-no-translate="true"></p>
 <button class="game-audio" id="listen-button" type="button">🔊 Listen in German</button>
 </div>
-<p class="game-task" id="task-text"></p>
-<p class="game-sentence" id="sentence-text"></p>
-<div class="game-options" id="game-options" role="group" aria-label="Choose your answer"></div>
-<div class="game-hint-row"><button class="game-hint-button" id="hint-button" type="button">Show a hint</button><p class="game-hint" id="hint-text" hidden></p></div>
-<div class="game-feedback" id="game-feedback" role="status" aria-live="polite" hidden></div>
-<div class="game-actions" id="game-actions" hidden><span class="game-score" id="turn-score"></span><button class="game-primary" id="next-button" type="button">Next <span aria-hidden="true">→</span></button></div>
+<p class="game-task" id="task-text" data-no-translate="true"></p>
+<p class="game-sentence" id="sentence-text" lang="de" translate="no"></p>
+<div class="game-options" id="game-options" lang="de" translate="no" role="group" aria-label="Choose your answer"></div>
+<div class="game-hint-row"><button class="game-hint-button" id="hint-button" type="button">Show a hint</button><p class="game-hint" id="hint-text" data-no-translate="true" hidden></p></div>
+<div class="game-feedback" id="game-feedback" data-no-translate="true" role="status" aria-live="polite" hidden></div>
+<div class="game-actions" id="game-actions" hidden><span class="game-score" id="turn-score" data-no-translate="true"></span><button class="game-primary" id="next-button" data-no-translate="true" type="button">Next <span aria-hidden="true">→</span></button></div>
 </section>
 <section class="game-panel game-results" id="game-results" hidden>
-<p class="game-eyebrow">SESSION COMPLETE</p><h2 id="result-title">Nice work!</h2>
-<div class="game-score-ring" id="final-score"></div>
-<p id="result-message"></p><ul class="game-review" id="game-review"></ul>
+<p class="game-eyebrow">SESSION COMPLETE</p><h2 id="result-title" data-no-translate="true">Nice work!</h2>
+<div class="game-score-ring" id="final-score" data-no-translate="true"></div>
+<p id="result-message" data-no-translate="true"></p><ul class="game-review" id="game-review" data-no-translate="true"></ul>
 <div class="game-results-actions"><button class="game-primary" id="play-again-button" type="button">Play again ↻</button><a class="game-secondary" href="./#a1">Back to A1</a></div>
 </section>
 <footer class="game-footer">Short practice. Real-life German. No timer.</footer>
 </main>
-<script src="a1-verb-detective.js?v=station3" defer></script>
+<script src="a1-verb-detective.js?v=station10" defer></script>
 </body>
 </html>
