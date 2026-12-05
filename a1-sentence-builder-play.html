@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="a1-games.css?v=layout3">
 <link rel="stylesheet" href="a1-sentence-builder.css?v=7">
   <link rel="stylesheet" href="site-i18n.css?v=1">
+  <link rel="stylesheet" href="a1-sentence-builder-compact.css?v=1">
   <script src="site-i18n-guides.js?v=1" defer></script>
   <script src="site-i18n-practice.js?v=1" defer></script>
   <script src="site-i18n-common.js?v=1" defer></script>
@@ -21,20 +22,14 @@
 <a class="game-back" href="a1-sentence-builder.html">← <span>All levels</span></a>
 <a class="game-brand" href="./" aria-label="Hallo Deutsch home">hallo <strong>deutsch</strong></a>
 </header>
-<section class="game-hero">
-<p class="game-eyebrow" id="sb-level-label">A1 · SENTENCE BUILDER</p>
-<h1 id="sb-level-title">Basic introduction</h1>
-<p id="sb-level-subtitle">Build a German sentence one step at a time.</p>
-</section>
 <section class="game-panel sb-board" id="sb-board" aria-label="Sentence building game">
 <div class="sb-progress">
+<div class="sb-compact-heading"><span class="sb-level-pill" id="sb-level-label">Level 1</span><h1 id="sb-level-title">Basic introduction</h1></div>
 <div class="game-progress-head"><span id="sb-round">Sentence 1 of 10</span><span id="sb-score">Score: 0</span></div>
 <div class="game-progress-track" id="sb-progressbar" role="progressbar" aria-label="Level progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="1"><div class="game-progress-fill" id="sb-progress"></div></div>
-<div class="sb-chapter-heading"><p class="sb-chapter-label" id="sb-chapter-label"></p><h2 id="sb-chapter-title"></h2><p id="sb-chapter-note"></p></div>
 </div>
 <figure class="sb-scene">
-<picture><source id="sb-phone-source" media="(max-width: 700px)"><img id="sb-scene-image" alt="" fetchpriority="high"></picture>
-<figcaption id="sb-scene-caption"></figcaption>
+<picture><img id="sb-scene-image" alt="" fetchpriority="high"></picture>
 </figure>
 <nav class="sb-question-nav" id="sb-question-nav" aria-label="Choose a sentence number"></nav>
 <section class="sb-task">
@@ -58,10 +53,9 @@
 </div>
 </section>
 </section>
-<footer class="game-footer">Take your time. Every sentence is a new step.</footer>
 </main>
 <script src="a1-sentence-builder-data.js?v=2" defer></script>
-<script src="a1-sentence-builder.js?v=6" defer></script>
+<script src="a1-sentence-builder.js?v=7-compact" defer></script>
 </body>
 </html>
 

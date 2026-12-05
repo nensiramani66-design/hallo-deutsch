@@ -29,43 +29,20 @@
   } catch (_) {}
   const $ = (id) => document.getElementById(id);
   const image = $("sb-scene-image");
-  const phoneSource = $("sb-phone-source");
-  const sceneFigure = document.querySelector(".sb-scene");
-  const taskPanel = document.querySelector(".sb-task");
-  $("sb-level-label").textContent = "A1 · " + level.label;
-  $("sb-level-title").textContent = level.title;
-  $("sb-level-subtitle").textContent = level.subtitle;
+  $("sb-level-label").textContent = "Level " + (Object.values(levels).indexOf(level) + 1);
+  $("sb-level-title").textContent = levelKey === "introduction" ? level.title : level.theme;
   document.body.dataset.level = levelKey;
   $("sb-question-picker").href = "a1-sentence-builder-questions.html?level=" + encodeURIComponent(levelKey) + "&resume=1";
   document.querySelector(".sb-explain-link").href = "a1-sentence-builder-guide.html?level=" + encodeURIComponent(levelKey);
 
-  // On phones, link the quiz panel's small rise to scrolling through the scene.
-  // The same progress is used in reverse when the learner scrolls back up.
-  let scrollFramePending = false;
-  function updatePhonePanelMotion() {
-    if (!window.matchMedia("(max-width: 700px)").matches) {
-      taskPanel.style.removeProperty("--sb-scroll-rise");
-      return;
-    }
-    const viewportHeight = window.visualViewport?.height || window.innerHeight;
-    const sceneBottom = sceneFigure.getBoundingClientRect().bottom;
-    const motionStart = viewportHeight * 0.9;
-    const motionEnd = viewportHeight * 0.55;
-    const progress = Math.max(0, Math.min(1, (motionStart - sceneBottom) / (motionStart - motionEnd)));
-    taskPanel.style.setProperty("--sb-scroll-rise", (progress * 90).toFixed(1) + "px");
+  // Keep the existing language selector, but use just one compact navigation bar.
+  const globalNav = document.querySelector(".hallo-global-nav");
+  const languageControl = globalNav?.querySelector(".hallo-global-language");
+  const compactHeader = document.querySelector(".game-header");
+  if (languageControl && compactHeader) {
+    compactHeader.appendChild(languageControl);
+    globalNav.hidden = true;
   }
-  function schedulePhonePanelMotion() {
-    if (scrollFramePending) return;
-    scrollFramePending = true;
-    requestAnimationFrame(() => {
-      updatePhonePanelMotion();
-      scrollFramePending = false;
-    });
-  }
-  window.addEventListener("scroll", schedulePhonePanelMotion, {passive:true});
-  window.addEventListener("resize", schedulePhonePanelMotion, {passive:true});
-  image.addEventListener("load", schedulePhonePanelMotion);
-  schedulePhonePanelMotion();
 
   function save() {
     try { sessionStorage.setItem(progressKey, JSON.stringify({current, score, review})); } catch (_) {}
@@ -120,12 +97,7 @@
     $("sb-score").textContent="Score: "+score;
     $("sb-progress").style.width=(((current+1)/tasks.length)*100)+"%";
     $("sb-progressbar").setAttribute("aria-valuenow",String(current+1));
-    $("sb-chapter-label").textContent=level.label+" · SCENE "+(Math.floor(current/2)+1)+" OF 5";
-    $("sb-chapter-title").textContent=level.theme;
-    $("sb-chapter-note").textContent="Question "+(current+1)+" of 10 · Build a natural German sentence.";
-    $("sb-scene-caption").textContent=scene.caption;
     image.src=scene.desktop; image.alt=scene.alt;
-    phoneSource.srcset=scene.phone;
     $("sb-prompt").textContent=task.prompt;
     $("sb-hint").textContent=task.hint;
     $("sb-hint").hidden=true; $("sb-hint-button").setAttribute("aria-expanded","false");
