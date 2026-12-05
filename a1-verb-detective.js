@@ -1,63 +1,63 @@
 (() => {
 const clues=[
   {
-    "before": "Anna ",
+    "before": "Ich ",
     "after": " einen Kaffee vor der Fahrt.",
-    "answer": "trinkt",
+    "answer": "trinke",
     "choices": [
-      "trinkt",
+      "trinke",
       "trinkst",
-      "trinken"
+      "trinkt"
     ],
-    "task": "Anna drinks a coffee before the journey.",
-    "hint": "Anna = sie. With “sie”, trinken becomes trinkt.",
+    "task": "Anna says: I drink a coffee before the journey.",
+    "hint": "With ich, trinken becomes trinke.",
     "group": "Normal verb",
     "meaning": "to drink",
     "i18n": {
       "de": {
-        "task": "Vor der Fahrt: ein Kaffee für Anna. (trinken)",
-        "hint": "Anna = sie. Bei sie heißt es trinkt.",
+        "task": "Anna spricht: ein Kaffee vor der Fahrt. (trinken)",
+        "hint": "Bei ich heißt es trinke.",
         "meaning": "trinken"
       },
       "hi": {
-        "task": "यात्रा से पहले अन्ना कॉफ़ी पीती है।",
-        "hint": "Anna = sie. sie के साथ trinken का रूप trinkt है।",
+        "task": "अन्ना कहती है: मैं यात्रा से पहले कॉफ़ी पीती हूँ।",
+        "hint": "ich के साथ trinken का रूप trinke है।",
         "meaning": "पीना"
       },
       "gu": {
-        "task": "મુસાફરી પહેલાં અન્ના કોફી પીવે છે.",
-        "hint": "Anna = sie. sie સાથે trinken નું રૂપ trinkt છે.",
+        "task": "અન્ના કહે છે: હું મુસાફરી પહેલાં કોફી પીઉં છું.",
+        "hint": "ich સાથે trinken નું રૂપ trinke છે.",
         "meaning": "પીવું"
       }
     }
   },
   {
-    "before": "Sie ",
+    "before": "Du ",
     "after": " ein Ticket online.",
-    "answer": "kauft",
+    "answer": "kaufst",
     "choices": [
       "kaufe",
-      "kauft",
+      "kaufst",
       "kaufen"
     ],
-    "task": "She buys a ticket online.",
-    "hint": "Sie (she) takes the third-person singular form of kaufen.",
+    "task": "Say to Anna: You buy a ticket online.",
+    "hint": "With du, kaufen becomes kaufst.",
     "group": "Normal verb",
     "meaning": "to buy",
     "i18n": {
       "de": {
-        "task": "Online: ein Ticket für Anna. (kaufen)",
-        "hint": "Bei sie (Singular) heißt es kauft.",
+        "task": "Zu Anna: ein Ticket online. (kaufen)",
+        "hint": "Bei du heißt es kaufst.",
         "meaning": "kaufen"
       },
       "hi": {
-        "task": "वह ऑनलाइन टिकट खरीदती है।",
-        "hint": "sie (वह) के साथ kaufen का रूप kauft है।",
+        "task": "अन्ना से कहें: तुम ऑनलाइन टिकट खरीदती हो।",
+        "hint": "du के साथ kaufen का रूप kaufst है।",
         "meaning": "खरीदना"
       },
       "gu": {
-        "task": "તે ઑનલાઇન ટિકિટ ખરીદે છે.",
-        "hint": "sie (એકવચન) સાથે kaufen નું રૂપ kauft છે.",
+        "task": "અન્નાને કહો: તું ઑનલાઇન ટિકિટ ખરીદે છે.",
+        "hint": "du સાથે kaufen નું રૂપ kaufst છે.",
         "meaning": "ખરીદવું"
       }
     }
@@ -125,63 +125,63 @@ const clues=[
     }
   },
   {
-    "before": "Sie ",
+    "before": "Wir ",
     "after": " am Gleis auf den Zug.",
-    "answer": "wartet",
+    "answer": "warten",
     "choices": [
       "wartest",
       "wartet",
       "warten"
     ],
-    "task": "She waits for the train at the platform.",
-    "hint": "warten has a stem ending in t, so this form adds an extra e: wartet.",
+    "task": "Anna and her friend say: We wait for the train at the platform.",
+    "hint": "With wir, use warten.",
     "group": "T-D verb",
     "meaning": "to wait",
     "i18n": {
       "de": {
-        "task": "Am Gleis: Anna muss noch warten. (warten)",
-        "hint": "Der Stamm wart- endet auf t. Bei sie kommt -et hinzu: wartet.",
+        "task": "Anna und ihre Freundin sprechen: am Gleis auf den Zug. (warten)",
+        "hint": "Bei wir heißt es warten.",
         "meaning": "warten"
       },
       "hi": {
-        "task": "वह प्लेटफ़ॉर्म पर ट्रेन का इंतज़ार करती है।",
-        "hint": "wart- का अंत t से होता है। sie के साथ -et जोड़ें: wartet।",
+        "task": "अन्ना और उसकी सहेली कहती हैं: हम प्लेटफ़ॉर्म पर ट्रेन का इंतज़ार करती हैं।",
+        "hint": "wir के साथ warten का रूप warten है।",
         "meaning": "इंतज़ार करना"
       },
       "gu": {
-        "task": "તે પ્લેટફોર્મ પર ટ્રેનની રાહ જુએ છે.",
-        "hint": "wart- નો અંત t થી થાય છે. sie સાથે -et ઉમેરો: wartet.",
+        "task": "અન્ના અને તેની મિત્ર કહે છે: અમે પ્લેટફોર્મ પર ટ્રેનની રાહ જોઈએ છીએ.",
+        "hint": "wir સાથે warten નું રૂપ warten છે.",
         "meaning": "રાહ જોવી"
       }
     }
   },
   {
     "before": "Der Zug ",
-    "after": " pünktlich an.",
+    "after": " am Bahnhof an.",
     "answer": "kommt",
     "choices": [
       "kommen",
       "kommst",
       "kommt"
     ],
-    "task": "The train arrives on time.",
-    "hint": "Der Zug = er. The verb is ankommen: kommt … an.",
+    "task": "The train arrives at the station.",
+    "hint": "Der Zug = er. Ankommen is separable: kommt … an.",
     "group": "Normal verb",
     "meaning": "to arrive",
     "i18n": {
       "de": {
-        "task": "Der Zug ist pünktlich. (ankommen)",
+        "task": "Der Zug erreicht den Bahnhof. (ankommen)",
         "hint": "Der Zug = er. Ankommen ist trennbar: kommt … an.",
         "meaning": "ankommen"
       },
       "hi": {
-        "task": "ट्रेन समय पर पहुँचती है।",
-        "hint": "Der Zug = er. ankommen अलग होने वाली क्रिया है: kommt … an।",
+        "task": "ट्रेन स्टेशन पर पहुँचती है।",
+        "hint": "Der Zug = er: kommt … an।",
         "meaning": "पहुँचना"
       },
       "gu": {
-        "task": "ટ્રેન સમયસર પહોંચે છે.",
-        "hint": "Der Zug = er. ankommen છૂટું પડતું ક્રિયાપદ છે: kommt … an.",
+        "task": "ટ્રેન સ્ટેશને પહોંચે છે.",
+        "hint": "Der Zug = er: kommt … an.",
         "meaning": "પહોંચવું"
       }
     }
@@ -189,123 +189,123 @@ const clues=[
   {
     "before": "Ihre Freundin ",
     "after": " den Koffer.",
-    "answer": "trägt",
+    "answer": "zieht",
     "choices": [
-      "trägt",
-      "tragen",
-      "trägst"
+      "ziehe",
+      "ziehen",
+      "zieht"
     ],
-    "task": "Her friend carries the suitcase.",
-    "hint": "tragen changes a → ä with er/sie/es.",
-    "group": "Strong verb",
-    "meaning": "to carry",
+    "task": "Her friend pulls the suitcase.",
+    "hint": "With er/sie/es, ziehen becomes zieht.",
+    "group": "Normal verb",
+    "meaning": "to pull",
     "i18n": {
       "de": {
-        "task": "Ein Koffer für ihre Freundin. (tragen)",
-        "hint": "Bei tragen wird a zu ä mit er/sie/es.",
-        "meaning": "tragen"
+        "task": "Ihre Freundin bewegt den Rollkoffer. (ziehen)",
+        "hint": "Bei er/sie/es heißt es zieht.",
+        "meaning": "ziehen"
       },
       "hi": {
-        "task": "उसकी सहेली सूटकेस उठाती है।",
-        "hint": "tragen में er/sie/es के साथ a बदलकर ä हो जाता है।",
-        "meaning": "उठाना / ले जाना"
+        "task": "उसकी सहेली सूटकेस खींचती है।",
+        "hint": "sie के साथ ziehen का रूप zieht है।",
+        "meaning": "खींचना"
       },
       "gu": {
-        "task": "તેની મિત્ર સૂટકેસ ઊંચકે છે.",
-        "hint": "tragen માં er/sie/es સાથે a બદલાઈને ä થાય છે.",
-        "meaning": "ઊંચકવું"
+        "task": "તેની મિત્ર પૈડાવાળી સૂટકેસ ખેંચે છે.",
+        "hint": "sie સાથે ziehen નું રૂપ zieht છે.",
+        "meaning": "ખેંચવું"
       }
     }
   },
   {
-    "before": "Anna ",
-    "after": " ihrer Freundin mit der Tasche.",
-    "answer": "hilft",
+    "before": "Du ",
+    "after": " deiner Freundin mit der Tasche.",
+    "answer": "hilfst",
     "choices": [
       "helfe",
-      "hilft",
+      "hilfst",
       "helfen"
     ],
-    "task": "Anna helps her friend with the bag.",
-    "hint": "helfen changes e → i with er/sie/es.",
+    "task": "Say to Anna: You help your friend with the bag.",
+    "hint": "With du, helfen changes e to i: hilfst.",
     "group": "Strong verb",
     "meaning": "to help",
     "i18n": {
       "de": {
-        "task": "Ihre Freundin braucht Hilfe. (helfen)",
-        "hint": "Bei helfen wird e zu i mit er/sie/es.",
+        "task": "Zu Anna: Deine Freundin braucht Hilfe. (helfen)",
+        "hint": "Bei du heißt es hilfst (e → i).",
         "meaning": "helfen"
       },
       "hi": {
-        "task": "अन्ना अपनी सहेली को बैग उठाने में मदद करती है।",
-        "hint": "helfen में er/sie/es के साथ e बदलकर i हो जाता है।",
+        "task": "अन्ना से कहें: तुम अपनी सहेली की बैग के साथ मदद करती हो।",
+        "hint": "du के साथ helfen का रूप hilfst है।",
         "meaning": "मदद करना"
       },
       "gu": {
-        "task": "અન્ના તેની મિત્રને બેગમાં મદદ કરે છે.",
-        "hint": "helfen માં er/sie/es સાથે e બદલાઈને i થાય છે.",
+        "task": "અન્નાને કહો: તું બેગ સાથે તારી મિત્રને મદદ કરે છે.",
+        "hint": "du સાથે helfen નું રૂપ hilfst છે.",
         "meaning": "મદદ કરવી"
       }
     }
   },
   {
-    "before": "Anna ",
-    "after": " ihr Ticket in der Tasche.",
-    "answer": "findet",
+    "before": "Ich ",
+    "after": " mein ausgedrucktes Ticket in der Tasche.",
+    "answer": "finde",
     "choices": [
-      "findest",
+      "finde",
       "findet",
       "finden"
     ],
-    "task": "Anna finds her ticket in her bag.",
-    "hint": "finden has a stem ending in d. With Anna (sie), add -et: findet.",
+    "task": "Anna says: I find my printed ticket in my bag.",
+    "hint": "With ich, finden becomes finde.",
     "group": "T-D verb",
     "meaning": "to find",
     "i18n": {
       "de": {
-        "task": "Das Ticket ist in Annas Tasche! (finden)",
-        "hint": "Der Stamm find- endet auf d. Bei Anna (sie) kommt -et hinzu: findet.",
+        "task": "Anna spricht: das ausgedruckte Ticket in ihrer Tasche. (finden)",
+        "hint": "Bei ich heißt es finde.",
         "meaning": "finden"
       },
       "hi": {
-        "task": "अन्ना को अपना टिकट बैग में मिलता है।",
-        "hint": "find- का अंत d से होता है। Anna (sie) के साथ -et जोड़ें: findet।",
-        "meaning": "ढूँढ पाना"
+        "task": "अन्ना कहती है: मुझे अपना प्रिंट किया हुआ टिकट बैग में मिलता है।",
+        "hint": "ich के साथ finden का रूप finde है।",
+        "meaning": "ढूँढना"
       },
       "gu": {
-        "task": "અન્નાને તેની ટિકિટ બેગમાં મળે છે.",
-        "hint": "find- નો અંત d થી થાય છે. Anna (sie) સાથે -et ઉમેરો: findet.",
-        "meaning": "શોધી કાઢવું"
+        "task": "અન્ના કહે છે: મને મારી છાપેલી ટિકિટ બેગમાં મળે છે.",
+        "hint": "ich સાથે finden નું રૂપ finde છે.",
+        "meaning": "શોધવું"
       }
     }
   },
   {
     "before": "Am Abend ",
-    "after": " Anna nach Hause.",
-    "answer": "fährt",
+    "after": " ihr nach Hause.",
+    "answer": "fahrt",
     "choices": [
       "fahrt",
       "fährst",
       "fährt"
     ],
-    "task": "In the evening, Anna travels home.",
-    "hint": "fahren changes a → ä with er/sie/es.",
+    "task": "Say to Anna and her friend: In the evening, you both travel home.",
+    "hint": "With ihr, fahren becomes fahrt (no vowel change).",
     "group": "Strong verb",
     "meaning": "to travel",
     "i18n": {
       "de": {
-        "task": "Am Abend geht es für Anna nach Hause. (fahren)",
-        "hint": "Bei fahren wird a zu ä mit er/sie/es.",
+        "task": "Zu Anna und ihrer Freundin: am Abend nach Hause. (fahren)",
+        "hint": "Bei ihr heißt es fahrt, ohne Vokalwechsel.",
         "meaning": "fahren"
       },
       "hi": {
-        "task": "शाम को अन्ना घर जाती है।",
-        "hint": "fahren में er/sie/es के साथ a बदलकर ä हो जाता है।",
+        "task": "अन्ना और उसकी सहेली से कहें: शाम को तुम दोनों घर जाती हो।",
+        "hint": "ihr के साथ fahren का रूप fahrt है।",
         "meaning": "वाहन से जाना"
       },
       "gu": {
-        "task": "સાંજે અન્ના ઘરે જાય છે.",
-        "hint": "fahren માં er/sie/es સાથે a બદલાઈને ä થાય છે.",
+        "task": "અન્ના અને તેની મિત્રને કહો: સાંજે તમે બંને ઘરે જાઓ છો.",
+        "hint": "ihr સાથે fahren નું રૂપ fahrt છે.",
         "meaning": "વાહનમાં જવું"
       }
     }
