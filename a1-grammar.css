@@ -32,3 +32,38 @@ html:is(:lang(hi),:lang(gu)) .eyebrow{letter-spacing:0}
   .actions .btn{flex:1 1 100%}
   footer{padding-inline:14px}
 }
+
+/* Approved forest-green progression; illustrations are inline, accessible decorative SVGs. */
+.grid>.chapter:nth-child(1){--shade-start:#F0F6EB;--shade-end:#E8F0E2}
+.grid>.chapter:nth-child(2){--shade-start:#EAF3E4;--shade-end:#DFECD8}
+.grid>.chapter:nth-child(3){--shade-start:#E3EFDC;--shade-end:#D6E7CF}
+.grid>.chapter:nth-child(4){--shade-start:#DFEDD7;--shade-end:#CFE4C6}
+.grid>.chapter:nth-child(5){--shade-start:#D4E7CE;--shade-end:#C0DDB9}
+.grid>.chapter:nth-child(6){--shade-start:#C7E0C0;--shade-end:#AED3A8}
+.grid>.chapter:nth-child(7){--shade-start:#B8D8B1;--shade-end:#A2C99A}
+.grid>.chapter:nth-child(8){--shade-start:#AACDA3;--shade-end:#92BD89}
+.grid>.chapter:nth-child(9){--shade-start:#96BE90;--shade-end:#79AD76}
+.grid>.chapter:nth-child(10){--shade-start:#3B7044;--shade-end:#2E6138}
+.grid>.chapter:nth-child(11){--shade-start:#306239;--shade-end:#245431}
+.grid>.chapter:nth-child(12){--shade-start:#1D4B31;--shade-end:#103A25}
+.grid>.chapter{--card-ink:#173528;--card-muted:#173528;--pill:#204e30;--pill-ink:#fff;--badge-bg:#ffffff70;--art-line:#17492c;--art-ink:#17492c;--art-light:#e4f2dc;--art-mid:#86b779;--art-halo:#4a8b4e24;background:linear-gradient(135deg,var(--shade-start),var(--shade-end));border:1px solid #396f3d26;color:var(--card-ink);gap:12px;min-height:188px;overflow:visible}
+.grid>.chapter:nth-child(n+10){--card-ink:#fff;--card-muted:#f1f8ed;--pill:#123b25;--pill-ink:#fff;--badge-bg:#103a25;--art-line:#d8efd1;--art-light:#205332;--art-mid:#72a96b;--art-halo:#d5ecc322;border-color:#153e2c70}
+.grid>.chapter h3{color:var(--card-ink);line-height:1.35}
+.grid>.chapter .sub{color:var(--card-muted);line-height:1.45}
+.grid>.chapter .num{background:var(--badge-bg);color:var(--card-ink)}
+.grid>.chapter .chapter-body{display:grid;grid-template-columns:minmax(0,1fr) clamp(64px,7vw,110px);gap:9px;align-items:center;min-width:0;max-width:100%}
+.grid>.chapter .chapter-copy{display:grid;gap:6px;min-width:0;max-width:100%}
+.grid>.chapter .chapter-copy>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.grid>.chapter .chapter-art{display:block;width:100%;max-width:110px;height:auto;justify-self:center;align-self:center;pointer-events:none}
+.grid>.chapter .foot{align-self:flex-start;background:var(--pill);color:var(--pill-ink);border-radius:999px;padding:8px 14px;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+.grid>.chapter:hover{border-color:#3e7950;box-shadow:0 6px 20px #163d2926}
+.grid>.chapter:focus-visible{outline:3px solid #1b5937;outline-offset:3px}
+@media(min-width:561px) and (max-width:850px){.grid>.chapter .chapter-body{grid-template-columns:minmax(0,1fr) 82px}}
+@media(max-width:560px){
+ .grid>.chapter{padding:12px;gap:9px;min-height:0}
+ .grid>.chapter .chapter-body{grid-template-columns:minmax(0,1fr);gap:8px}
+ .grid>.chapter .chapter-art{width:min(78px,70%);max-width:100%;justify-self:center}
+ .grid>.chapter .foot{padding:8px 11px;font-size:.875rem}
+ .grid>.chapter .chapter-top{gap:5px}
+}
+@media(max-width:359px){.grid>.chapter .chapter-body{grid-template-columns:minmax(0,1fr) min(74px,28%)}}
