@@ -1,1 +1,18 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183e32"><title>A1 Games · Hallo Deutsch</title><link rel="stylesheet" href="a1-adventure.css?v=6-clock-art"><script src="a1-adventure-data.js?v=1" defer></script><script src="a1-adventure.js?v=8-clock-level4" defer></script><script src="a1-game-scenery.js?v=2" defer></script><script>(()=>{const p=new URLSearchParams(location.search);if((p.get("game")==="clock"||!["city","listen"].includes(p.get("game")))&&[1,2,3,4].includes(Number(p.get("level"))))location.replace("a1-clock-level"+Number(p.get("level"))+".html")})();</script></head><body class="adventure-page"><header class="adv-header"><a href="a1-games.html" id="back">← Games</a><a href="index.html#a1" class="adv-brand">hallo <strong>deutsch</strong></a><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="hi">हिन्दी</option><option value="gu">ગુજરાતી</option></select></header><main class="adv-main" id="app"><noscript>JavaScript required.</noscript></main><footer class="adv-footer">Hallo Deutsch · A1</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183e32"><title>A1 Games · Hallo Deutsch</title><link rel="stylesheet" href="a1-adventure.css?v=6-clock-art"><script src="a1-adventure-data.js?v=1" defer></script><script src="a1-adventure.js?v=8-clock-level4" defer></script><script src="a1-game-scenery.js?v=2" defer></script><script>(()=>{const p=new URLSearchParams(location.search);if((p.get("game")==="clock"||!["city","listen"].includes(p.get("game")))&&[1,2,3,4].includes(Number(p.get("level"))))location.replace("a1-clock-level"+Number(p.get("level"))+".html")})();</script><script>(()=>{const p=new URLSearchParams(location.search);const isClock=!["city","listen"].includes(p.get("game"));const isLevel=[1,2,3,4].includes(Number(p.get("level")));if(isClock&&!isLevel)document.documentElement.classList.add("clock-emerald-overview")})();</script><style>
+/* Midnight emerald glass: only the Beat the Clock overview, not its cards or any gameplay. */
+html.clock-emerald-overview body.adventure-page {
+  --scene:none;
+  background-color:#0c2326;
+  background-image:radial-gradient(ellipse at 92% 10%,#386461 0%,transparent 49%),radial-gradient(ellipse at 8% 88%,#315d59 0%,transparent 48%),linear-gradient(145deg,#0c2326 0%,#173f40 52%,#0c2326 100%);
+  background-repeat:no-repeat;
+  background-size:cover;
+}
+html.clock-emerald-overview body.adventure-page::before {
+  background-image:none;
+}
+html.clock-emerald-overview body.adventure-page .adv-main {
+  background:rgba(255,255,255,.055);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+</style></head><body class="adventure-page"><header class="adv-header"><a href="a1-games.html" id="back">← Games</a><a href="index.html#a1" class="adv-brand">hallo <strong>deutsch</strong></a><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="hi">हिन्दी</option><option value="gu">ગુજરાતી</option></select></header><main class="adv-main" id="app"><noscript>JavaScript required.</noscript></main><footer class="adv-footer">Hallo Deutsch · A1</footer></body></html>
