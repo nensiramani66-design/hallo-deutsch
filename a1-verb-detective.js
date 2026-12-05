@@ -362,7 +362,11 @@ function say(text){if(!("speechSynthesis"in window)||!("SpeechSynthesisUtterance
 function sentence(q,filled){const p=document.getElementById("sentence-text");p.replaceChildren();p.append(document.createTextNode(q.before));if(filled){const strong=document.createElement("strong");strong.textContent=q.answer;p.append(strong)}else p.append(document.createTextNode("___"));p.append(document.createTextNode(q.after))}
 function render(){
  answered=null;
- const q=clues[index];const shuffled=shuffleChoices(q.choices,q.answer,previousCorrectSlot);q.displayChoices=shuffled.ordered;q.displayAnswer=shuffled.correctSlot;previousCorrectSlot=q.displayAnswer;document.getElementById("round-label").textContent="Clue "+(index+1)+" of "+clues.length;
+ const q=clues[index];
+ start.hidden=index!==0;
+ const photo=document.getElementById("detective-photo");photo.hidden=true;photo.onload=()=>{photo.hidden=false};photo.onerror=()=>{photo.hidden=true};photo.src="assets/verb-detective-scenes/question-"+String(index+1).padStart(2,"0")+".webp";
+ document.getElementById("listen-button").hidden=true;
+ const shuffled=shuffleChoices(q.choices,q.answer,previousCorrectSlot);q.displayChoices=shuffled.ordered;q.displayAnswer=shuffled.correctSlot;previousCorrectSlot=q.displayAnswer;document.getElementById("round-label").textContent="Clue "+(index+1)+" of "+clues.length;
  document.getElementById("score-label").textContent="Score: "+score;
  const pct=Math.round(index/clues.length*100);document.getElementById("progress-fill").style.width=pct+"%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow",String(pct));
  document.getElementById("scene-label").textContent="CLUE · "+q.group.toUpperCase();
@@ -383,17 +387,18 @@ function choose(choice){
  feedback.hidden=false;feedback.className="game-feedback"+(correct?"":" is-wrong");feedback.textContent=(correct?"Correct! ":"The correct form is “"+q.answer+"”. ")+q.hint+" (“"+q.answer+"” = "+q.meaning+")";
  document.getElementById("score-label").textContent="Score: "+score;document.getElementById("turn-score").textContent=correct?"+10 points":"Keep going";
  document.getElementById("hint-button").hidden=true;document.getElementById("game-actions").hidden=false;
- answered=correct;updateLabels();
+ answered=correct;document.getElementById("listen-button").hidden=!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window);updateLabels();
 }
-document.getElementById("start-button").addEventListener("click",()=>{start.hidden=true;play.hidden=false;render()});
+play.hidden=false;render();
 document.getElementById("hint-button").addEventListener("click",()=>{document.getElementById("hint-text").hidden=false});
-document.getElementById("listen-button").addEventListener("click",()=>{const q=clues[index];say(q.before+q.answer+q.after)});
+document.getElementById("listen-button").addEventListener("click",()=>{if(answered===null)return;const q=clues[index];say(q.before+q.answer+q.after)});
 document.getElementById("next-button").addEventListener("click",()=>{
  if(answered===null||play.hidden)return;
+ if("speechSynthesis" in window)window.speechSynthesis.cancel();
  if(index<clues.length-1){index++;render();return}
- play.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
+ play.hidden=true;start.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
  updateResult();
 });
-document.getElementById("play-again-button").addEventListener("click",()=>{index=0;score=0;missed=[];previousCorrectSlot=-1;answered=null;results.hidden=true;start.hidden=false;document.getElementById("progress-fill").style.width="0";});
+document.getElementById("play-again-button").addEventListener("click",()=>{index=0;score=0;missed=[];previousCorrectSlot=-1;answered=null;results.hidden=true;play.hidden=false;render();});
 if(!("speechSynthesis"in window))document.getElementById("listen-button").hidden=true;
 })();

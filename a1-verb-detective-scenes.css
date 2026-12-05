@@ -1,0 +1,15 @@
+/* Verb Detective only — direct start, landscape scenes and clear grammar controls. */
+body[data-game="a1-verb-detective"] .game-hero{margin:clamp(16px,3vh,30px) 0 16px}
+body[data-game="a1-verb-detective"] .game-hero + .detective-instructions{margin:0 0 16px;padding:16px 20px}
+body[data-game="a1-verb-detective"] .detective-instructions h2{font-size:clamp(17px,2.4vw,22px)}
+body[data-game="a1-verb-detective"] .detective-instructions p{margin:6px 0 10px}
+body[data-game="a1-verb-detective"] .game-panel.game-play{background:#f5f4eb;color:#173b3b}
+body[data-game="a1-verb-detective"] .detective-photo{display:block;width:100%;height:auto;aspect-ratio:32/15;object-fit:contain;background:#173b3b;border-radius:12px;margin:14px 0}
+body[data-game="a1-verb-detective"] .detective-photo[hidden],body[data-game="a1-verb-detective"] .game-audio[hidden]{display:none}
+body[data-game="a1-verb-detective"] .game-scene{padding:10px 0 0;border:0;background:transparent}
+body[data-game="a1-verb-detective"] .game-scene-label{font-size:11px;margin:0;color:#286c68}
+body[data-game="a1-verb-detective"] .game-scene-line[hidden]{display:none}
+body[data-game="a1-verb-detective"] .game-options{grid-template-columns:1fr}
+body[data-game="a1-verb-detective"] .game-choice{min-height:44px}
+body[data-game="a1-verb-detective"] .game-audio{font-size:14px;min-height:44px}
+@media(max-width:560px){body[data-game="a1-verb-detective"] .game-hero + .detective-instructions{padding:12px 14px}}

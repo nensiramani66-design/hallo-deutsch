@@ -7,6 +7,7 @@
 <meta name="description" content="Solve a small A1 train-station mystery by choosing the correct German verb form.">
 <title>Verb Detective | Hallo Deutsch A1</title>
 <link rel="stylesheet" href="a1-games.css?v=layout2">
+<link rel="stylesheet" href="a1-verb-detective-scenes.css?v=1">
   <link rel="stylesheet" href="site-i18n.css?v=1">
   <script src="site-i18n-guides.js?v=1" defer></script>
   <script src="site-i18n-practice.js?v=1" defer></script>
@@ -25,22 +26,23 @@
 <h1>Verb Detective</h1>
 <p>Solve a small A1 train-station mystery by choosing the correct German verb form.</p>
 </section>
-<section class="game-panel game-start" id="game-start">
-<h2>Case file: The missing ticket.</h2><p>Follow Anna through the station. Complete each clue with the correct present-tense verb form to discover what happened.</p>
+<section class="game-panel game-start detective-instructions" id="game-start" data-no-translate="true" lang="en">
+<h2>The mystery of the missing ticket</h2><p>Follow Anna on her railway journey through Germany. Look at each scene, read the German sentence and choose the correct present-tense verb form.</p>
 <div class="game-facts"><span>10 clues</span><span>Standard endings, vowel changes and extra -e-</span><span>Hints and pronunciation</span></div>
-<button class="game-primary" id="start-button" type="button">Start game <span aria-hidden="true">→</span></button>
+
 </section>
 <section class="game-panel game-play" id="game-play" aria-label="Game" hidden>
 <div class="game-progress-head"><span id="round-label" data-no-translate="true">Round 1</span><span id="score-label" data-no-translate="true">Score: 0</span></div>
 <div class="game-progress-track" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="game-progress-fill" id="progress-fill"></div></div>
+<img id="detective-photo" class="detective-photo" width="640" height="300" alt="" hidden>
 <div class="game-scene">
 <p class="game-scene-label" id="scene-label" data-no-translate="true">CLUE</p>
-<p class="game-scene-line" id="scene-line" data-no-translate="true"></p>
-<button class="game-audio" id="listen-button" type="button">🔊 Listen in German</button>
+<p class="game-scene-line" id="scene-line" data-no-translate="true" hidden></p>
 </div>
 <p class="game-task" id="task-text" data-no-translate="true"></p>
 <p class="game-sentence" id="sentence-text" lang="de" translate="no"></p>
 <div class="game-options" id="game-options" lang="de" translate="no" role="group" aria-label="Choose your answer"></div>
+<button class="game-audio" id="listen-button" type="button" hidden>🔊 Listen in German</button>
 <div class="game-hint-row"><button class="game-hint-button" id="hint-button" type="button">Show a hint</button><p class="game-hint" id="hint-text" data-no-translate="true" hidden></p></div>
 <div class="game-feedback" id="game-feedback" data-no-translate="true" role="status" aria-live="polite" hidden></div>
 <div class="game-actions" id="game-actions" hidden><span class="game-score" id="turn-score" data-no-translate="true"></span><button class="game-primary" id="next-button" data-no-translate="true" type="button">Next <span aria-hidden="true">→</span></button></div>
@@ -53,6 +55,6 @@
 </section>
 <footer class="game-footer">Short practice. Real-life German. No timer.</footer>
 </main>
-<script src="a1-verb-detective.js?v=station10" defer></script>
+<script src="a1-verb-detective.js?v=station-scenes1" defer></script>
 </body>
 </html>
