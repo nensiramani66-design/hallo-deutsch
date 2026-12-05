@@ -13,11 +13,12 @@ let lang="en",best={};try{lang=localStorage.getItem(key)||"en";best=JSON.parse(l
 if(game==="clock"){delete best["clock-1"];try{const v=localStorage.getItem("hallo-deutsch-clock-realistic-v1");if(v!==null&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=15)best["clock-1"]=Number(v)}catch(_){}}
 if(game==="clock"){delete best["clock-2"];try{const v=localStorage.getItem("hallo-deutsch-clock-faces-v2");if(v!==null&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=15)best["clock-2"]=Number(v)}catch(_){}}
 if(game==="clock"){delete best["clock-3"];try{const v=localStorage.getItem("hallo-deutsch-clock-dates-v4");if(v!==null&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=15)best["clock-3"]=Number(v)}catch(_){}}
+if(game==="clock"){delete best["clock-4"];try{const v=localStorage.getItem("hallo-deutsch-clock-shopping-v1");if(v!==null&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=15)best["clock-4"]=Number(v)}catch(_){}}
 const t=k=>T[k][langs.indexOf(lang)],tr=a=>a[langs.indexOf(lang)],esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),de=s=>'<span lang="de" translate="no">'+esc(s)+'</span>';
 let level=Number(params.get("level"));if(!Number.isInteger(level)||level<1||level>4)level=0;
 const app=document.getElementById("app"),selector=document.getElementById("lang");
 document.body.classList.add("adventure-"+game);
-const link=n=>game==="clock"&&(n===1||n===2||n===3)?"a1-clock-level"+n+".html":"a1-adventure.html?game="+game+(n?"&level="+n:""),bestKey=game+"-"+level;
+const link=n=>game==="clock"&&[1,2,3,4].includes(n)?"a1-clock-level"+n+".html":"a1-adventure.html?game="+game+(n?"&level="+n:""),bestKey=game+"-"+level;
 let state={phase:"intro",i:0,answers:[],played:false,reading:false,usedReading:false},questions=level?A[game][level-1]:[];
 const supported=()=>typeof speechSynthesis!=="undefined"&&typeof SpeechSynthesisUtterance!=="undefined";
 function voice(){if(!supported())return null;return speechSynthesis.getVoices().find(v=>/^de([-_]|$)/i.test(v.lang))||null;}
