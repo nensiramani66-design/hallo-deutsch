@@ -2,7 +2,8 @@
   "use strict";
   const levels = window.SENTENCE_BUILDER_LEVELS;
   const params = new URLSearchParams(location.search);
-  const levelKey = params.get("level") || "introduction";
+  const requestedLevel=params.get("level");
+  const levelKey=Object.hasOwn(levels,requestedLevel)?requestedLevel:"introduction";
   const level = levels[levelKey] || levels.introduction;
   const tasks = level.tasks;
   const progressKey = "a1SentenceBuilder_v2_" + levelKey;
@@ -10,7 +11,7 @@
   if (params.get("restart") === "1") {
     try { sessionStorage.removeItem(progressKey); sessionStorage.removeItem(resultKey); } catch (_) {}
   }
-  let current = Math.max(0, Math.min(tasks.length - 1, Number(params.get("question") || 1) - 1));
+  let current = Math.max(0, Math.min(tasks.length - 1, (Number.parseInt(params.get("question")||"1",10)||1) - 1));
   let score = 0;
   let attempts = 0;
   let hintShown = false;
@@ -74,8 +75,13 @@
   function makeBank(task){return shuffle(lexical(task.target).map((word,id)=>({word,id})));}
   function localize(){
     const task=tasks[current],l=labels();
-    for(const id of ["sb-prompt","sb-hint","sb-level-title","sb-feedback"]){$(id).setAttribute("data-no-translate","true");}
+    for(const id of ["sb-prompt","sb-hint","sb-level-title","sb-feedback","sb-level-label","sb-round","sb-score","sb-next-button","sb-explain-link"]){$(id).setAttribute("data-no-translate","true");}
     $("sb-level-title").textContent=l.title;$("sb-prompt").textContent=local(task,"prompt");$("sb-hint").textContent=local(task,"hint");
+    $("sb-level-label").textContent=ui("Level ","Stufe ","स्तर ","સ્તર ")+(Object.values(levels).indexOf(level)+1);
+    $("sb-round").textContent=ui("Sentence ","Satz ","वाक्य ","વાક્ય ")+(current+1)+ui(" of "," von "," / "," / ")+tasks.length;
+    $("sb-score").textContent=ui("Score: ","Punkte: ","अंक: ","ગુણ: ")+score+"/"+(tasks.length*10);
+    $("sb-next-button").textContent=(current===tasks.length-1?ui("Submit sentences","Sätze abgeben","वाक्य जमा करें","વાક્યો સબમિટ કરો"):ui("Next sentence","Nächster Satz","अगला वाक्य","આગળનું વાક્ય"))+" →";
+    $("sb-explain-link").textContent=ui("Why is it built this way? Read the simple explanation →","Warum ist der Satz so aufgebaut? Einfache Erklärung →","यह वाक्य इस तरह क्यों बना है? सरल व्याख्या पढ़ें →","વાક્ય આ રીતે કેમ બન્યું છે? સરળ સમજૂતી વાંચો →");
     if(!$("sb-feedback").hidden)$("sb-feedback").textContent=review[current].answeredCorrectly?l.correct+" "+local(task,"note"):l.wrong;
     const empty=document.querySelector(".sb-empty-note");if(empty){empty.setAttribute("data-no-translate","true");empty.textContent=l.empty;}
   }
@@ -142,7 +148,7 @@
   $("sb-hint-button").addEventListener("click",()=>{
     const node=$("sb-hint"); node.hidden=!node.hidden;
     $("sb-hint-button").setAttribute("aria-expanded",String(!node.hidden));
-    if(!node.hidden)hintShown=true;
+    if(!node.hidden){hintShown=true;review[current].hintUsed=true;save();}
   });
   $("sb-reset-button").addEventListener("click",()=>{
     if(locked)return;
@@ -156,7 +162,7 @@
     const record=review[current];
     locked=true;
     if(correct){
-      if(!record.answeredCorrectly)score+=(attempts===0&&!hintShown?10:5);
+      if(!record.answeredCorrectly)score+=(attempts===0&&!hintShown&&!record.hintUsed&&!record.wrongAttempts.length?10:5);
       record.answeredCorrectly=true; record.correctSentence=built;
       showFeedback(labels().correct+" "+local(task,"note"),false);
       $("sb-answer-zone").classList.add("is-correct");
@@ -173,12 +179,12 @@
     }
     $("sb-check-button").hidden=true; $("sb-next-button").hidden=false;
     $("sb-next-button").textContent=current===tasks.length-1?"Submit sentences →":"Next sentence →";
-    $("sb-score").textContent="Score: "+score; save(); renderTiles();
+    $("sb-score").textContent="Score: "+score; save(); renderTiles(); localize();
   });
   $("sb-next-button").addEventListener("click",()=>{
     if(current===tasks.length-1){
       const report={level:levelKey,title:level.title,score,questions:tasks.map((task,index)=>({
-        number:index+1,prompt:task.prompt,correctSentence:task.target,
+        number:index+1,prompt:task.prompt,correctSentence:review[index].correctSentence||task.target,
         answeredCorrectly:Boolean(review[index].answeredCorrectly),
         wrongAttempts:review[index].wrongAttempts||[]
       }))};
