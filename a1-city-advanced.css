@@ -1,0 +1,29 @@
+/* Only Explore Germany levels 2–4, keeping Level 1 intact. */
+body.adventure-page.city-advanced.city-level-2{--cb:#0d292e;--cp:#173f45;--cs:#204b50;--ca:#e8bc78;--cf:#fff5e3;--cm:#b9d8d1;--ce:#3f6666;--ci:#122d32;--theme:var(--ca)}
+body.adventure-page.city-advanced.city-level-3{--cb:#281222;--cp:#482235;--cs:#53293f;--ca:#f4c56f;--cf:#fff0df;--cm:#e4bed0;--ce:#85546a;--ci:#391c29;--theme:var(--ca)}
+body.adventure-page.city-advanced.city-level-4{--cb:#102e24;--cp:#214a39;--cs:#285441;--ca:#dce7a8;--cf:#fff8e9;--cm:#c5dbc8;--ce:#517764;--ci:#17392c;--theme:var(--ca)}
+body.adventure-page.city-advanced{background:radial-gradient(ellipse at 92% 10%,var(--cp),transparent 65%),var(--cb);color:var(--cf);--panel-ink:var(--cf);--panel-muted:var(--cm)}
+body.city-advanced .adv-header{background:var(--cb);border-color:var(--ce)}
+body.city-advanced .adv-header select{background:var(--cp);color:var(--cf);border-color:var(--ce)}
+body.city-advanced :is(.city-title,.city-prompt,.city-meta strong,.city-feedback p){color:var(--cf)}
+body.city-advanced :is(.city-kicker,.city-scenario,.adv-score){color:var(--ca)}
+body.city-advanced :is(.city-note,.city-footer-note,.city-meta,.city-back,.adv-footer){color:var(--cm)}
+body.city-advanced .city-question{background:var(--cp);border-color:var(--ce)}
+body.city-advanced .city-scene{background:var(--cs);border-color:var(--ce);align-items:center;justify-content:center}
+body.city-advanced .city-scene .city-note{align-self:flex-start;padding:0 6px}
+body.city-advanced .city-photo{width:100%;height:auto;max-height:520px;aspect-ratio:auto;object-fit:contain;background:var(--cb)}
+body.city-advanced .city-audio{border-color:var(--ce);color:var(--cf)}
+body.city-advanced .city-option{background:var(--cf);color:var(--ci)}
+body.city-advanced .city-option:not(:disabled):hover{background:var(--cf);border-color:var(--ca)}
+body.city-advanced .city-option.correct{background:#c9f4e3;color:#144e3b;border-color:#32a47c}
+body.city-advanced .city-option.incorrect{background:#ffe5e1;color:#822e2e;border-color:#d16b65}
+body.city-advanced .adv-progress{background:var(--cs)}
+body.city-advanced .adv-progress span{background:var(--ca)}
+body.city-advanced :is(.city-next,.adv-button:not(.alt)){background:var(--ca);color:var(--ci)}
+body.city-advanced .city-feedback{background:var(--cb);border-color:var(--ce)}
+body.adventure-page.city-advanced .adv-main .adv-panel{background:var(--cp);color:var(--cf);border-color:var(--ce)}
+body.adventure-page.city-advanced .adv-main .adv-panel :is(h1,h2,h3,strong){color:var(--cf)}
+body.adventure-page.city-advanced .adv-main .adv-panel .adv-small{color:var(--cm)}
+body.city-advanced .adv-button.alt{background:var(--cs);color:var(--cf);border-color:var(--ce)}
+body.city-advanced :is(button,a,select):focus-visible{outline-color:var(--ca)}
+@media(max-width:760px){body.city-advanced .city-photo{max-height:420px;aspect-ratio:auto;}}
