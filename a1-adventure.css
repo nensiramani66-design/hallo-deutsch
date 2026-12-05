@@ -115,3 +115,33 @@ body.adventure-page .adv-main :is(.adv-level,.adv-panel) .adv-small{color:var(--
 body.adventure-page .adv-main .adv-level .adv-badge{color:var(--theme);text-shadow:none}
 body.adventure-page .adv-main .adv-panel a.adv-button:not(.alt){color:#fff}
 body.adventure-page .adv-main .adv-panel a.adv-button.alt{color:var(--theme)}
+
+/* Approved Beat the Clock overview backgrounds only. No gameplay or other game styling changes. */
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(1){--clock-level-art:url("assets/beat-clock-level-01-numbers.webp");}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(2){--clock-level-art:url("assets/beat-clock-level-02-clock-faces.webp");}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(3){--clock-level-art:url("assets/beat-clock-level-03-dates-and-appointments.webp");}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(4){--clock-level-art:url("assets/beat-clock-level-04-prices-and-phone-numbers.webp");}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:hover{
+ background-color:#111d20;
+ background-image:linear-gradient(90deg,rgba(13,23,26,.32) 0%,rgba(13,23,26,.24) 51%,rgba(13,23,26,0) 84%),var(--clock-level-art);
+ background-position:center,right center;
+ background-size:cover;
+ background-repeat:no-repeat;
+ border-color:#cdb48b80;
+ color:#fff;
+ grid-template-columns:minmax(0,62%);
+ backdrop-filter:none;
+ -webkit-backdrop-filter:none;
+ align-content:center;
+ min-height:160px;
+}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:hover{border-color:#f0d39e;box-shadow:0 10px 28px #0005}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level>strong{color:#fff;font-weight:750;line-height:1.35;text-shadow:0 1px 3px #10191c;}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level .adv-small{color:#f3f0e9;text-shadow:0 1px 3px #10191c;}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level .adv-badge{color:#efd09c;text-shadow:0 1px 3px #10191c;}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level .adv-badge:last-child{color:#382512;background:#f3dfb8;border-radius:8px;padding:8px 11px;width:fit-content;max-width:100%;text-shadow:none;line-height:1.4;}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:focus-visible{outline:3px solid #f3dfb8;outline-offset:3px;}
+@media(max-width:560px){
+ body.adventure-page.adventure-clock .adv-main .adv-grid{grid-template-columns:minmax(0,1fr);}
+ body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:hover{grid-template-columns:minmax(0,64%);min-height:160px;background-image:linear-gradient(90deg,rgba(13,23,26,.89),rgba(13,23,26,.73) 55%,rgba(13,23,26,.08) 94%),var(--clock-level-art);}
+}
