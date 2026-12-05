@@ -250,20 +250,20 @@ const clues=[
   },
   {
     "before": "Ich ",
-    "after": " mein ausgedrucktes Ticket in der Tasche.",
+    "after": " mein Ticket in der Tasche.",
     "answer": "finde",
     "choices": [
       "finde",
       "findet",
       "finden"
     ],
-    "task": "Anna says: I find my printed ticket in my bag.",
+    "task": "Anna says: I find my ticket in my bag.",
     "hint": "With ich, finden becomes finde.",
     "group": "T-D verb",
     "meaning": "to find",
     "i18n": {
       "de": {
-        "task": "Anna spricht: das ausgedruckte Ticket in ihrer Tasche. (finden)",
+        "task": "Anna spricht: das Ticket in ihrer Tasche. (finden)",
         "hint": "Bei ich heißt es finde.",
         "meaning": "finden"
       },
@@ -343,14 +343,11 @@ function updateResult(){
 }
 document.getElementById("hallo-global-language")?.addEventListener("change",()=>{if(!play.hidden)updateLabels();if(!results.hidden)updateResult();});
 
-async function loadStationArtwork(){
+/* Direct compressed JPEG backgrounds, preserving the approved artwork. */
+function loadStationArtwork(){
  const phone=window.matchMedia("(max-width:560px)");
- const load=async()=>{
-  const path=phone.matches?"assets/verb-detective-phone.png.b64":"assets/verb-detective-desktop.png.b64";
-  try{const response=await fetch(path);if(!response.ok)return;const encoded=await response.text();const binary=atob(encoded.trim());const bytes=new Uint8Array(binary.length);for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);const imageUrl=URL.createObjectURL(new Blob([bytes],{type:"image/png"}));document.body.style.setProperty("--station-image",'url("'+imageUrl+'")')}catch(error){/* Keep the gradient background if artwork cannot load. */}
- };
- await load();
- if(phone.addEventListener)phone.addEventListener("change",load);
+ const load=()=>document.body.style.setProperty("--station-image",'url("assets/verb-detective-'+(phone.matches?"phone":"desktop")+'-optimized.jpg")');
+ load();if(phone.addEventListener)phone.addEventListener("change",load);
 }
 loadStationArtwork();
 function shuffleChoices(choices,correctAnswer,previousSlot){

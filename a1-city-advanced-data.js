@@ -160,7 +160,7 @@ window.CITY_ADVANCED={
       "scene": "Rathaus"
     },
     {
-      "prompt": "Gehen Sie zuerst nach rechts, dann geradeaus. Welches Geschäft sehen Sie auf dem Bild?",
+      "prompt": "Gehen Sie zuerst nach rechts, dann geradeaus. Welches Gebäude sehen Sie auf dem Bild?",
       "answer": "Post",
       "options": [
         "Post",
@@ -168,7 +168,7 @@ window.CITY_ADVANCED={
         "Apotheke"
       ],
       "detail": "Auf dem gelben Schild steht „Post“.",
-      "audio": "Gehen Sie zuerst nach rechts, dann geradeaus. Welches Geschäft sehen Sie auf dem Bild?",
+      "audio": "Gehen Sie zuerst nach rechts, dann geradeaus. Welches Gebäude sehen Sie auf dem Bild?",
       "art": "assets/explore-city-levels/level-3-question-03.webp",
       "scene": "Post"
     },
@@ -305,7 +305,7 @@ window.CITY_ADVANCED={
       "scene": "Apotheke"
     },
     {
-      "prompt": "Sie möchten zur Stadtverwaltung. Welches Gebäude ist das?",
+      "prompt": "Sie brauchen einen neuen Ausweis. Welches Gebäude ist das?",
       "answer": "Rathaus",
       "options": [
         "Rathaus",
@@ -313,7 +313,7 @@ window.CITY_ADVANCED={
         "Museum"
       ],
       "detail": "Auf der Fassade steht „Rathaus“.",
-      "audio": "Sie möchten zur Stadtverwaltung. Welches Gebäude ist das?",
+      "audio": "Sie brauchen einen neuen Ausweis. Welches Gebäude ist das?",
       "art": "assets/explore-city-levels/level-4-question-04.webp",
       "scene": "Rathaus"
     },

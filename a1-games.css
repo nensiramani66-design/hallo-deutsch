@@ -126,3 +126,7 @@ body.a1-game-page[data-game="a1-games-menu"] .game-menu-card p{color:#625b70}
 body.a1-game-page[data-game="a1-games-menu"] .game-menu-card .game-menu-action{color:#76522d}
 body.a1-game-page[data-game="a1-games-menu"] .game-menu-card:hover{box-shadow:0 20px 44px rgba(8,10,28,.34)}
 @media(prefers-reduced-motion:reduce){.game-menu-card{transition:none}}
+
+/* Mobile game rendering: avoid fixed background repaints and unnecessary motion. */
+@media(max-width:768px){body.a1-game-page{background-attachment:scroll!important}.game-options button,.game-audio,.game-primary,.game-secondary{min-height:44px;white-space:normal;overflow-wrap:anywhere;max-width:100%}.game-shell,.game-panel{min-width:0}}
+@media(prefers-reduced-motion:reduce){body.a1-game-page *,body.a1-game-page *::before,body.a1-game-page *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

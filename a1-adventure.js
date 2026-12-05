@@ -56,7 +56,7 @@ function listenTo(q){
     if(part>=segments.length){setListenPlaying(false);state.played=true;render();return;}
     try{
       const u=new SpeechSynthesisUtterance(segments[part]);activeListeningUtterance=u;u.lang="de-DE";u.rate=.88;
-      const v=voices[part%Math.max(1,Math.min(2,voices.length))];if(v)u.voice=v;
+      const v=voices[part%Math.max(1,Math.min(2,voices.length))];if(v)u.voice=v;else if(speechSynthesis.getVoices().length){fail();return;}
       if(segments.length>1&&voices.length<2)u.pitch=part%2?0.92:1.08;
       u.onend=()=>{if(!valid())return;activeListeningUtterance=null;if(part+1>=segments.length)next(part+1);else setTimeout(()=>next(part+1),300);};
       u.onerror=()=>{if(valid()){activeListeningUtterance=null;fail();}};

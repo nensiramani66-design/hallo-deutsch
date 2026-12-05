@@ -330,14 +330,11 @@ function updateResult(){
 }
 document.getElementById("hallo-global-language")?.addEventListener("change",()=>{if(!play.hidden)updateLabels();if(!results.hidden)updateResult();});
 
-async function loadCafeArtwork(){
+/* Direct compressed JPEG backgrounds, preserving the approved artwork. */
+function loadCafeArtwork(){
  const phone=window.matchMedia("(max-width:560px)");
- const load=async()=>{
-  const path=phone.matches?"assets/cafe-berlin-phone.png.b64":"assets/cafe-berlin-desktop.png.b64";
-  try{const response=await fetch(path);if(!response.ok)return;const encoded=await response.text();const binary=atob(encoded.trim());const bytes=new Uint8Array(binary.length);for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);const imageUrl=URL.createObjectURL(new Blob([bytes],{type:"image/png"}));document.body.style.setProperty("--cafe-image",'url("'+imageUrl+'")')}catch(error){/* Keep the coordinated gradient background if artwork cannot load. */}
- };
- await load();
- if(phone.addEventListener)phone.addEventListener("change",load);
+ const load=()=>document.body.style.setProperty("--cafe-image",'url("assets/cafe-berlin-'+(phone.matches?"phone":"desktop")+'-optimized.jpg")');
+ load();if(phone.addEventListener)phone.addEventListener("change",load);
 }
 loadCafeArtwork();
 function shuffleChoices(choices,correctAnswer,previousSlot){
