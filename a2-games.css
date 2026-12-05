@@ -64,3 +64,12 @@ body[data-game] .explanation-content{padding:14px 16px;line-height:1.65;color:va
 body[data-game] .explanation-content h3{margin:0 0 7px;font-size:1.02rem;line-height:1.4}
 body[data-game] .explanation-content p{margin:0;font-weight:400}
 @media(max-width:720px){body[data-game] .answer-explanation summary,body[data-game] .explanation-content{padding:12px}}
+
+/* Bidirectional A2 game navigation. */
+body[data-game] .challenge-actions{display:grid;grid-template-columns:repeat(2,minmax(0,220px));justify-content:center;align-items:stretch;gap:12px}
+body[data-game] .challenge-actions .action{width:100%;min-width:0;min-height:48px;overflow-wrap:anywhere;line-height:1.35}
+body[data-game] .previous-action{background:var(--theme-paper);border:1.5px solid var(--theme-accent);color:var(--theme-deep)}
+body[data-game] .previous-action:hover:not(:disabled){background:var(--theme-wash)}
+body[data-game] .previous-action:disabled{opacity:.55;background:var(--theme-wash);color:var(--theme-deep);border-color:var(--theme-line)}
+body[data-game] .challenge-question:focus{outline:none}
+@media(max-width:720px){body[data-game] .challenge-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body[data-game] .challenge-actions .action{padding:10px 8px;font-size:.95rem}}
