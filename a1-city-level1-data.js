@@ -1,4 +1,4 @@
-/* Explore Germany — Level 1 only: ten original single-step A1 scenarios. */
+/* Explore Germany — Level 1 only: ten single-step A1 scenarios, with complete town illustrations. */
 window.CITY_LEVEL1=[
   {
     "title": [
@@ -17,7 +17,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 3,
     "detail": "Gehen Sie nach rechts. Sie sind jetzt an der Bushaltestelle.",
-    "scene": "Bahnhof",
+    "scene": "Oben links: Bäckerei; Oben rechts: Apotheke; Unten links: Bahnhof (Start); Unten rechts: Bushaltestelle",
     "kind": "city1",
     "answer": "Bushaltestelle",
     "options": [
@@ -26,7 +26,7 @@ window.CITY_LEVEL1=[
       "Apotheke"
     ],
     "audio": "Sie sind am Bahnhof. Gehen Sie nach rechts. Wo sind Sie jetzt?",
-    "art": "assets/explore-city-level1/question-01.webp"
+    "art": "assets/explore-city-level1/town-scene-01.svg"
   },
   {
     "title": [
@@ -45,7 +45,7 @@ window.CITY_LEVEL1=[
     "start": 3,
     "target": 2,
     "detail": "Gehen Sie nach links. In der Bäckerei können Sie Brot kaufen.",
-    "scene": "Bäckerei",
+    "scene": "Oben links: Café; Oben rechts: Supermarkt; Unten links: Bäckerei; Unten rechts: Hotel (Start)",
     "kind": "city1",
     "answer": "Bäckerei",
     "options": [
@@ -54,7 +54,7 @@ window.CITY_LEVEL1=[
       "Supermarkt"
     ],
     "audio": "Sie sind am Hotel. Gehen Sie nach links. Wo können Sie Brot kaufen?",
-    "art": "assets/explore-city-level1/question-02.webp"
+    "art": "assets/explore-city-level1/town-scene-02.svg"
   },
   {
     "title": [
@@ -73,7 +73,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 0,
     "detail": "Gehen Sie geradeaus. Sie sehen die Apotheke.",
-    "scene": "Supermarkt",
+    "scene": "Oben links: Apotheke; Oben rechts: Bäckerei; Unten links: Supermarkt (Start); Unten rechts: Café",
     "kind": "city1",
     "answer": "Apotheke",
     "options": [
@@ -82,7 +82,7 @@ window.CITY_LEVEL1=[
       "Café"
     ],
     "audio": "Sie sind beim Supermarkt. Gehen Sie geradeaus. Welches Geschäft sehen Sie?",
-    "art": "assets/explore-city-level1/question-03.webp"
+    "art": "assets/explore-city-level1/town-scene-03.svg"
   },
   {
     "title": [
@@ -101,7 +101,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 3,
     "detail": "Gehen Sie nach rechts. Sie sind jetzt bei der Post.",
-    "scene": "Post",
+    "scene": "Oben links: Rathaus; Oben rechts: Bahnhof; Unten links: Bank (Start); Unten rechts: Post",
     "kind": "city1",
     "answer": "Post",
     "options": [
@@ -110,7 +110,7 @@ window.CITY_LEVEL1=[
       "Bahnhof"
     ],
     "audio": "Sie stehen vor der Bank. Gehen Sie nach rechts. Wo sind Sie jetzt?",
-    "art": "assets/explore-city-level1/question-04.webp"
+    "art": "assets/explore-city-level1/town-scene-04.svg"
   },
   {
     "title": [
@@ -129,7 +129,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 0,
     "detail": "Gehen Sie geradeaus. Sie sehen die Sprachschule.",
-    "scene": "Sprachschule",
+    "scene": "Oben links: Sprachschule; Oben rechts: Bibliothek; Unten links: Park (Start); Unten rechts: Museum",
     "kind": "city1",
     "answer": "Sprachschule",
     "options": [
@@ -138,7 +138,7 @@ window.CITY_LEVEL1=[
       "Museum"
     ],
     "audio": "Sie sind im Park. Gehen Sie geradeaus. Welches Gebäude sehen Sie?",
-    "art": "assets/explore-city-level1/question-05.webp"
+    "art": "assets/explore-city-level1/town-scene-05.svg"
   },
   {
     "title": [
@@ -157,7 +157,7 @@ window.CITY_LEVEL1=[
     "start": 3,
     "target": 2,
     "detail": "Gehen Sie nach links. Im Café können Sie Kaffee trinken.",
-    "scene": "Café",
+    "scene": "Oben links: Bank; Oben rechts: Museum; Unten links: Café; Unten rechts: Rathaus (Start)",
     "kind": "city1",
     "answer": "Café",
     "options": [
@@ -166,7 +166,7 @@ window.CITY_LEVEL1=[
       "Museum"
     ],
     "audio": "Sie stehen vor dem Rathaus. Gehen Sie nach links. Wo können Sie Kaffee trinken?",
-    "art": "assets/explore-city-level1/question-06.webp"
+    "art": "assets/explore-city-level1/town-scene-06.svg"
   },
   {
     "title": [
@@ -185,7 +185,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 0,
     "detail": "Gehen Sie geradeaus. Im Supermarkt können Sie Milch kaufen.",
-    "scene": "Bushaltestelle",
+    "scene": "Oben links: Supermarkt; Oben rechts: Apotheke; Unten links: Bushaltestelle (Start); Unten rechts: Post",
     "kind": "city1",
     "answer": "Supermarkt",
     "options": [
@@ -194,7 +194,7 @@ window.CITY_LEVEL1=[
       "Post"
     ],
     "audio": "Sie sind an der Bushaltestelle. Gehen Sie geradeaus. Wo können Sie Milch kaufen?",
-    "art": "assets/explore-city-level1/question-07.webp"
+    "art": "assets/explore-city-level1/town-scene-07.svg"
   },
   {
     "title": [
@@ -213,7 +213,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 3,
     "detail": "Gehen Sie nach rechts. In der Bibliothek finden Sie Bücher.",
-    "scene": "Schule",
+    "scene": "Oben links: Park; Oben rechts: Bank; Unten links: Schule (Start); Unten rechts: Bibliothek",
     "kind": "city1",
     "answer": "Bibliothek",
     "options": [
@@ -222,7 +222,7 @@ window.CITY_LEVEL1=[
       "Bank"
     ],
     "audio": "Sie stehen vor der Schule. Gehen Sie nach rechts. Wo finden Sie Bücher?",
-    "art": "assets/explore-city-level1/question-08.webp"
+    "art": "assets/explore-city-level1/town-scene-08.svg"
   },
   {
     "title": [
@@ -241,7 +241,7 @@ window.CITY_LEVEL1=[
     "start": 3,
     "target": 2,
     "detail": "Gehen Sie nach links. Sie sind jetzt auf dem Marktplatz.",
-    "scene": "Museum",
+    "scene": "Oben links: Rathaus; Oben rechts: Park; Unten links: Marktplatz; Unten rechts: Museum (Start)",
     "kind": "city1",
     "answer": "Marktplatz",
     "options": [
@@ -250,7 +250,7 @@ window.CITY_LEVEL1=[
       "Park"
     ],
     "audio": "Sie sind am Museum. Gehen Sie nach links. Wo sind Sie jetzt?",
-    "art": "assets/explore-city-level1/question-09.webp"
+    "art": "assets/explore-city-level1/town-scene-09.svg"
   },
   {
     "title": [
@@ -269,7 +269,7 @@ window.CITY_LEVEL1=[
     "start": 2,
     "target": 0,
     "detail": "Gehen Sie geradeaus. Sie sehen die Arztpraxis.",
-    "scene": "Apotheke",
+    "scene": "Oben links: Arztpraxis; Oben rechts: Post; Unten links: Apotheke (Start); Unten rechts: Bank",
     "kind": "city1",
     "answer": "Arztpraxis",
     "options": [
@@ -278,6 +278,6 @@ window.CITY_LEVEL1=[
       "Bank"
     ],
     "audio": "Sie stehen vor der Apotheke. Gehen Sie geradeaus. Welches Gebäude sehen Sie?",
-    "art": "assets/explore-city-level1/question-10.webp"
+    "art": "assets/explore-city-level1/town-scene-10.svg"
   }
 ];
