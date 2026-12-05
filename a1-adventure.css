@@ -174,3 +174,18 @@ body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:focus-visibl
 @media(max-width:560px){
  body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:hover{grid-template-columns:minmax(0,100%);background-image:linear-gradient(90deg,rgba(8,29,23,.95),rgba(8,29,23,.87) 65%,rgba(8,29,23,.50)),var(--city-level-art);}
 }
+
+/* Listen & Discover overview cards ONLY. Existing page scene, typography, spacing and gameplay remain unchanged. */
+body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:nth-child(1){--listen-level-art:url("assets/listen-level-01-everyday-phrases.webp");}
+body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:nth-child(2){--listen-level-art:url("assets/listen-level-02-public-announcements.webp");}
+body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:nth-child(3){--listen-level-art:url("assets/listen-level-03-phone-messages.webp");}
+body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:nth-child(4){--listen-level-art:url("assets/listen-level-04-short-conversations.webp");}
+body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:hover{
+ background-image:linear-gradient(90deg,#ebdff0 0%,#ebdff0 49%,rgba(235,223,240,.98) 54%,rgba(235,223,240,.72) 65%,rgba(235,223,240,.12) 83%,rgba(235,223,240,0) 100%),var(--listen-level-art);
+ background-position:center,right center;
+ background-size:100% 100%,auto 100%;
+ background-repeat:no-repeat;
+}
+@media(max-width:700px){
+ body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:hover{background-image:linear-gradient(90deg,#ebdff0 0%,rgba(235,223,240,.98) 45%,rgba(235,223,240,.90) 62%,rgba(235,223,240,.60) 82%,rgba(235,223,240,.35) 100%),var(--listen-level-art);}
+}
