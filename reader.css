@@ -48,3 +48,141 @@
   .reader-cell-label strong{font-size:11px}
   .speak-button{flex-basis:24px;width:24px;height:24px;font-size:12px}
 }
+
+/* Vocabulary reader: level-specific high-contrast word cards */
+/* Only the dictionary word rows are affected; chapter menus and other activities are unchanged. */
+.reader-page{
+  --reader-german-start:#315c46;
+  --reader-german-end:#244735;
+  --reader-german-border:#244735;
+}
+.reader-page.a2-page{
+  --reader-german-start:#285779;
+  --reader-german-end:#1c405d;
+  --reader-german-border:#1c405d;
+}
+.reader-page.b1-page{
+  --reader-german-start:#705338;
+  --reader-german-end:#503b2b;
+  --reader-german-border:#503b2b;
+}
+.reader-page .reader-card{
+  background:#fff;
+  min-width:0;
+}
+.reader-page .reader-row{
+  min-width:0;
+  align-items:stretch;
+}
+.reader-page .reader-cell:not(.english){
+  background:linear-gradient(135deg,var(--reader-german-start),var(--reader-german-end));
+  border-color:var(--reader-german-border);
+  color:#fff;
+}
+.reader-page.b1-page .reader-cell:not(.english){
+  background:linear-gradient(135deg,var(--reader-german-start),var(--reader-german-end));
+  border-color:var(--reader-german-border);
+}
+.reader-page .reader-cell:not(.english) .reader-cell-label small{
+  color:#e4efe8;
+}
+.reader-page .reader-cell:not(.english) .reader-cell-label strong,
+.reader-page.b1-page .reader-cell:not(.english) .reader-cell-label strong{
+  color:#fff;
+  font-weight:700;
+}
+.reader-page .reader-cell.english{
+  background:#f5f9fb;
+  border-color:#e4edf1;
+}
+.reader-page .reader-cell.english .reader-cell-label small{
+  color:#455b66;
+}
+.reader-page .reader-cell.english .reader-cell-label strong{
+  color:#17313d;
+  font-weight:650;
+}
+.reader-page .reader-cell{
+  min-height:62px;
+  min-width:0;
+}
+.reader-page .reader-cell-label{
+  flex:1 1 0;
+  min-width:0;
+}
+.reader-page .reader-cell-label strong{
+  font-size:16px;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.reader-page .reader-cell-label small{
+  font-size:10px;
+  font-weight:750;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.reader-page .reader-cell .speak-button{
+  flex:0 0 38px;
+  width:38px;
+  height:38px;
+  background:#fff;
+  color:#17313d;
+  border:1px solid #d5e4eb;
+}
+.reader-page .reader-cell .speak-button:hover{background:#e5edf0}
+.reader-page .reader-cell .speak-button:focus-visible{
+  outline:2px solid #17313d;
+  outline-offset:2px;
+}
+.reader-page .reader-cell:not(.english) .speak-button:focus-visible{
+  outline-color:#fff;
+}
+/* Keep paired words side-by-side on larger screens; stack the pair on phones. */
+@media(max-width:620px){
+  .reader-page .reader-row{
+    grid-template-columns:minmax(0,1fr);
+    gap:6px;
+  }
+  .reader-page .reader-cell{
+    min-height:64px;
+    gap:12px;
+    padding:10px 12px;
+  }
+  .reader-page .reader-cell.english{margin-top:0}
+  .reader-page .reader-cell-label strong{font-size:15px;line-height:1.45}
+  .reader-page .reader-cell-label small{font-size:10px;letter-spacing:.65px}
+  .reader-page .reader-cell .speak-button{
+    flex:0 0 44px;
+    width:44px;
+    height:44px;
+    font-size:16px;
+  }
+  .reader-page .reader-pagination{
+    flex-wrap:wrap;
+  }
+  .reader-page .reader-pagination>span{
+    flex:1 1 100%;
+    order:-1;
+    text-align:center;
+  }
+  .reader-page .reader-page-button{min-height:44px}
+  .reader-page .reader-tools select{
+    flex:1 1 160px;
+    min-width:0;
+    max-width:100%;
+  }
+}
+@media(forced-colors:active){
+  .reader-page .reader-cell:not(.english),
+  .reader-page.b1-page .reader-cell:not(.english),
+  .reader-page .reader-cell.english{
+    background:Canvas;
+    color:CanvasText;
+    border-color:CanvasText;
+  }
+  .reader-page .reader-cell .reader-cell-label :is(small,strong),
+  .reader-page.b1-page .reader-cell:not(.english) .reader-cell-label strong{
+    color:CanvasText;
+  }
+}
