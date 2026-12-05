@@ -30,7 +30,7 @@ window.A2_GAME_DATA = [
       ],
       [
         "Du möchtest ohne Treppen in deine Wohnung kommen.",
-        "Erdgeschoss",
+        "Erdgeschoss, ohne Stufen",
         "Vierter Stock ohne Aufzug",
         "Dachgeschoss ohne Aufzug"
       ],
@@ -38,7 +38,7 @@ window.A2_GAME_DATA = [
         "Deine Katze soll mit dir einziehen.",
         "Haustiere erlaubt",
         "Keine Haustiere",
-        "Nur ohne Tiere"
+        "Nur Hunde erlaubt"
       ],
       [
         "Du möchtest schon im Februar einziehen.",
@@ -106,6 +106,23 @@ window.A2_GAME_DATA = [
         "760 Euro, ohne Aufzug",
         "840 Euro, mit Aufzug"
       ]
+    ],
+    "explanations": [
+      "Mit Balkon means with a balcony, which is exactly what you need. Ohne Balkon means without a balcony, and nur Keller means only a cellar; neither provides a balcony.",
+      "Höchstens means at most. Your maximum monthly rent including heating and specified additional costs is 750 euros. 720 euros is within the limit; 790 and 850 euros exceed it by 40 and 100 euros respectively.",
+      "Erdgeschoss means ground floor. The offer explicitly says there are no steps. Both other apartments are on upper floors without a lift, so they do not meet your accessibility requirement.",
+      "Haustiere erlaubt means pets are allowed. A cat is a pet. Keine Haustiere and the offer allowing only dogs do not permit your cat to move in.",
+      "Einziehen means to move into a home. Frei ab 1. Februar means available from 1 February. April and June are later than the month you need.",
+      "Zwei getrennte Schlafzimmer means two separate bedrooms. Only the first offer has two; one bedroom or a single living space is not enough.",
+      "Unmöbliert means unfurnished, so you can bring your own furniture. The other offers require the existing furniture to stay or forbid your furniture.",
+      "Tagsüber means during the day. A quiet side street is the only offer described as quiet. The construction site and workshop are both described as noisy.",
+      "Direkt neben means right next to. A bus stop in front of the building meets this condition; a stop three kilometres away or no bus connection does not.",
+      "Mindestens means at least. You need 60 square metres or more. 65 is above the minimum, while 48 and 55 are both too small.",
+      "Nur am Samstag means only on Saturday. A viewing on Saturday is the only one that fits your availability. Monday and Wednesday do not.",
+      "Heizkosten means heating costs, and enthalten means included. The correct question asks whether heating costs are included in the rent. The other questions concern the fridge or bus.",
+      "Fahrradraum vorhanden means a bicycle storage room is available. You need a place inside the building; outdoor storage or no bicycle space does not meet that condition.",
+      "Günstiger als means cheaper than. Your current rent is 900 euros. Only 820 euros is below that amount; 950 and 990 are higher.",
+      "Both conditions must be met: an Aufzug (lift) and Warmmiete under 800 euros. 780 euros with a lift satisfies both; 760 has no lift and 840 is over budget."
     ]
   },
   {
@@ -174,13 +191,13 @@ window.A2_GAME_DATA = [
         "Eva selbst"
       ],
       [
-        "Der Hund ist durch die offene Gartentür gelaufen. Wo ist er hinausgelaufen?",
+        "Der Hund ist durch die offene Gartentür nach draußen gelaufen. Wo ist er hinausgelaufen?",
         "Durch die Gartentür",
         "Durch das Fenster",
         "Durch die Kellertür"
       ],
       [
-        "Jonas hat seine Brille vor dem Schwimmen in den Schrank gelegt. Wo ist sie?",
+        "Jonas hat seine Brille vor dem Schwimmen in den Schrank gelegt. Wo hat er sie gelassen?",
         "Im Schrank",
         "Im Wasser",
         "Auf dem Fahrrad"
@@ -215,6 +232,23 @@ window.A2_GAME_DATA = [
         "Einsteigen → kaufen → zum Gleis gehen",
         "Zum Gleis gehen → einsteigen → kaufen"
       ]
+    ],
+    "explanations": [
+      "Dort means there and refers to im Büro, the office where Lea left the backpack. Ben found it there, not on the bus or in the garden.",
+      "Am Fenster means at or by the window. The sentence explicitly states this location; the bed and garage are not mentioned.",
+      "Zuerst means first, and danach means afterwards. Mia went to the bakery first and the pharmacy second. The other options reverse or omit a stop.",
+      "Den blauen refers to den blauen Koffer, the blue suitcase. Paul's own suitcase is red, but aber introduces the contrast: he took the blue one instead.",
+      "Erst nach means not until after. Anna read the message after lunch, not before lunch or at breakfast.",
+      "Gestern means yesterday and heute means today. The question asks where the letter is now. Today it is on the table; the mailbox was yesterday's location.",
+      "Weil introduces the reason. Sein Handy war kaputt means his mobile phone was broken. A missing pen or a cinema visit is not given as the reason.",
+      "Die Nachbarin is the female neighbour and the subject of hat ... angenommen (accepted). She accepted the parcel for Eva; neither Eva nor the driver is named as the person who accepted it.",
+      "Durch means through. The sentence says the dog ran out through the open garden door, not through a window or the cellar door.",
+      "In den Schrank describes where Jonas put the glasses. Im Schrank describes their location after that action. The question asks where he left them, not whether he later moved them.",
+      "Deshalb means therefore and introduces the consequence. The library was closed, so Sara could not return the book. There is no information about the book being missing or too heavy.",
+      "Auf Donnerstag verschoben means postponed or rescheduled to Thursday. Wednesday is the reason for the change because Max must work that day, not the new appointment date.",
+      "Gehören means to belong to. Der Regenschirm gehört Nina directly identifies Nina as the owner, and her name on it confirms this. Tom and Lea are not mentioned.",
+      "Um zwölf Uhr means at twelve o'clock. The door was open in the morning, but the caretaker closed it at twelve, not early in the morning or in the evening.",
+      "Erst, dann and schließlich mean first, then and finally. Ali bought the ticket, went to the platform and boarded in that order. Both alternatives change the sequence."
     ]
   },
   {
@@ -324,6 +358,23 @@ window.A2_GAME_DATA = [
         "Ich habe eine neue Tasche gekauft.",
         "Die Tür ist geschlossen."
       ]
+    ],
+    "explanations": [
+      "Per E-Mail schicken means to send by email. Frau Roth asks you to send the invoice, not throw it away or print it and keep it.",
+      "Zuerst means first and danach means afterwards. Greet the guests before preparing the room. Reversing the tasks or going home does not follow the instruction.",
+      "Der Drucker funktioniert nicht means the printer is not working. Deshalb introduces the required action: inform the technician, rather than keep using the broken printer or open a window.",
+      "Wann asks when. Ich kann um acht Uhr anfangen gives a possible starting time and uses the modal verb können correctly. The other replies are unrelated to the question.",
+      "Entschuldigung means sorry. Schicke gleich die richtige Datei promises to send the correct file shortly. Congratulations or a comment about food would not apologise for the mistake.",
+      "Auf Freitag verschoben means moved to Friday. Enter Friday in the calendar, not Monday or Wednesday.",
+      "Eine Kopie des Vertrags means a copy of the contract. Vertrag kopieren fulfils the customer's request; destroying the contract or ignoring the customer does not.",
+      "Bescheid sagen means to let someone know. Since you cannot come to work because you are ill, inform your supervisor. Staying away without notice or booking a holiday does not address the situation.",
+      "Beim Tragen einer Kiste means while carrying a box. Ja, ich helfe dir gern offers the requested help. The other statements about soup or payment do not respond to the request.",
+      "Vor der Pause means before the break. Collect the mail before that time, not after work, and do not leave it uncollected.",
+      "Könnten Sie mir sagen, wo ... stehen? is a polite indirect question asking where the folders are. The questions about cake and the age of the house are unrelated.",
+      "Auf Herrn Klein warten means to wait for Mr Klein. Informing him is the relevant next action; sending the guest away or paying an invoice does not help the guest meet him.",
+      "Danach means afterwards. You must tidy the workplace before leaving, not leave first or do nothing.",
+      "Vielen Dank für deine Hilfe means thank you very much for your help. Gute Besserung wishes someone a speedy recovery, and Frohes neues Jahr means Happy New Year.",
+      "Könnte ich ...? is a polite way to ask permission. The correct reply asks to start work later tomorrow; the bag and closed door statements do not make that request."
     ]
   },
   {
@@ -422,7 +473,7 @@ window.A2_GAME_DATA = [
         "Stuhl hinter die Tür"
       ],
       [
-        "Der letzte Schlüssel steckt in der Tasche am schwarzen Mantel.",
+        "Der letzte Schlüssel steckt im schwarzen Mantel, in einer seiner Taschen.",
         "Schwarzer Mantel",
         "Weißes Hemd",
         "Blaue Hose"
@@ -433,6 +484,23 @@ window.A2_GAME_DATA = [
         "Schlüssel wegwerfen",
         "Fenster schließen"
       ]
+    ],
+    "explanations": [
+      "Unter dem Teppich means underneath the carpet. Unter takes the dative here because it describes a fixed location. Auf means on top of, and neben means beside.",
+      "Zwischen den beiden Büchern means between the two books. The dative plural den Büchern describes the card's position. Neither the sofa nor the curtain is mentioned.",
+      "Obere means upper or top. Öffne is an instruction to open something. Choose the top drawer of the desk, not the bottom drawer or cupboard door.",
+      "Hinter dem Spiegel means behind the mirror. Vor means in front of and unter means underneath, so the other locations do not match.",
+      "Auf das Regal means onto the shelf. The accusative das marks the destination of the movement. Under the bed and into the fridge are different destinations.",
+      "In der grünen Tasche means inside the green bag. The adjective grünen identifies its colour; the blue bag and red suitcase are different objects.",
+      "Weil die Batterie fehlt means because the battery is missing. Inserting a battery addresses the stated problem; hiding the lamp or folding the carpet does not.",
+      "Hinten auf dem Foto means on the back of the photo. Rückseite is the back side and Vorderseite is the front. The windowsill is a different location.",
+      "Neben die Uhr means to a position beside the clock. The accusative die marks the destination. Under the clock or inside a bag does not follow the instruction.",
+      "Gegenüber der Tür means opposite the door. Gegenüber is used with the dative here. The correct cupboard is opposite the door, not a chair beside it or a cupboard behind a window.",
+      "Das größere means the larger one. Größer is the comparative of groß. You must open the larger book, rather than the smaller one or leave both closed.",
+      "Darin means in it and refers to die Kiste, the box that you opened. The card was found inside the box, not on the table or under the door.",
+      "Vor das Fenster means to a position in front of the window. Schiebe tells you to move the chair there. The corridor or behind the door would not match the clue.",
+      "Im schwarzen Mantel means in the black coat. In einer seiner Taschen means in one of its pockets. The white shirt and blue trousers are not the described garment.",
+      "Verschlossene Tür means locked door. Now that you have found the key, use it to open the door. Throwing the key away or closing a window does not complete the task."
     ]
   },
   {
@@ -542,6 +610,23 @@ window.A2_GAME_DATA = [
         "Gute Reise, mein Freund!",
         "Ich hätte gern zwei Brötchen."
       ]
+    ],
+    "explanations": [
+      "Können wir uns am Freitag treffen? asks to reschedule the meeting to Friday. Freitag passt mir gut means Friday works for me. The other replies do not address the proposed date.",
+      "Bestätigen means to confirm. The correct formal reply confirms the Monday appointment. Birthday wishes or a statement about potatoes do not confirm it.",
+      "Ich lade dich ein means I invite you. Danke für die Einladung, ich komme gern thanks the sender and accepts the invitation. A recovery wish or a heating repair request is unrelated.",
+      "Die Heizung ist kaputt means the heating is broken. Asking when the technician can come is a relevant formal reply. Congratulations and holiday wishes do not address the repair.",
+      "Deine Bücher noch bei mir means the sender still has your books. Könntest du sie mir morgen mitbringen? politely asks them to bring the books tomorrow. Weather and swimming are unrelated.",
+      "Eine Woche später means one week later. Danke für die Information acknowledges the changed course start. The other messages do not acknowledge the update.",
+      "Gute Besserung means get well soon, and erhol dich gut means rest and recover. They suit a sick friend, unlike concert or Christmas wishes.",
+      "Sich anmelden means to register. The correct reply explains how: complete the form on the website. The statements about a table or jacket give no registration instructions.",
+      "Zehn Minuten später means ten minutes later. Ich warte auf dich means I will wait for you, a suitable response to the delay. The other replies are about gifts and housing.",
+      "Ausweis means identity document and mitbringen means bring along. Natürlich, ich bringe ihn mit confirms that you will bring it. Ihn refers to the masculine noun Ausweis.",
+      "Zurückgeben means to return an item. Asking whether the person still has the receipt is relevant because it may help with a return. A film time or a dog's name is unrelated; a receipt is not always legally required.",
+      "Gern geschehen means you are welcome. It is an appropriate reply to thanks for helping with a move. A recovery wish or a question about a medical practice does not respond to the thanks.",
+      "Nicht heute, sondern morgen means not today but tomorrow. The correct reply acknowledges the change and says you will be home tomorrow. The exam and swimming messages are unrelated.",
+      "Die Einladung zum Essen is an invitation to a meal. The sender asks whether you are free on Sunday. The correct response confirms availability; the contract and shoes do not address it.",
+      "Entschuldigen Sie introduces a formal apology. Kein Problem, vielen Dank für Ihre Antwort accepts the apology and thanks the sender. A travel wish or an order for bread is unrelated."
     ]
   },
   {
@@ -628,7 +713,7 @@ window.A2_GAME_DATA = [
         "Eine andere Rechnung schreiben"
       ],
       [
-        "Du möchtest einen Deutschkurs besuchen, der nach der Arbeit stattfindet.",
+        "Du arbeitest tagsüber und möchtest nach der Arbeit einen Deutschkurs besuchen.",
         "Abendkurs",
         "Vormittagskurs während der Arbeit",
         "Kurs nur am frühen Morgen"
@@ -651,6 +736,23 @@ window.A2_GAME_DATA = [
         "Das ist mir egal.",
         "Ich habe meine Schuhe geputzt."
       ]
+    ],
+    "explanations": [
+      "Ein Buch ausleihen means to borrow a book. A Bibliothek (library) is the place for borrowing books. A bakery sells baked goods and a car workshop repairs cars.",
+      "Ein kaputter Reifen is a damaged tyre. A Fahrradwerkstatt repairs bicycles and their tyres. A cinema or swimming pool does not provide that repair.",
+      "Eine Bescheinigung is a certificate or written confirmation. The language course office is the relevant place to request a document about your course, not a supermarket or park.",
+      "Vergessen means to forget or leave behind. A Fundbüro is a lost-property office that can help locate an item left on a bus. A hairdresser or bakery is unrelated.",
+      "Aber es soll regnen means but rain is expected. An indoor meeting is the sensible option for keeping everyone dry. Eating in the rain without protection or ignoring friends does not solve the stated problem.",
+      "Zu klein means too small. Umtausch means exchange, so asking for an exchange may help you get a suitable size. Throwing it away or ordering the same size does not solve the fit problem.",
+      "Schwimmbad means swimming pool. A Schwimmkurs is a swimming course. Asking about such a course addresses your question, unlike buying a ticket for transport or collecting a parcel.",
+      "Funktioniert nicht mehr means no longer works. Einen Reparaturtermin vereinbaren means arrange a repair appointment. Booking a film or buying a mailbox will not address the broken washing machine.",
+      "Absagen means to cancel and verschieben means to reschedule. Notify the other party in time if you cannot attend; simply failing to come or buying an ID does not resolve the appointment.",
+      "Hilfe anbieten means to offer help. Kann ich Ihnen beim Tragen helfen? politely offers assistance with carrying things. The other replies do not offer help.",
+      "Eine Erklärung means an explanation. If you do not understand an invoice, ask for clarification rather than discard it or write a different invoice.",
+      "Nach der Arbeit means after work. The evening course is the one explicitly scheduled after your working hours; the morning alternatives conflict with the given daytime schedule.",
+      "Geliehen means lent in this context, and zurückgeben means give back. The polite question asks for your book to be returned, not for a bicycle repair or directions.",
+      "Ein Gericht ohne Fleisch means a dish without meat. It allows all three friends to eat together. Preparing only meat dishes or excluding your friend does not meet that goal.",
+      "Leider kann ich nicht kommen means unfortunately I cannot come. Thanking the sender for the invitation before declining is polite. Das ist mir egal means I do not care, and the shoe comment is unrelated."
     ]
   }
 ];
