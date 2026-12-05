@@ -101,3 +101,17 @@ body.adventure-page::before{filter:none;image-rendering:auto}
 body.adventure-page .adv-main{backdrop-filter:none;-webkit-backdrop-filter:none}
 body[data-game="a1-games-menu"] .game-menu-card.adventure-card .adventure-cover{background-size:cover;background-repeat:no-repeat;image-rendering:auto;filter:none}
 .adv-visual .adventure-cover{width:min(360px,100%);height:auto;aspect-ratio:16/9;background-size:cover}
+
+/* Keep text on pale glass panels dark; only scenery-facing headings stay white. */
+body.adventure-page.adventure-clock{--panel-ink:#382512;--panel-muted:#51432f}
+body.adventure-page.adventure-city{--panel-ink:#18392a;--panel-muted:#365344}
+body.adventure-page.adventure-listen{--panel-ink:#392744;--panel-muted:#51415b}
+body.adventure-page .adv-main .adv-level,
+body.adventure-page .adv-main .adv-panel{color:var(--panel-ink,#233c34)}
+body.adventure-page .adv-main .adv-level>strong,
+body.adventure-page .adv-main .adv-panel :is(h1,h2,h3,strong){color:var(--panel-ink,#233c34);text-shadow:none}
+body.adventure-page .adv-main .adv-level>strong{font-weight:750}
+body.adventure-page .adv-main :is(.adv-level,.adv-panel) .adv-small{color:var(--panel-muted,#40564c);text-shadow:none}
+body.adventure-page .adv-main .adv-level .adv-badge{color:var(--theme);text-shadow:none}
+body.adventure-page .adv-main .adv-panel a.adv-button:not(.alt){color:#fff}
+body.adventure-page .adv-main .adv-panel a.adv-button.alt{color:var(--theme)}
