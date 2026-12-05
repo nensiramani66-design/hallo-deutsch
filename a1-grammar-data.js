@@ -231,11 +231,11 @@ window.HALLO_GRAMMAR = [
     [
       [
         "Regelmäßige Verben",
-        "Regular present endings for ich, du, er/sie/es, wir, ihr, sie/Sie are -e, -st, -t, -en, -t, -en. Some stems need an extra e (arbeiten: du arbeitest).",
-        "Regelmäßige Präsensendungen: -e, -st, -t, -en, -t, -en. Manche Stämme brauchen ein zusätzliches e (du arbeitest).",
-        "ich, du, er/sie/es, wir, ihr, sie/Sie के सामान्य प्रत्यय -e, -st, -t, -en, -t, -en हैं। कुछ धातुओं में अतिरिक्त e लगता है।",
-        "ich, du, er/sie/es, wir, ihr, sie/Sie માટે સામાન્ય પ્રત્યયો -e, -st, -t, -en, -t, -en છે. કેટલીક ધાતુઓમાં વધારાનું e આવે છે.",
-        "ich lerne · du lernst · er lernt · wir lernen · ihr lernt · sie lernen",
+        "Regular present endings for ich, du, er/sie/es, wir, ihr, sie/Sie are -e, -st, -t, -en, -t, -en. Some stems need an extra e (arbeiten: du arbeitest). After s, ß, x or z, the du ending is -t rather than -st.",
+        "Regelmäßige Präsensendungen: -e, -st, -t, -en, -t, -en. Manche Stämme brauchen ein zusätzliches e (du arbeitest). Nach s, ß, x oder z lautet die du-Endung -t statt -st.",
+        "ich, du, er/sie/es, wir, ihr, sie/Sie के सामान्य प्रत्यय -e, -st, -t, -en, -t, -en हैं। कुछ धातुओं में अतिरिक्त e लगता है। s, ß, x या z के बाद du का प्रत्यय -t होता है, -st नहीं।",
+        "ich, du, er/sie/es, wir, ihr, sie/Sie માટે સામાન્ય પ્રત્યયો -e, -st, -t, -en, -t, -en છે. કેટલીક ધાતુઓમાં વધારાનું e આવે છે. s, ß, x કે z પછી du નો પ્રત્યય -t છે, -st નહીં.",
+        "ich lerne · du lernst · er lernt · wir lernen · ihr lernt · sie lernen · du tanzt · du heißt · du reist",
         "Du lernen Deutsch.",
         "Du lernst Deutsch."
       ],
@@ -453,11 +453,11 @@ window.HALLO_GRAMMAR = [
     [
       [
         "W-Fragen",
-        "A question word comes first, the finite verb second: wer, was, wo, wohin, woher, wann, wie, warum, wie viel.",
-        "Das Fragewort steht zuerst, das finite Verb an zweiter Stelle: wer, was, wo, wohin, woher, wann, wie, warum, wie viel.",
-        "प्रश्नवाचक शब्द पहले और क्रिया दूसरे स्थान पर आती है: wer, was, wo, wohin, woher, wann, wie, warum, wie viel.",
-        "પ્રશ્નવાચક શબ્દ પ્રથમ અને ક્રિયાપદ બીજા સ્થાને: wer, was, wo, wohin, woher, wann, wie, warum, wie viel.",
-        "Wo wohnen Sie? Wann beginnt der Kurs? Wie viel kostet das?",
+        "A question word comes first, the finite verb second: wer, was, wo, wohin, woher, wann, wie, warum, wie viel. If the question word is the subject, no separate subject is needed.",
+        "Das Fragewort steht zuerst, das finite Verb an zweiter Stelle: wer, was, wo, wohin, woher, wann, wie, warum, wie viel. Ist das Fragewort selbst das Subjekt, braucht man kein weiteres Subjekt.",
+        "प्रश्नवाचक शब्द पहले और क्रिया दूसरे स्थान पर आती है: wer, was, wo, wohin, woher, wann, wie, warum, wie viel. यदि प्रश्नवाचक शब्द ही कर्ता है, तो अलग कर्ता की जरूरत नहीं है।",
+        "પ્રશ્નવાચક શબ્દ પ્રથમ અને ક્રિયાપદ બીજા સ્થાને: wer, was, wo, wohin, woher, wann, wie, warum, wie viel. પ્રશ્નવાચક શબ્દ પોતે કર્તા હોય તો અલગ કર્તાની જરૂર નથી.",
+        "Wo wohnen Sie? Wann beginnt der Kurs? Wie viel kostet das? Wer kommt?",
         "Wo Sie wohnen?",
         "Wo wohnen Sie?"
       ],
@@ -1119,11 +1119,11 @@ window.HALLO_GRAMMAR = [
     [
       [
         "Ort und Richtung",
-        "With two-way prepositions such as in, an and auf, location (wo?) takes dative; destination (wohin?) takes accusative. In dem = im; in das = ins.",
-        "Bei Wechselpräpositionen wie in, an und auf steht der Ort (wo?) im Dativ, das Ziel (wohin?) im Akkusativ. In dem = im; in das = ins.",
-        "in, an, auf जैसे द्वि-कारक पूर्वसर्ग में स्थान (wo?) के लिए Dativ और गंतव्य (wohin?) के लिए Akkusativ आता है। in dem = im; in das = ins।",
-        "in, an, auf જેવા બે-વિભક્તિના પૂર્વપ્રત્યયોમાં સ્થળ (wo?) માટે Dativ અને ગંતવ્ય (wohin?) માટે Akkusativ આવે છે. in dem = im; in das = ins.",
-        "Ich bin in der Schule. Ich gehe in die Schule. Das Buch liegt auf dem Tisch.",
+        "With two-way prepositions such as in, an and auf, location (wo?) takes dative; destination (wohin?) takes accusative. In dem = im; in das = ins. Movement within a location still takes dative; entering a new location takes accusative.",
+        "Bei Wechselpräpositionen wie in, an und auf steht der Ort (wo?) im Dativ, das Ziel (wohin?) im Akkusativ. In dem = im; in das = ins. Bewegung innerhalb eines Ortes steht im Dativ; Bewegung zu einem neuen Ziel im Akkusativ.",
+        "in, an, auf जैसे द्वि-कारक पूर्वसर्ग में स्थान (wo?) के लिए Dativ और गंतव्य (wohin?) के लिए Akkusativ आता है। in dem = im; in das = ins। किसी स्थान के भीतर चलने पर भी Dativ आता है; नए स्थान में प्रवेश करने पर Akkusativ।",
+        "in, an, auf જેવા બે-વિભક્તિના પૂર્વપ્રત્યયોમાં સ્થળ (wo?) માટે Dativ અને ગંતવ્ય (wohin?) માટે Akkusativ આવે છે. in dem = im; in das = ins. કોઈ સ્થળની અંદર ગતિ માટે પણ Dativ છે; નવા સ્થળે પ્રવેશ માટે Akkusativ.",
+        "Ich bin in der Schule. Ich gehe in die Schule. Das Buch liegt auf dem Tisch. Ich laufe im Park. Ich laufe in den Park.",
         "Ich bin in die Schule.",
         "Ich bin in der Schule."
       ],
@@ -1317,7 +1317,7 @@ window.HALLO_GRAMMAR = [
         1
       ],
       [
-        "Ich bin müde, ___ ich arbeite weiter.",
+        "Welches Wort zeigt einen Gegensatz? Ich bin müde, ___ ich arbeite weiter.",
         "aber",
         "oder",
         "denn",
