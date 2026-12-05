@@ -4,7 +4,7 @@ window.A2_VERBS = [
     "verb": "absagen",
     "meaning": [
       "cancel",
-      "absagen",
+      "einen geplanten Termin streichen",
       "रद्द करना",
       "રદ કરવું"
     ],
@@ -30,7 +30,7 @@ window.A2_VERBS = [
     "verb": "vereinbaren",
     "meaning": [
       "arrange",
-      "vereinbaren",
+      "einen Termin gemeinsam festlegen",
       "तय करना",
       "નક્કી કરવું"
     ],
@@ -55,7 +55,7 @@ window.A2_VERBS = [
     "verb": "verschieben",
     "meaning": [
       "postpone",
-      "verschieben",
+      "auf einen späteren Zeitpunkt legen",
       "स्थगित करना",
       "મુલતવી રાખવું"
     ],
@@ -80,7 +80,7 @@ window.A2_VERBS = [
     "verb": "teilnehmen",
     "meaning": [
       "participate",
-      "teilnehmen",
+      "bei einer Aktivität mitmachen",
       "भाग लेना",
       "ભાગ લેવો"
     ],
@@ -107,7 +107,7 @@ window.A2_VERBS = [
     "verb": "sich anmelden",
     "meaning": [
       "register",
-      "sich anmelden",
+      "sich für etwas registrieren",
       "पंजीकरण करना",
       "નોંધણી કરવી"
     ],
@@ -135,7 +135,7 @@ window.A2_VERBS = [
     "verb": "sich bewerben",
     "meaning": [
       "apply",
-      "sich bewerben",
+      "eine Stelle bekommen wollen und Unterlagen schicken",
       "आवेदन करना",
       "અરજી કરવી"
     ],
@@ -144,7 +144,7 @@ window.A2_VERBS = [
       "bewirbst dich",
       "bewirbt sich",
       "bewerben uns",
-      "bewirbt euch",
+      "bewerbt euch",
       "bewerben sich"
     ],
     "past": "bewarb sich",
@@ -162,7 +162,7 @@ window.A2_VERBS = [
     "verb": "sich erinnern",
     "meaning": [
       "remember",
-      "sich erinnern",
+      "an etwas zurückdenken",
       "याद करना",
       "યાદ કરવું"
     ],
@@ -189,7 +189,7 @@ window.A2_VERBS = [
     "verb": "sich entscheiden",
     "meaning": [
       "decide",
-      "sich entscheiden",
+      "eine Wahl treffen",
       "निर्णय लेना",
       "નિર્ણય લેવો"
     ],
@@ -216,7 +216,7 @@ window.A2_VERBS = [
     "verb": "sich interessieren",
     "meaning": [
       "be interested",
-      "sich interessieren",
+      "Interesse an etwas haben",
       "रुचि रखना",
       "રસ ધરાવવો"
     ],
@@ -243,7 +243,7 @@ window.A2_VERBS = [
     "verb": "sich beschweren",
     "meaning": [
       "complain",
-      "sich beschweren",
+      "sagen, dass man mit etwas unzufrieden ist",
       "शिकायत करना",
       "ફરિયાદ કરવી"
     ],
@@ -270,7 +270,7 @@ window.A2_VERBS = [
     "verb": "sich entschuldigen",
     "meaning": [
       "apologize",
-      "sich entschuldigen",
+      "um Verzeihung bitten",
       "माफ़ी माँगना",
       "માફી માગવી"
     ],
@@ -297,7 +297,7 @@ window.A2_VERBS = [
     "verb": "sich kümmern",
     "meaning": [
       "take care",
-      "sich kümmern",
+      "für jemanden oder etwas sorgen",
       "देखभाल करना",
       "સંભાળ રાખવી"
     ],
@@ -324,7 +324,7 @@ window.A2_VERBS = [
     "verb": "umziehen",
     "meaning": [
       "move house",
-      "umziehen",
+      "in eine andere Wohnung ziehen",
       "घर बदलना",
       "ઘર બદલવું"
     ],
@@ -350,7 +350,7 @@ window.A2_VERBS = [
     "verb": "einziehen",
     "meaning": [
       "move in",
-      "einziehen",
+      "eine neue Wohnung beziehen",
       "नए घर में जाना",
       "નવા ઘરમાં રહેવા જવું"
     ],
@@ -377,7 +377,7 @@ window.A2_VERBS = [
     "verb": "ausziehen",
     "meaning": [
       "move out",
-      "ausziehen",
+      "eine Wohnung verlassen",
       "घर छोड़ना",
       "ઘર છોડવું"
     ],
@@ -404,7 +404,7 @@ window.A2_VERBS = [
     "verb": "zurückgeben",
     "meaning": [
       "return something",
-      "zurückgeben",
+      "etwas wieder dem Besitzer geben",
       "वापस देना",
       "પાછું આપવું"
     ],
@@ -430,7 +430,7 @@ window.A2_VERBS = [
     "verb": "empfehlen",
     "meaning": [
       "recommend",
-      "empfehlen",
+      "etwas als gut oder passend vorschlagen",
       "सिफ़ारिश करना",
       "ભલામણ કરવી"
     ],
@@ -455,7 +455,7 @@ window.A2_VERBS = [
     "verb": "vergleichen",
     "meaning": [
       "compare",
-      "vergleichen",
+      "Unterschiede und Gemeinsamkeiten prüfen",
       "तुलना करना",
       "સરખામણી કરવી"
     ],
@@ -481,7 +481,7 @@ window.A2_VERBS = [
     "verb": "erklären",
     "meaning": [
       "explain",
-      "erklären",
+      "etwas verständlich machen",
       "समझाना",
       "સમજાવવું"
     ],
@@ -506,7 +506,7 @@ window.A2_VERBS = [
     "verb": "erlauben",
     "meaning": [
       "permit",
-      "erlauben",
+      "jemandem etwas gestatten",
       "अनुमति देना",
       "પરવાનગી આપવી"
     ],
@@ -531,7 +531,7 @@ window.A2_VERBS = [
     "verb": "verbieten",
     "meaning": [
       "forbid",
-      "verbieten",
+      "etwas nicht gestatten",
       "मना करना",
       "મનાઈ કરવી"
     ],
@@ -556,7 +556,7 @@ window.A2_VERBS = [
     "verb": "vorbereiten",
     "meaning": [
       "prepare",
-      "vorbereiten",
+      "etwas vorher fertig machen",
       "तैयार करना",
       "તૈયારી કરવી"
     ],
@@ -582,7 +582,7 @@ window.A2_VERBS = [
     "verb": "anbieten",
     "meaning": [
       "offer",
-      "anbieten",
+      "jemandem etwas zur Verfügung stellen",
       "पेशकश करना",
       "ઓફર કરવી"
     ],
@@ -608,7 +608,7 @@ window.A2_VERBS = [
     "verb": "unterschreiben",
     "meaning": [
       "sign",
-      "unterschreiben",
+      "seinen Namen unter ein Dokument schreiben",
       "हस्ताक्षर करना",
       "સહી કરવી"
     ],
@@ -633,7 +633,7 @@ window.A2_VERBS = [
     "verb": "bestätigen",
     "meaning": [
       "confirm",
-      "bestätigen",
+      "sagen, dass etwas richtig oder vereinbart ist",
       "पुष्टि करना",
       "પુષ્ટિ કરવી"
     ],
@@ -658,7 +658,7 @@ window.A2_VERBS = [
     "verb": "abholen",
     "meaning": [
       "pick up",
-      "abholen",
+      "jemanden oder etwas holen",
       "लेने जाना",
       "લેવા જવું"
     ],
@@ -684,7 +684,7 @@ window.A2_VERBS = [
     "verb": "reparieren",
     "meaning": [
       "repair",
-      "reparieren",
+      "etwas wieder funktionsfähig machen",
       "मरम्मत करना",
       "સમારકામ કરવું"
     ],
@@ -709,7 +709,7 @@ window.A2_VERBS = [
     "verb": "ausfüllen",
     "meaning": [
       "fill in",
-      "ausfüllen",
+      "Angaben in ein Formular schreiben",
       "भरना",
       "ભરવું"
     ],
@@ -735,7 +735,7 @@ window.A2_VERBS = [
     "verb": "erreichen",
     "meaning": [
       "reach",
-      "erreichen",
+      "zu einem Ziel kommen oder Kontakt bekommen",
       "पहुँचना",
       "પહોંચવું"
     ],
@@ -760,7 +760,7 @@ window.A2_VERBS = [
     "verb": "verpassen",
     "meaning": [
       "miss",
-      "verpassen",
+      "etwas nicht rechtzeitig erreichen",
       "चूक जाना",
       "ચૂકી જવું"
     ],
@@ -785,7 +785,7 @@ window.A2_VERBS = [
     "verb": "stattfinden",
     "meaning": [
       "take place",
-      "stattfinden",
+      "zu einer bestimmten Zeit geschehen",
       "आयोजित होना",
       "યોજાવું"
     ],
@@ -811,7 +811,7 @@ window.A2_VERBS = [
     "verb": "sich unterhalten",
     "meaning": [
       "chat",
-      "sich unterhalten",
+      "mit jemandem sprechen",
       "बातचीत करना",
       "વાતચીત કરવી"
     ],
@@ -838,7 +838,7 @@ window.A2_VERBS = [
     "verb": "sich freuen",
     "meaning": [
       "be pleased",
-      "sich freuen",
+      "glücklich über etwas sein oder etwas erwarten",
       "खुश होना",
       "ખુશ થવું"
     ],
@@ -865,7 +865,7 @@ window.A2_VERBS = [
     "verb": "sich fühlen",
     "meaning": [
       "feel",
-      "sich fühlen",
+      "einen körperlichen oder emotionalen Zustand erleben",
       "महसूस करना",
       "અનુભવવું"
     ],
@@ -891,7 +891,7 @@ window.A2_VERBS = [
     "verb": "entdecken",
     "meaning": [
       "discover",
-      "entdecken",
+      "etwas Neues finden",
       "खोज निकालना",
       "શોધી કાઢવું"
     ],
@@ -916,7 +916,7 @@ window.A2_VERBS = [
     "verb": "übernachten",
     "meaning": [
       "stay overnight",
-      "übernachten",
+      "eine Nacht an einem Ort verbringen",
       "रात बिताना",
       "રાત વિતાવવી"
     ],
@@ -941,7 +941,7 @@ window.A2_VERBS = [
     "verb": "reservieren",
     "meaning": [
       "reserve",
-      "reservieren",
+      "etwas im Voraus buchen",
       "आरक्षित करना",
       "અનામત રાખવું"
     ],
@@ -966,7 +966,7 @@ window.A2_VERBS = [
     "verb": "ausleihen",
     "meaning": [
       "borrow",
-      "ausleihen",
+      "etwas für eine begrenzte Zeit nehmen oder geben",
       "उधार लेना",
       "ઉધાર લેવું"
     ],
@@ -992,7 +992,7 @@ window.A2_VERBS = [
     "verb": "kündigen",
     "meaning": [
       "terminate",
-      "kündigen",
+      "einen Vertrag beenden",
       "अनुबंध समाप्त करना",
       "કરાર સમાપ્ત કરવો"
     ],
@@ -1017,7 +1017,7 @@ window.A2_VERBS = [
     "verb": "wechseln",
     "meaning": [
       "change",
-      "wechseln",
+      "etwas durch etwas anderes ersetzen",
       "बदलना",
       "બદલવું"
     ],
