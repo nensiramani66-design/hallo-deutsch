@@ -117,8 +117,8 @@ body.adventure-page .adv-main .adv-panel a.adv-button:not(.alt){color:#fff}
 body.adventure-page .adv-main .adv-panel a.adv-button.alt{color:var(--theme)}
 
 /* Approved Beat the Clock overview backgrounds only. No gameplay or other game styling changes. */
-body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(1){--clock-level-art:url("assets/beat-clock-level-01-numbers.webp");}
-body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(2){--clock-level-art:url("assets/beat-clock-level-02-clock-faces.webp");}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(1){--clock-level-art:url("assets/beat-clock-level-02-clock-faces.webp");}
+body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(2){--clock-level-art:url("assets/beat-clock-level-01-numbers.webp");}
 body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(3){--clock-level-art:url("assets/beat-clock-level-03-dates-and-appointments.webp");}
 body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:nth-child(4){--clock-level-art:url("assets/beat-clock-level-04-prices-and-phone-numbers.webp");}
 body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:hover{
