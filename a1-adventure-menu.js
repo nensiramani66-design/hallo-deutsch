@@ -1,0 +1,1 @@
+(()=>{const update=()=>{const l=window.HalloI18n?.getLanguage()||document.documentElement.lang||"en";document.querySelectorAll(".adventure-card [data-hi]").forEach(n=>{const s=n.dataset[l]||n.dataset.en;if(n.textContent!==s)n.textContent=s;});};update();document.getElementById("hallo-global-language")?.addEventListener("change",update);})();
