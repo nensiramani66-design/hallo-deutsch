@@ -76,3 +76,11 @@ body[data-game] .challenge-question:focus{outline:none}
 
 /* Cool blue scene tint exclusively for First Day at Work. */
 body[data-game="work"]::before{background-image:linear-gradient(125deg,rgba(168,200,232,.72),rgba(40,86,134,.42)),var(--scene-image);opacity:.88}
+
+/* High-quality scene rendering across all six A2 games. */
+body[data-game] .challenge-scene img,body[data-game] .challenge-scene .enhanced-scene{
+ display:block;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;image-rendering:auto;filter:none;
+}
+/* The escape-room source tiles are substantially smaller: limit enlargement
+   by narrowing the whole game, so the photograph still fills its frame. */
+@media(min-width:760px){body[data-game="escape"] main{max-width:800px}}
