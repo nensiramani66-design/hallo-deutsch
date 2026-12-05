@@ -5,8 +5,8 @@
   const levelKey = params.get("level") || "introduction";
   const level = levels[levelKey] || levels.introduction;
   const tasks = level.tasks;
-  const progressKey = "a1SentenceBuilder_" + levelKey;
-  const resultKey = "a1SentenceBuilderResults_" + levelKey;
+  const progressKey = "a1SentenceBuilder_v2_" + levelKey;
+  const resultKey = "a1SentenceBuilderResults_v2_" + levelKey;
   if (params.get("restart") === "1") {
     try { sessionStorage.removeItem(progressKey); sessionStorage.removeItem(resultKey); } catch (_) {}
   }
@@ -57,27 +57,49 @@
     const node=$("sb-feedback"); node.textContent=message;
     node.classList.toggle("is-wrong",Boolean(wrong)); node.hidden=false;
   }
+  const language=()=>window.HalloI18n?.getLanguage()||document.documentElement.lang||"en";
+  const local=(task,key)=>task.i18n?.[language()]?.[key]||task[key];
+  const ui=(en,de,hi,gu)=>({en,de,hi,gu})[language()]||en;
+  const labels=()=>({title:level.i18n?.[language()]||(levelKey==="introduction"?level.title:level.theme),empty:ui("Your sentence will appear here.","Dein Satz erscheint hier.","आपका वाक्य यहाँ दिखाई देगा।","તમારું વાક્ય અહીં દેખાશે."),correct:ui("Correct!","Richtig!","सही!","સાચું!"),wrong:ui("Not quite. The correct sentence is shown below.","Nicht ganz. Unten steht der richtige Satz.","सही नहीं। सही वाक्य नीचे दिया गया है।","સાચું નથી. સાચું વાક્ય નીચે છે.")});
+  function lexical(text){
+    const words=text.replace(/[.!?]$/,"").split(" ");
+    if(/^(Ich|Du|Wir|Er|Der|Die|Das|Unsere|Wo|Wie|Was|Ist|Haben|Kann|Warum|Vor|Am|Im|Neben|Unter|Durch|Heute|Jetzt)$/u.test(words[0])) words[0]=words[0].toLowerCase();
+    return words;
+  }
+  function displayWord(tile,index,count){
+    const word=tile.word;
+    return (index===0?word.charAt(0).toUpperCase()+word.slice(1):word)+(index===count-1&&!bank.length?tasks[current].target.slice(-1):"");
+  }
+  function buildSentence(items){return items.map((tile,index)=>displayWord(tile,index,items.length)).join(" ");}
+  function makeBank(task){return shuffle(lexical(task.target).map((word,id)=>({word,id})));}
+  function localize(){
+    const task=tasks[current],l=labels();
+    for(const id of ["sb-prompt","sb-hint","sb-level-title","sb-feedback"]){$(id).setAttribute("data-no-translate","true");}
+    $("sb-level-title").textContent=l.title;$("sb-prompt").textContent=local(task,"prompt");$("sb-hint").textContent=local(task,"hint");
+    if(!$("sb-feedback").hidden)$("sb-feedback").textContent=review[current].answeredCorrectly?l.correct+" "+local(task,"note"):l.wrong;
+    const empty=document.querySelector(".sb-empty-note");if(empty){empty.setAttribute("data-no-translate","true");empty.textContent=l.empty;}
+  }
   function renderTiles() {
     const answerNode=$("sb-answer-zone"), bankNode=$("sb-word-bank");
     answerNode.replaceChildren(); bankNode.replaceChildren();
     if (!answer.length) {
       const empty=document.createElement("span"); empty.className="sb-empty-note";
-      empty.textContent="Your sentence will appear here."; answerNode.appendChild(empty);
+      empty.setAttribute("data-no-translate","true");empty.textContent=labels().empty; answerNode.appendChild(empty);
     }
     answer.forEach((tile,index)=>{
       const button=document.createElement("button"); button.type="button"; button.className="sb-tile";
-      button.textContent=tile.word; button.setAttribute("aria-label",tile.word+", remove from sentence");
+      button.lang="de";button.translate=false;button.textContent=displayWord(tile,index,answer.length);button.setAttribute("aria-label",button.textContent);
       button.disabled=locked; button.addEventListener("click",()=>{
         if(locked)return; bank.push(answer.splice(index,1)[0]); renderTiles();
       }); answerNode.appendChild(button);
     });
     bank.forEach((tile,index)=>{
       const button=document.createElement("button"); button.type="button"; button.className="sb-tile";
-      button.textContent=tile.word; button.disabled=locked; button.addEventListener("click",()=>{
+      button.lang="de";button.translate=false;button.textContent=tile.word;button.disabled=locked; button.addEventListener("click",()=>{
         if(locked)return; answer.push(bank.splice(index,1)[0]); renderTiles();
       }); bankNode.appendChild(button);
     });
-    $("sb-check-button").disabled=locked||!answer.length;
+    $("sb-check-button").disabled=locked||bank.length!==0||!answer.length;
   }
   function renderNav() {
     const nav=$("sb-question-nav"); nav.replaceChildren();
@@ -106,16 +128,16 @@
     const prior=review[current];
     $("sb-next-button").textContent=current===tasks.length-1?"Submit sentences →":"Next sentence →";
     if(prior.answeredCorrectly){
-      locked=true; answer=(prior.correctSentence||task.target).split(" ").map(word=>({word}));
+      locked=true; answer=lexical(prior.correctSentence||task.target).map(word=>({word}));
       bank=[]; $("sb-correction").hidden=false; $("sb-wrong-answer").hidden=true;
       $("sb-correct-text").textContent=prior.correctSentence||task.target;
       $("sb-answer-zone").classList.add("is-correct"); $("sb-check-button").hidden=true;
       $("sb-next-button").hidden=false;
     } else {
-      locked=false; answer=[]; bank=shuffle(task.target.split(" ").map((word,index)=>({word,id:index})));
+      locked=false; answer=[]; bank=makeBank(task);
       $("sb-check-button").hidden=false; $("sb-next-button").hidden=true;
     }
-    renderTiles(); renderNav(); save();
+    renderTiles(); renderNav(); localize(); save();
   }
   $("sb-hint-button").addEventListener("click",()=>{
     const node=$("sb-hint"); node.hidden=!node.hidden;
@@ -124,26 +146,26 @@
   });
   $("sb-reset-button").addEventListener("click",()=>{
     if(locked)return;
-    bank=shuffle(tasks[current].target.split(" ").map((word,index)=>({word,id:index})));
+    bank=makeBank(tasks[current]);
     answer=[]; $("sb-answer-zone").classList.remove("is-wrong","is-correct"); renderTiles();
   });
   $("sb-check-button").addEventListener("click",()=>{
-    if(locked||!answer.length)return;
-    const task=tasks[current], built=answer.map(x=>x.word).join(" ");
+    if(locked||bank.length!==0||!answer.length)return;
+    const task=tasks[current], built=buildSentence(answer);
     const correct=built===task.target||(task.accepted||[]).includes(built);
     const record=review[current];
     locked=true;
     if(correct){
       if(!record.answeredCorrectly)score+=(attempts===0&&!hintShown?10:5);
       record.answeredCorrectly=true; record.correctSentence=built;
-      showFeedback("Correct! "+task.note,false);
+      showFeedback(labels().correct+" "+local(task,"note"),false);
       $("sb-answer-zone").classList.add("is-correct");
       $("sb-correction").hidden=false; $("sb-wrong-answer").hidden=true;
       $("sb-correct-text").textContent=built;
     } else {
       attempts++;
       record.wrongAttempts.push(built);
-      showFeedback("Not quite. The correct sentence is shown below. You can continue and review it at the end.",true);
+      showFeedback(labels().wrong,true);
       $("sb-answer-zone").classList.add("is-wrong");
       $("sb-correction").hidden=false; $("sb-wrong-answer").hidden=false;
       $("sb-attempt-text").textContent=built; $("sb-correct-text").textContent=task.target;
@@ -166,6 +188,8 @@
     }
     current++; attempts=0; hintShown=false; render();
   });
+  for(const id of ["sb-attempt-text","sb-correct-text"]){$(id).lang="de";$(id).translate=false;}
+  new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
   render();
 })();
 

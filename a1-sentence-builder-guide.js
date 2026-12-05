@@ -15,8 +15,8 @@
     link.href="a1-sentence-builder-play.html?level="+encodeURIComponent(key)+"&question="+(i+1);
     link.setAttribute("aria-label","Return to sentence "+(i+1));link.textContent="←";
     const label=document.createElement("p");label.className="sb-chapter-label";label.textContent="SENTENCE "+(i+1)+" OF 10";
-    const h=document.createElement("h2");h.textContent=task.target;
-    const note=document.createElement("p");note.textContent=task.note;
+    const h=document.createElement("h2");h.lang="de";h.translate=false;h.textContent=task.target;
+    const note=document.createElement("p");note.setAttribute("data-no-translate","true");const refresh=()=>{note.textContent=task.i18n?.[document.documentElement.lang]?.note||task.note;};refresh();new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
     card.append(link,label,h,note);list.appendChild(card);
   });
 })();
