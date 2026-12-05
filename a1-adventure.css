@@ -1,7 +1,7 @@
 /* A1 games: flexible, overflow-safe, accessible layouts. */
 .adventure-cover{width:100%;aspect-ratio:16/8;border-radius:12px;margin-bottom:12px;background-size:cover;background-position:center;background-repeat:no-repeat;overflow:hidden}
 .adventure-clock{--theme:#8b4e17;--light:#fff1d2;--mid:#e5ad61}.adventure-city{--theme:#286047;--light:#e2f0db;--mid:#77a675}.adventure-listen{--theme:#77518b;--light:#f2e7fa;--mid:#b88bc4}
-.adventure-cover.adventure-clock{background-image:url('assets/adventure-clock.webp')}.adventure-cover.adventure-city{background-image:url('assets/adventure-city.webp')}.adventure-cover.adventure-listen{background-image:url('assets/adventure-listen.webp')}
+.adventure-cover.adventure-clock{background-image:url('assets/adventure-clock-hd.webp')}.adventure-cover.adventure-city{background-image:url('assets/adventure-city-hd.webp')}.adventure-cover.adventure-listen{background-image:url('assets/adventure-listen-hd.webp')}
 body[data-game="a1-games-menu"] .game-menu-card{height:auto;min-width:0;max-width:100%;overflow-wrap:anywhere;white-space:normal}
 body[data-game="a1-games-menu"] .game-menu-card>*{min-width:0;max-width:100%}
 body[data-game="a1-games-menu"] .game-menu-card.adventure-card{padding:18px}
@@ -50,7 +50,7 @@ body[data-game="a1-games-menu"] .game-menu-card.adventure-listen{background:line
 
 /* Consistent illustrated menu: six cards with full-width artwork, no letterboxing. */
 .adventure-cover.adventure-cafe{background-image:var(--cafe-scene,url('assets/sentence-builder/levels/market/scene-1-desktop.webp'))}
-.adventure-cover.adventure-detective{background-image:var(--detective-scene,url('assets/adventure-clock.webp'))}
+.adventure-cover.adventure-detective{background-image:var(--detective-scene,url('assets/adventure-clock-hd.webp'))}
 .adventure-cover.adventure-sentence{background-image:url('assets/sentence-builder/levels/intro/scene-1-desktop.webp')}
 body[data-game="a1-games-menu"] .game-menu-card.adventure-card{padding:18px;min-height:0;gap:8px;align-items:stretch}
 body[data-game="a1-games-menu"] .game-menu-card.adventure-card .adventure-cover{height:auto;min-height:0;aspect-ratio:16/9;background-size:cover;background-position:center;margin:0 0 8px;flex-shrink:0}
@@ -62,11 +62,11 @@ body[data-game="a1-games-menu"] .game-menu-card.adventure-cafe{background:linear
 body[data-game="a1-games-menu"] .game-menu-card.adventure-detective{background:linear-gradient(145deg,#e7f2ef,#c9dce1)}
 body[data-game="a1-games-menu"] .game-menu-card.adventure-sentence{background:linear-gradient(145deg,#f3e9fa,#e5d5ef)}
 /* Immersive scenery and readable glassmorphism for all levels and play screens. */
-body.adventure-page{--scene:url('assets/adventure-clock.webp');--wash:rgba(38,25,11,.49);--shell:rgba(55,36,19,.39);--glass:rgba(255,244,221,.91);--glass-edge:rgba(255,243,216,.63);--glass-dark:rgba(49,33,18,.76);min-height:100vh;background:#203d34;color:#fff;isolation:isolate;position:relative}
+body.adventure-page{--scene:url('assets/adventure-clock-hd.webp');--wash:rgba(38,25,11,.49);--shell:rgba(55,36,19,.39);--glass:rgba(255,244,221,.91);--glass-edge:rgba(255,243,216,.63);--glass-dark:rgba(49,33,18,.76);min-height:100vh;background:#203d34;color:#fff;isolation:isolate;position:relative}
 body.adventure-page::before{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(180deg,var(--wash),rgba(12,21,19,.66)),var(--scene);background-size:cover;background-position:center;pointer-events:none}
-body.adventure-page.adventure-clock{--scene:var(--detective-scene,url('assets/adventure-clock.webp'));--wash:rgba(42,27,12,.43);--shell:rgba(63,40,18,.42);--glass:rgba(255,245,223,.92);--glass-edge:rgba(255,239,205,.68);--glass-dark:rgba(58,38,19,.78);--theme:#784311;--light:#fff1d2}
-body.adventure-page.adventure-city{--scene:url('assets/adventure-city.webp');--wash:rgba(16,49,32,.43);--shell:rgba(19,54,38,.44);--glass:rgba(238,250,231,.92);--glass-edge:rgba(225,246,218,.67);--glass-dark:rgba(20,54,38,.79);--theme:#24573c;--light:#e2f0db}
-body.adventure-page.adventure-listen{--scene:url('assets/adventure-listen.webp');--wash:rgba(45,24,55,.43);--shell:rgba(56,35,65,.48);--glass:rgba(249,239,255,.92);--glass-edge:rgba(249,229,255,.66);--glass-dark:rgba(54,32,63,.79);--theme:#654279;--light:#f2e7fa}
+body.adventure-page.adventure-clock{--scene:url('assets/adventure-clock-hd.webp');--wash:rgba(42,27,12,.43);--shell:rgba(63,40,18,.42);--glass:rgba(255,245,223,.92);--glass-edge:rgba(255,239,205,.68);--glass-dark:rgba(58,38,19,.78);--theme:#784311;--light:#fff1d2}
+body.adventure-page.adventure-city{--scene:url('assets/adventure-city-hd.webp');--wash:rgba(16,49,32,.43);--shell:rgba(19,54,38,.44);--glass:rgba(238,250,231,.92);--glass-edge:rgba(225,246,218,.67);--glass-dark:rgba(20,54,38,.79);--theme:#24573c;--light:#e2f0db}
+body.adventure-page.adventure-listen{--scene:url('assets/adventure-listen-hd.webp');--wash:rgba(45,24,55,.43);--shell:rgba(56,35,65,.48);--glass:rgba(249,239,255,.92);--glass-edge:rgba(249,229,255,.66);--glass-dark:rgba(54,32,63,.79);--theme:#654279;--light:#f2e7fa}
 .adv-header{background:rgba(17,35,29,.76);border-bottom:1px solid #ffffff38;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .adv-main{width:min(1080px,calc(100% - 40px));max-width:1080px;margin:20px auto 0;padding:clamp(20px,4vw,44px);background:var(--shell);border:1px solid #ffffff52;border-radius:22px;box-shadow:0 16px 55px #0003;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);min-height:0}
 .adv-main>.adv-small,.adv-main>.adv-row .adv-badge{color:#fff;font-weight:650;text-shadow:0 1px 3px #000}
@@ -89,3 +89,15 @@ body.adventure-page.adventure-listen{--scene:url('assets/adventure-listen.webp')
 .adv-hero>div,.adv-grid>*,.adv-panel>*{min-width:0;max-width:100%}
 @media(max-width:700px){.adv-main{width:calc(100% - 20px);padding:16px;margin-top:12px;border-radius:15px}.adv-header{padding:12px 14px}.adv-hero{padding:4px 0 18px}.adv-level{min-height:0}.adv-grid{gap:9px}.adv-hero p:last-child{padding:10px}}
 @media(max-width:359px){.adv-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Full-resolution original artwork for games 4–6. Never upscale the old 128px thumbnails. */
+.adventure-cover.adventure-clock{background-image:url('assets/adventure-clock-hd.webp');background-position:center 45%}
+.adventure-cover.adventure-city{background-image:url('assets/adventure-city-hd.webp');background-position:center}
+.adventure-cover.adventure-listen{background-image:url('assets/adventure-listen-hd.webp');background-position:center}
+body.adventure-page.adventure-clock{--scene:url('assets/adventure-clock-hd.webp')}
+body.adventure-page.adventure-city{--scene:url('assets/adventure-city-hd.webp')}
+body.adventure-page.adventure-listen{--scene:url('assets/adventure-listen-hd.webp')}
+body.adventure-page::before{filter:none;image-rendering:auto}
+body.adventure-page .adv-main{backdrop-filter:none;-webkit-backdrop-filter:none}
+body[data-game="a1-games-menu"] .game-menu-card.adventure-card .adventure-cover{background-size:cover;background-repeat:no-repeat;image-rendering:auto;filter:none}
+.adv-visual .adventure-cover{width:min(360px,100%);height:auto;aspect-ratio:16/9;background-size:cover}
