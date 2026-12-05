@@ -36,51 +36,295 @@ const signs=[
 ].map(([p,a,b,c])=>q(p,a,[b,c],{kind:"sign",detail:a}));
 cityQuestions.push(signs);
 const audioData=[
-[
-["Guten Tag! Ich hätte gern einen Kaffee. Der Kaffee kostet drei Euro fünfzig.","Was kostet der Kaffee?","3,50 €","3,15 €","5,30 €"],
-["Hallo, ich heiße Maria und wohne in Köln.","Wo wohnt Maria?","Köln","Bonn","Berlin"],
-["Ich komme heute um acht Uhr nach Hause.","Wann kommt die Person nach Hause?","8 Uhr","9 Uhr","10 Uhr"],
-["Zum Frühstück esse ich Brot und Käse.","Was isst die Person zum Frühstück?","Brot und Käse","Kuchen und Obst","Reis und Gemüse"],
-["Mein Bruder arbeitet in einer Bank.","Wo arbeitet der Bruder?","In einer Bank","In einer Schule","Im Krankenhaus"],
-["Ich kaufe zwei Äpfel und drei Birnen.","Wie viele Birnen kauft die Person?","Drei","Zwei","Fünf"],
-["Am Samstag spiele ich Fußball mit Freunden.","Wann spielt die Person Fußball?","Samstag","Sonntag","Montag"],
-["Meine Telefonnummer ist null eins sieben sechs, zwei vier neun drei.","Welche Nummer hören Sie?","0176 2493","0716 2493","0176 2943"],
-["Ich fahre mit dem Bus zur Arbeit.","Wie fährt die Person zur Arbeit?","Mit dem Bus","Mit dem Zug","Mit dem Fahrrad"],
-["Ich möchte ein Zimmer für zwei Personen.","Für wie viele Personen ist das Zimmer?","Zwei","Eine","Drei"]
-],[
-["Achtung, der Zug nach Bonn fährt heute von Gleis fünf.","Von welchem Gleis fährt der Zug?","Gleis 5","Gleis 3","Gleis 8"],
-["Der Supermarkt schließt heute um neunzehn Uhr.","Wann schließt der Supermarkt?","19 Uhr","17 Uhr","20 Uhr"],
-["Der Bus Nummer zwölf fährt zum Hauptbahnhof.","Welche Busnummer hören Sie?","12","20","2"],
-["Der Deutschkurs beginnt heute nicht um neun, sondern um zehn Uhr.","Wann beginnt der Kurs?","10 Uhr","9 Uhr","11 Uhr"],
-["Heute kostet der Eintritt für Erwachsene acht Euro.","Was kostet der Eintritt?","8 €","18 €","6 €"],
-["Die Bibliothek bleibt am Montag geschlossen.","Wann ist die Bibliothek geschlossen?","Montag","Dienstag","Freitag"],
-["Der Zug nach Hamburg hat zwanzig Minuten Verspätung.","Wie viel Verspätung hat der Zug?","20 Minuten","12 Minuten","10 Minuten"],
-["Bitte gehen Sie zur Kasse Nummer vier.","Zu welcher Kasse sollen Sie gehen?","Kasse 4","Kasse 5","Kasse 9"],
-["Das Museum öffnet morgen um elf Uhr.","Wann öffnet das Museum morgen?","11 Uhr","12 Uhr","10 Uhr"],
-["Der Aufzug ist kaputt. Bitte nehmen Sie die Treppe.","Was sollen Sie benutzen?","Die Treppe","Den Aufzug","Den Bus"]
-],[
-["Guten Tag, hier ist die Arztpraxis. Ihr Termin ist am Dienstag um zehn Uhr.","Wann ist der Termin?","Dienstag, 10 Uhr","Montag, 10 Uhr","Dienstag, 12 Uhr"],
-["Hallo Lara, ich komme am Freitag mit dem Zug. Bitte hole mich um sechs Uhr ab.","Wann soll Lara die Person abholen?","Freitag, 6 Uhr","Samstag, 6 Uhr","Freitag, 7 Uhr"],
-["Guten Tag, Ihr Fahrrad ist fertig. Sie können es morgen abholen.","Wann kann man das Fahrrad abholen?","Morgen","Heute Abend","Nächste Woche"],
-["Hallo Paul, wir treffen uns vor dem Kino, nicht vor dem Café.","Wo treffen sie sich?","Vor dem Kino","Vor dem Café","Im Park"],
-["Hier ist die Sprachschule. Der Unterricht findet heute in Raum zwölf statt.","In welchem Raum ist der Unterricht?","Raum 12","Raum 20","Raum 2"],
-["Hallo, ich bin krank und komme heute nicht zur Arbeit.","Warum kommt die Person nicht?","Sie ist krank.","Sie hat Urlaub.","Sie hat Besuch."],
-["Hallo, bring bitte Milch und Brot mit. Käse haben wir noch.","Was soll die Person kaufen?","Milch und Brot","Käse und Brot","Milch und Käse"],
-["Guten Tag, Ihr Paket liegt bei der Post. Bitte bringen Sie Ihren Ausweis mit.","Was muss man mitbringen?","Den Ausweis","Die Fahrkarte","Das Handy"],
-["Hallo, die Party ist jetzt am Sonntag. Samstag geht es leider nicht.","Wann ist die Party?","Sonntag","Samstag","Freitag"],
-["Hier ist Hotel Rose. Ihr Zimmer ist ab vierzehn Uhr frei.","Ab wann ist das Zimmer frei?","14 Uhr","12 Uhr","16 Uhr"]
-],[
-["Entschuldigung, fährt der Bus zum Flughafen? Nein, Sie brauchen den Bus Nummer sieben.","Welchen Bus braucht die Person?","Nummer 7","Nummer 11","Nummer 17"],
-["Möchten Sie Tee oder Kaffee? Tee, bitte, ohne Zucker.","Was möchte die Person?","Tee ohne Zucker","Kaffee ohne Zucker","Tee mit Zucker"],
-["Ist die Wohnung teuer? Ja, sie kostet neunhundert Euro im Monat.","Wie viel kostet die Wohnung im Monat?","900 €","90 €","990 €"],
-["Hast du morgen Zeit? Am Vormittag nicht, aber am Nachmittag.","Wann hat die Person Zeit?","Am Nachmittag","Am Vormittag","Heute Abend"],
-["Kann ich mit Karte bezahlen? Leider nicht, nur bar.","Wie muss man bezahlen?","Bar","Mit Karte","Mit dem Handy"],
-["Wo ist die Apotheke? Gleich neben der Bank.","Wo ist die Apotheke?","Neben der Bank","Gegenüber der Schule","Hinter dem Bahnhof"],
-["Wann fährst du nach Berlin? Nicht heute, erst am Donnerstag.","Wann fährt die Person nach Berlin?","Donnerstag","Dienstag","Heute"],
-["Wie lange dauert der Film? Eine Stunde und dreißig Minuten.","Wie lange dauert der Film?","90 Minuten","60 Minuten","30 Minuten"],
-["Welche Jacke möchtest du? Die blaue, die rote ist zu klein.","Welche Jacke möchte die Person?","Die blaue","Die rote","Die grüne"],
-["Kommt Anna zur Feier? Ja, aber sie kommt erst um halb acht.","Wann kommt Anna?","7:30 Uhr","8:30 Uhr","8:00 Uhr"]
-]];
+  [
+    [
+      "Guten Tag! Ich hätte gern einen Kaffee. Der Kaffee kostet drei Euro fünfzig.",
+      "Was kostet der Kaffee?",
+      "3,50 €",
+      "3,15 €",
+      "5,30 €"
+    ],
+    [
+      "Hallo, ich heiße Maria und wohne in Köln.",
+      "Wo wohnt Maria?",
+      "Köln",
+      "Bonn",
+      "Berlin"
+    ],
+    [
+      "Ich komme heute um acht Uhr nach Hause.",
+      "Wann kommt die Person nach Hause?",
+      "8 Uhr",
+      "9 Uhr",
+      "10 Uhr"
+    ],
+    [
+      "Zum Frühstück esse ich Brot und Käse.",
+      "Was isst die Person zum Frühstück?",
+      "Brot und Käse",
+      "Kuchen und Obst",
+      "Reis und Gemüse"
+    ],
+    [
+      "Mein Bruder arbeitet in einer Bank.",
+      "Wo arbeitet der Bruder?",
+      "In einer Bank",
+      "In einer Schule",
+      "Im Krankenhaus"
+    ],
+    [
+      "Ich kaufe zwei Äpfel und drei Birnen.",
+      "Wie viele Birnen kauft die Person?",
+      "Drei",
+      "Zwei",
+      "Fünf"
+    ],
+    [
+      "Am Samstag spiele ich Fußball mit Freunden.",
+      "Wann spielt die Person Fußball?",
+      "Samstag",
+      "Sonntag",
+      "Montag"
+    ],
+    [
+      "Meine Telefonnummer ist null eins sieben sechs, zwei vier neun drei.",
+      "Welche Nummer hören Sie?",
+      "0176 2493",
+      "0716 2493",
+      "0176 2943"
+    ],
+    [
+      "Ich fahre mit dem Bus zur Arbeit.",
+      "Wie fährt die Person zur Arbeit?",
+      "Mit dem Bus",
+      "Mit dem Zug",
+      "Mit dem Fahrrad"
+    ],
+    [
+      "Ich möchte ein Zimmer für zwei Personen.",
+      "Für wie viele Personen ist das Zimmer?",
+      "Zwei",
+      "Eine",
+      "Drei"
+    ]
+  ],
+  [
+    [
+      "Achtung, der Zug nach Berlin hat heute zehn Minuten Verspätung.",
+      "Wie viel Verspätung hat der Zug?",
+      "10 Minuten",
+      "20 Minuten",
+      "30 Minuten"
+    ],
+    [
+      "Achtung, der nächste Bus kommt in fünf Minuten.",
+      "Wann kommt der nächste Bus?",
+      "In fünf Minuten",
+      "In zehn Minuten",
+      "In fünfzehn Minuten"
+    ],
+    [
+      "Liebe Fluggäste, der Flug nach München startet heute um sechzehn Uhr.",
+      "Wann startet der Flug?",
+      "16 Uhr",
+      "15 Uhr",
+      "17 Uhr"
+    ],
+    [
+      "Liebe Kunden, der Supermarkt schließt heute um neunzehn Uhr.",
+      "Wann schließt der Supermarkt?",
+      "19 Uhr",
+      "17 Uhr",
+      "20 Uhr"
+    ],
+    [
+      "Der Deutschkurs beginnt heute nicht um neun, sondern um zehn Uhr.",
+      "Wann beginnt der Deutschkurs?",
+      "10 Uhr",
+      "9 Uhr",
+      "11 Uhr"
+    ],
+    [
+      "Liebe Besucher, der Eintritt ins Museum kostet heute acht Euro.",
+      "Was kostet der Eintritt?",
+      "8 €",
+      "18 €",
+      "6 €"
+    ],
+    [
+      "Achtung, das Schwimmbad schließt heute um achtzehn Uhr.",
+      "Wann schließt das Schwimmbad?",
+      "18 Uhr",
+      "16 Uhr",
+      "20 Uhr"
+    ],
+    [
+      "Die Bibliothek bleibt am Montag geschlossen.",
+      "Wann ist die Bibliothek geschlossen?",
+      "Montag",
+      "Dienstag",
+      "Freitag"
+    ],
+    [
+      "Liebe Gäste, eine Kinokarte kostet heute neun Euro.",
+      "Was kostet eine Kinokarte?",
+      "9 €",
+      "6 €",
+      "12 €"
+    ],
+    [
+      "Liebe Besucher, die Besuchszeit beginnt um vierzehn Uhr.",
+      "Wann beginnt die Besuchszeit im Krankenhaus?",
+      "14 Uhr",
+      "12 Uhr",
+      "16 Uhr"
+    ]
+  ],
+  [
+    [
+      "Hallo, hier ist Mama. Ruf mich bitte heute Abend an.",
+      "Wann soll die Person zurückrufen?",
+      "Heute Abend",
+      "Morgen früh",
+      "Am Mittag"
+    ],
+    [
+      "Hallo, ich habe deine Schlüssel. Ich komme morgen um zehn Uhr vorbei.",
+      "Wann kommt die Person vorbei?",
+      "Morgen um 10 Uhr",
+      "Heute um 10 Uhr",
+      "Morgen um 12 Uhr"
+    ],
+    [
+      "Guten Tag, hier ist die Arztpraxis. Ihr Termin ist am Dienstag um zehn Uhr.",
+      "Wann ist der Termin?",
+      "Dienstag, 10 Uhr",
+      "Montag, 10 Uhr",
+      "Dienstag, 12 Uhr"
+    ],
+    [
+      "Hallo Paul, wir treffen uns vor dem Kino, nicht vor dem Café.",
+      "Wo treffen sie sich?",
+      "Vor dem Kino",
+      "Vor dem Café",
+      "Im Park"
+    ],
+    [
+      "Guten Tag, ich bringe Ihr Paket heute um drei Uhr.",
+      "Wann kommt das Paket?",
+      "Um 3 Uhr",
+      "Um 4 Uhr",
+      "Um 5 Uhr"
+    ],
+    [
+      "Hallo, hier ist Frau Weber aus dem Büro. Die Besprechung beginnt morgen um neun Uhr.",
+      "Wann beginnt die Besprechung?",
+      "Morgen um 9 Uhr",
+      "Heute um 9 Uhr",
+      "Morgen um 10 Uhr"
+    ],
+    [
+      "Hallo Lara, ich komme am Freitag mit dem Zug. Bitte hole mich um sechs Uhr ab.",
+      "Wann soll Lara die Person abholen?",
+      "Freitag, 6 Uhr",
+      "Samstag, 6 Uhr",
+      "Freitag, 7 Uhr"
+    ],
+    [
+      "Guten Tag, hier ist die Bibliothek. Ihr Buch ist da. Sie können es morgen abholen.",
+      "Wann kann man das Buch abholen?",
+      "Morgen",
+      "Heute Abend",
+      "Nächste Woche"
+    ],
+    [
+      "Guten Tag, hier ist der Reparaturservice. Ihre Waschmaschine ist am Donnerstag fertig.",
+      "Wann ist die Waschmaschine fertig?",
+      "Donnerstag",
+      "Dienstag",
+      "Freitag"
+    ],
+    [
+      "Hier ist Hotel Rose. Ihr Zimmer ist ab vierzehn Uhr frei.",
+      "Ab wann ist das Zimmer frei?",
+      "14 Uhr",
+      "12 Uhr",
+      "16 Uhr"
+    ]
+  ],
+  [
+    [
+      "Was kostet ein Kaffee? Ein Kaffee kostet drei Euro fünfzig.",
+      "Was kostet der Kaffee?",
+      "3,50 €",
+      "3,15 €",
+      "5,30 €"
+    ],
+    [
+      "Guten Morgen! Ich hätte gern vier Brötchen, bitte. Sehr gern.",
+      "Wie viele Brötchen möchte die Person?",
+      "Vier",
+      "Zwei",
+      "Sechs"
+    ],
+    [
+      "Hallo Frau Müller, haben Sie morgen Zeit? Ja, am Nachmittag.",
+      "Wann hat Frau Müller Zeit?",
+      "Morgen Nachmittag",
+      "Heute Abend",
+      "Morgen Vormittag"
+    ],
+    [
+      "Guten Tag, was kostet eine Fahrkarte zum Bahnhof? Zwei Euro achtzig.",
+      "Was kostet die Fahrkarte?",
+      "2,80 €",
+      "2,18 €",
+      "3,80 €"
+    ],
+    [
+      "Guten Tag, ich hätte gern ein Kilo Tomaten. Natürlich, gern.",
+      "Wie viele Tomaten möchte die Person kaufen?",
+      "Ein Kilo",
+      "Zwei Kilo",
+      "Ein halbes Kilo"
+    ],
+    [
+      "Guten Abend. Wann gibt es Frühstück im Hotel? Ab sieben Uhr.",
+      "Wann gibt es Frühstück?",
+      "Ab 7 Uhr",
+      "Ab 8 Uhr",
+      "Ab 9 Uhr"
+    ],
+    [
+      "Wann haben wir Deutschunterricht? Morgen um zehn Uhr.",
+      "Wann ist der Deutschunterricht?",
+      "Morgen um 10 Uhr",
+      "Heute um 10 Uhr",
+      "Morgen um 9 Uhr"
+    ],
+    [
+      "Entschuldigung, wann schließt die Apotheke? Heute um achtzehn Uhr.",
+      "Wann schließt die Apotheke?",
+      "18 Uhr",
+      "16 Uhr",
+      "19 Uhr"
+    ],
+    [
+      "Entschuldigung, ist der Bahnhof weit weg? Nein, fünf Minuten zu Fuß.",
+      "Wie lange geht man zum Bahnhof?",
+      "5 Minuten",
+      "10 Minuten",
+      "15 Minuten"
+    ],
+    [
+      "Guten Tag, was kostet diese Karte? Zwei Euro, bitte.",
+      "Was kostet die Karte?",
+      "2 €",
+      "3 €",
+      "4 €"
+    ]
+  ]
+];
 const listening=audioData.map(level=>level.map(([script,prompt,answer,b,c])=>q(prompt,answer,[b,c],{kind:"audio",audio:script,detail:script})));
 window.ADVENTURE={clock:[number,time,date,prices],city:cityQuestions,listen:listening,icons:Object.fromEntries(places.map((p,i)=>[p,icons[i]]))};
 })();

@@ -202,3 +202,6 @@ body.adventure-page.adventure-listen.listen-first-scenes .adv-actions button:is(
 body.adventure-page.adventure-listen.listen-first-scenes .listen-control-icon{width:20px;height:20px;flex:0 0 20px;}
 
 body.adventure-page.adventure-listen.listen-first-scenes .adv-actions button.listen-playing:not(:disabled){background:var(--theme);color:#fff;border-color:var(--theme);}
+
+/* Listen & Discover levels 2–4: preserve approved panoramic scenes and existing Level 1 controls. */
+body.adventure-page.adventure-listen.listen-advanced-scenes .listen-question-scene{aspect-ratio:600/160;width:100%;height:auto;object-fit:contain;}

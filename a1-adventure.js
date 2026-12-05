@@ -18,7 +18,8 @@ const t=k=>T[k][langs.indexOf(lang)],tr=a=>a[langs.indexOf(lang)],esc=s=>String(
 let level=Number(params.get("level"));if(!Number.isInteger(level)||level<1||level>4)level=0;
 const app=document.getElementById("app"),selector=document.getElementById("lang");
 document.body.classList.add("adventure-"+game);
-const listenFirst=game==="listen"&&level===1;
+const listenFirst=game==="listen"&&level>=1&&level<=4;
+const listenAdvanced=listenFirst&&level>1;
 const listenReadLabel=()=>tr(["Read the text","Text lesen","टेक्स्ट पढ़ें","લખાણ વાંચો"]);
 let listenAudioEpoch=0,listenAudioPlaying=false;
 const listenPlayingLabel=()=>tr(["Playing audio…","Audio wird abgespielt…","ऑडियो चल रहा है…","ઑડિયો ચાલી રહ્યો છે…"]);
@@ -27,11 +28,12 @@ function resetListenAudio(){if(listenFirst){listenAudioEpoch++;setListenPlaying(
 const listenPlayIcon='<svg class="listen-control-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
 const listenReadIcon='<svg class="listen-control-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-3-3-6-3-10-2v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-4-1-7-1-10 2zM12 7v14"/></svg>';
 if(listenFirst)document.body.classList.add("listen-first-scenes");
+if(listenAdvanced)document.body.classList.add("listen-advanced-scenes");
 const cityFirst=game==="city"&&level===1&&Array.isArray(window.CITY_LEVEL1);
 const cityAdvanced=game==="city"&&level>=2&&level<=4&&Array.isArray(window.CITY_ADVANCED?.[level]);
 if(cityFirst||cityAdvanced)document.body.classList.add("city-first-steps");
 if(cityAdvanced)document.body.classList.add("city-advanced","city-level-"+level);
-const link=n=>game==="clock"&&[1,2,3,4].includes(n)?"a1-clock-level"+n+".html":"a1-adventure.html?game="+game+(n?"&level="+n:""),bestKey=cityFirst?"city-1-v2":cityAdvanced?"city-"+level+"-photo-v1":game+"-"+level;
+const link=n=>game==="clock"&&[1,2,3,4].includes(n)?"a1-clock-level"+n+".html":"a1-adventure.html?game="+game+(n?"&level="+n:""),bestKey=cityFirst?"city-1-v2":cityAdvanced?"city-"+level+"-photo-v1":listenAdvanced?"listen-"+level+"-photo-v1":game+"-"+level;
 let state={phase:(cityFirst||cityAdvanced||listenFirst)?"question":"intro",i:0,answers:[],played:false,reading:false,usedReading:false},questions=cityFirst?window.CITY_LEVEL1:cityAdvanced?window.CITY_ADVANCED[level]:level?A[game][level-1]:[];
 const supported=()=>typeof speechSynthesis!=="undefined"&&typeof SpeechSynthesisUtterance!=="undefined";
 function voice(){if(!supported())return null;return speechSynthesis.getVoices().find(v=>/^de([-_]|$)/i.test(v.lang))||null;}
@@ -39,7 +41,7 @@ function play(text){if(!supported())return false;const epoch=listenFirst?++liste
 function header(){document.documentElement.lang=lang;selector.value=lang;selector.setAttribute("aria-label",t("language"));document.getElementById("back").textContent="← "+t("games");document.title=G.title+" · Hallo Deutsch";}
 const cover=()=>'<div class="adventure-cover adventure-'+game+'" aria-hidden="true"></div>';
 function hero(){return '<div class="adv-hero"><div><p class="adv-eyebrow">A1 · '+esc(G.title)+'</p><h1>'+esc(G.title)+'</h1><p>'+esc(tr(G.desc))+'</p></div></div>'}
-function overview(){return hero()+'<h2>'+t("choose")+'</h2><div class="adv-grid">'+G.levels.map((l,i)=>'<a class="adv-level" href="'+link(i+1)+'"><span class="adv-badge">'+t("level")+' 0'+(i+1)+'</span><strong>'+esc(tr(l))+'</strong><span class="adv-small">'+A[game][i].length+' '+t("questions")+'</span>'+(Number.isInteger(best[game==="city"?(i===0?"city-1-v2":"city-"+(i+1)+"-photo-v1"):game+"-"+(i+1)])?'<span class="adv-small">'+t("best")+': '+best[game==="city"?(i===0?"city-1-v2":"city-"+(i+1)+"-photo-v1"):game+"-"+(i+1)]+'/'+A[game][i].length+'</span>':'')+'<span class="adv-badge">'+t("start")+' →</span></a>').join("")+'</div><p class="adv-small" style="margin-top:20px">'+t("notice")+'</p>'}
+function overview(){return hero()+'<h2>'+t("choose")+'</h2><div class="adv-grid">'+G.levels.map((l,i)=>'<a class="adv-level" href="'+link(i+1)+'"><span class="adv-badge">'+t("level")+' 0'+(i+1)+'</span><strong>'+esc(tr(l))+'</strong><span class="adv-small">'+A[game][i].length+' '+t("questions")+'</span>'+(Number.isInteger(best[game==="city"?(i===0?"city-1-v2":"city-"+(i+1)+"-photo-v1"):game==="listen"&&i>0?"listen-"+(i+1)+"-photo-v1":game+"-"+(i+1)])?'<span class="adv-small">'+t("best")+': '+best[game==="city"?(i===0?"city-1-v2":"city-"+(i+1)+"-photo-v1"):game==="listen"&&i>0?"listen-"+(i+1)+"-photo-v1":game+"-"+(i+1)]+'/'+A[game][i].length+'</span>':'')+'<span class="adv-badge">'+t("start")+' →</span></a>').join("")+'</div><p class="adv-small" style="margin-top:20px">'+t("notice")+'</p>'}
 function clock(q){const a=(q.h%12+q.m/60)*Math.PI/6,b=q.m*Math.PI/30;return '<svg viewBox="0 0 220 220" width="220" role="img" aria-label="'+String(q.h)+':'+String(q.m).padStart(2,"0")+'"><circle cx="110" cy="110" r="101" fill="#fffdf3" stroke="#794d24" stroke-width="4"/>'+Array.from({length:60},(_,i)=>{const a=i*Math.PI/30,r=i%5?92:87;return '<line x1="'+(110+r*Math.sin(a))+'" y1="'+(110-r*Math.cos(a))+'" x2="'+(110+97*Math.sin(a))+'" y2="'+(110-97*Math.cos(a))+'" stroke="#79502b" stroke-width="'+(i%5?1:2)+'"/>'}).join("")+Array.from({length:12},(_,i)=>'<text x="'+(110+75*Math.sin((i+1)*Math.PI/6))+'" y="'+(116-75*Math.cos((i+1)*Math.PI/6))+'" font-size="16" text-anchor="middle" fill="#3f301d">'+(i+1)+'</text>').join("")+'<line x1="110" y1="110" x2="'+(110+51*Math.sin(a))+'" y2="'+(110-51*Math.cos(a))+'" stroke="#3f301d" stroke-width="7" stroke-linecap="round"/><line x1="110" y1="110" x2="'+(110+73*Math.sin(b))+'" y2="'+(110-73*Math.cos(b))+'" stroke="#3f301d" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="110" r="6" fill="#b85d23"/></svg>';}
 function map(q,checked){return '<div class="adv-map">'+q.map.map((p,i)=>'<div class="adv-map-cell'+(i===q.start?' start':'')+(checked&&i===q.target?' target':'')+'"><button data-map="'+i+'" '+(checked?'disabled':'')+' lang="de" translate="no"><span aria-hidden="true">'+A.icons[p]+'</span><br><small>'+esc(p)+'</small>'+(i===q.start?'<br><small>● '+t("startHere")+'</small>':'')+'</button></div>').join("")+'</div><p class="adv-small">'+t("mapHint")+'</p>'}
 
@@ -87,7 +89,7 @@ const q=questions[state.i],checked=state.phase==="checked",choice=state.answers[
 if(cityFirst){renderCityFirst(q,checked,choice,order);return;}
 if(cityAdvanced){renderCityAdvanced(q,checked,choice,order);return;}
 const listening=game==="listen";
-let visual=q.kind==="clock"?clock(q):q.kind==="map"?map(q,checked):q.kind==="audio"?(listenFirst?'<img class="listen-question-scene" src="assets/listen-level1-wide/question-'+String(state.i+1).padStart(2,"0")+'.webp" alt="" decoding="async">':cover()):q.kind==="sign"?'<div style="font-size:2rem" aria-hidden="true">🚏</div>':"";
+let visual=q.kind==="clock"?clock(q):q.kind==="map"?map(q,checked):q.kind==="audio"?(listenFirst?'<img class="listen-question-scene" src="'+(listenAdvanced?"assets/listen-levels-234/level-"+level+"-question-":"assets/listen-level1-wide/question-")+String(state.i+1).padStart(2,"0")+'.webp" alt="" decoding="async">':cover()):q.kind==="sign"?'<div style="font-size:2rem" aria-hidden="true">🚏</div>':"";
 let audio=q.audio?'<div class="adv-actions"><button class="adv-button alt'+(listenFirst&&listenAudioPlaying?' listen-playing':'')+'" data-act="audio" '+(!supported()?'disabled':'')+'>'+(listenFirst?listenPlayIcon:"")+(listenFirst&&listenAudioPlaying?listenPlayingLabel():t("listen"))+'</button>'+(listening?'<button class="adv-button alt" data-act="read">'+(listenFirst?listenReadIcon+listenReadLabel():t("read"))+'</button>':'')+'</div>':"";
 if(listening&&!supported())audio+='<p class="adv-small">'+t("noAudio")+'</p>';
 if(listening&&state.reading&&!checked)audio+='<p class="adv-transcript" lang="de" translate="no">'+esc(q.audio)+'</p>';
