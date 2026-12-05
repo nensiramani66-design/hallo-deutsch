@@ -79,8 +79,9 @@
     const loadScript=src=>new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=reject;document.head.append(script);});
     loadScript('a1-sprechen-local-feedback.js?v=a1qa5')
       .then(()=>loadScript('a1-sprechen-recorder.js?v=a1qa3'))
+      .then(()=>loadingNote.remove())
       .catch(()=>{loadingNote.textContent='Recorder unavailable. You can still practise speaking with a partner.';})
-      .finally(()=>{const current=$('.exam-hero .primary');if(current)current.hidden=false;if(loadingNote.textContent==='Loading speaking practice…')loadingNote.remove();});
+      .finally(()=>{const current=$('.exam-hero .primary');if(current)current.hidden=false;});
   }
   // A mock exam begins when the student presses Start, not while they are reading the format guide.
   content.hidden = true;
