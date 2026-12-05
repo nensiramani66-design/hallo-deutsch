@@ -21,7 +21,7 @@ document.body.classList.add("adventure-"+game);
 const cityFirst=game==="city"&&level===1&&Array.isArray(window.CITY_LEVEL1);
 if(cityFirst)document.body.classList.add("city-first-steps");
 const link=n=>game==="clock"&&[1,2,3,4].includes(n)?"a1-clock-level"+n+".html":"a1-adventure.html?game="+game+(n?"&level="+n:""),bestKey=cityFirst?"city-1-v2":game+"-"+level;
-let state={phase:"intro",i:0,answers:[],played:false,reading:false,usedReading:false},questions=cityFirst?window.CITY_LEVEL1:level?A[game][level-1]:[];
+let state={phase:cityFirst?"question":"intro",i:0,answers:[],played:false,reading:false,usedReading:false},questions=cityFirst?window.CITY_LEVEL1:level?A[game][level-1]:[];
 const supported=()=>typeof speechSynthesis!=="undefined"&&typeof SpeechSynthesisUtterance!=="undefined";
 function voice(){if(!supported())return null;return speechSynthesis.getVoices().find(v=>/^de([-_]|$)/i.test(v.lang))||null;}
 function play(text){if(!supported())return false;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="de-DE";u.rate=.88;const v=voice();if(v)u.voice=v;u.onerror=e=>{if(e.error==="canceled"||e.error==="interrupted")return;state.played=false;state.reading=true;state.usedReading=true;render();};speechSynthesis.speak(u);return true;}catch(_){return false;}}
