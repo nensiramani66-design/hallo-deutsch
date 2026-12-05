@@ -29,7 +29,6 @@
   } catch (_) {}
   const $ = (id) => document.getElementById(id);
   const image = $("sb-scene-image");
-  const visualTask = $("sb-visual-task");
   $("sb-level-label").textContent = "Level " + (Object.values(levels).indexOf(level) + 1);
   $("sb-level-title").textContent = levelKey === "introduction" ? level.title : level.theme;
   document.body.dataset.level = levelKey;
@@ -99,7 +98,6 @@
     $("sb-progress").style.width=(((current+1)/tasks.length)*100)+"%";
     $("sb-progressbar").setAttribute("aria-valuenow",String(current+1));
     image.src=scene.desktop; image.alt=scene.alt;
-    visualTask.style.setProperty("--sb-scene-art", `url("${scene.desktop}")`);
     $("sb-prompt").textContent=task.prompt;
     $("sb-hint").textContent=task.hint;
     $("sb-hint").hidden=true; $("sb-hint-button").setAttribute("aria-expanded","false");
