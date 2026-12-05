@@ -81,7 +81,16 @@
     }
 
   </style>
-<style>#a2 .a2-new-card{background:linear-gradient(135deg,#f8fcff,#e5f3fa 65%,#d8edf6);color:#153d58}#a2 .a2-new-card .a1-choice-copy>span{color:#395d73}#a2 .a2-new-card .a1-choice-icon{background:#d9edf7;color:#195574}#a2 .a1-cards{grid-auto-rows:1fr}#a2 .a1-choice-card{min-width:0;height:auto}#a2 .a1-choice-copy{min-width:0;overflow-wrap:anywhere}</style></head>
+<style>#a2 .a2-new-card{background:linear-gradient(135deg,#f8fcff,#e5f3fa 65%,#d8edf6);color:#153d58}#a2 .a2-new-card .a1-choice-copy>span{color:#395d73}#a2 .a2-new-card .a1-choice-icon{background:#d9edf7;color:#195574}#a2 .a1-cards{grid-auto-rows:1fr}#a2 .a1-choice-card{min-width:0;height:auto}#a2 .a1-choice-copy{min-width:0;overflow-wrap:anywhere}</style><style id="a2-six-card-layout">
+/* Match the A1 six-card layout; keep A2 colours and content. */
+#a2 .a1-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row;grid-auto-rows:auto;width:min(1180px,100%);gap:16px;margin-top:clamp(220px,28vh,270px)}
+#a2 .a1-choice-card{grid-column:auto;width:100%;height:auto;min-height:190px;align-items:center;padding:20px;gap:13px;border-radius:17px}
+@media(max-width:1100px){#a2 .a1-cards{grid-template-columns:repeat(2,minmax(0,1fr));width:min(940px,100%);margin-top:clamp(32px,8vh,100px)}}
+@media(max-width:560px){#a2 .a1-cards{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;margin-top:30px;gap:10px}#a2 .a1-choice-card{min-height:0;flex-direction:column;align-items:flex-start;padding:12px;gap:9px}#a2 .a1-choice-copy{flex:1 1 auto;width:100%;gap:6px}#a2 .a1-choice-icon{flex:0 0 auto;width:36px;height:36px}#a2 .a1-choice-copy strong{font-size:15px;line-height:1.32}#a2 .a1-choice-copy>span{font-size:13px;line-height:1.5}#a2 .a1-choice-copy small{font-size:10px}#a2 .a1-choice-arrow{display:none}}
+@media(max-width:359px){#a2 .a1-cards{grid-template-columns:minmax(0,1fr)}#a2 .a1-choice-card{flex-direction:row;align-items:center}}
+@media(max-height:500px) and (orientation:landscape){#a2 .a1-cards{margin-top:26px}}
+</style>
+</head>
 <body>
   <main class="stage" id="top">
     <div class="slideshow" aria-hidden="true">
