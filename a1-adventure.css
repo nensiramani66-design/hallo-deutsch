@@ -145,3 +145,32 @@ body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:focus-visib
  body.adventure-page.adventure-clock .adv-main .adv-grid{grid-template-columns:minmax(0,1fr);}
  body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-clock .adv-main .adv-grid > .adv-level:hover{grid-template-columns:minmax(0,64%);min-height:160px;background-image:linear-gradient(90deg,rgba(13,23,26,.89),rgba(13,23,26,.73) 55%,rgba(13,23,26,.08) 94%),var(--clock-level-art);}
 }
+
+/* Explore Germany overview only — fixed, matching cartographic art. */
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:nth-child(1){--city-level-art:url("assets/explore-germany-level-01-first-steps.svg");}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:nth-child(2){--city-level-art:url("assets/explore-germany-level-02-straight-then-turn.svg");}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:nth-child(3){--city-level-art:url("assets/explore-germany-level-03-turn-then-straight.svg");}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:nth-child(4){--city-level-art:url("assets/explore-germany-level-04-signs-in-town.svg");}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:hover{
+ background-color:#0b241e;
+ background-image:linear-gradient(90deg,rgba(8,29,23,.82) 0%,rgba(8,29,23,.66) 51%,rgba(8,29,23,0) 84%),var(--city-level-art);
+ background-position:center,right center;
+ background-size:cover;
+ background-repeat:no-repeat;
+ border-color:#a7c7a580;
+ color:#fff;
+ grid-template-columns:minmax(0,66%);
+ backdrop-filter:none;
+ -webkit-backdrop-filter:none;
+ align-content:center;
+ min-height:160px;
+}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:hover{border-color:#d6f5c2;box-shadow:0 10px 28px #0005}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level>strong{color:#fff;font-weight:750;line-height:1.35;text-shadow:0 1px 3px #0b241e}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level .adv-small{color:#edf4e9;text-shadow:0 1px 3px #0b241e}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level .adv-badge{color:#d6f5c2;text-shadow:0 1px 3px #0b241e}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level .adv-badge:last-child{color:#153b2a;background:#d6eacb;border-radius:8px;padding:8px 11px;width:fit-content;max-width:100%;text-shadow:none;line-height:1.4}
+body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:focus-visible{outline:3px solid #d6f5c2;outline-offset:3px}
+@media(max-width:560px){
+ body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-city .adv-main .adv-grid > .adv-level:hover{grid-template-columns:minmax(0,100%);background-image:linear-gradient(90deg,rgba(8,29,23,.95),rgba(8,29,23,.87) 65%,rgba(8,29,23,.50)),var(--city-level-art);}
+}
