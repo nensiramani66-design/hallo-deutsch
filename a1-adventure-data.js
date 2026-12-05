@@ -52,11 +52,11 @@ const audioData=[
       "Berlin"
     ],
     [
-      "Ich komme heute um acht Uhr nach Hause.",
+      "Ich komme heute um acht Uhr abends nach Hause.",
       "Wann kommt die Person nach Hause?",
-      "8 Uhr",
-      "9 Uhr",
-      "10 Uhr"
+      "20 Uhr",
+      "19 Uhr",
+      "21 Uhr"
     ],
     [
       "Zum Frühstück esse ich Brot und Käse.",
@@ -87,8 +87,8 @@ const audioData=[
       "Montag"
     ],
     [
-      "Meine Telefonnummer ist null eins sieben sechs, zwei vier neun drei.",
-      "Welche Nummer hören Sie?",
+      "Notieren Sie bitte diese acht Ziffern: null eins sieben sechs, zwei vier neun drei.",
+      "Welche acht Ziffern hören Sie?",
       "0176 2493",
       "0716 2493",
       "0176 2943"
@@ -173,7 +173,7 @@ const audioData=[
       "12 €"
     ],
     [
-      "Liebe Besucher, die Besuchszeit beginnt um vierzehn Uhr.",
+      "Liebe Besucher, die Besuchszeit im Krankenhaus beginnt um vierzehn Uhr.",
       "Wann beginnt die Besuchszeit im Krankenhaus?",
       "14 Uhr",
       "12 Uhr",
@@ -203,10 +203,10 @@ const audioData=[
       "Dienstag, 12 Uhr"
     ],
     [
-      "Hallo Paul, wir treffen uns vor dem Kino, nicht vor dem Café.",
+      "Hallo Paul, wir treffen uns vor dem Café, nicht vor dem Kino.",
       "Wo treffen sie sich?",
-      "Vor dem Kino",
       "Vor dem Café",
+      "Vor dem Kino",
       "Im Park"
     ],
     [
@@ -245,7 +245,7 @@ const audioData=[
       "Freitag"
     ],
     [
-      "Hier ist Hotel Rose. Ihr Zimmer ist ab vierzehn Uhr frei.",
+      "Guten Tag, hier ist das Hotel Rose. Ihr Zimmer ist ab vierzehn Uhr frei.",
       "Ab wann ist das Zimmer frei?",
       "14 Uhr",
       "12 Uhr",
@@ -254,11 +254,11 @@ const audioData=[
   ],
   [
     [
-      "Was kostet ein Kaffee? Ein Kaffee kostet drei Euro fünfzig.",
-      "Was kostet der Kaffee?",
-      "3,50 €",
-      "3,15 €",
-      "5,30 €"
+      "Guten Tag! Was kostet ein Cappuccino? Ein Cappuccino kostet vier Euro zwanzig.",
+      "Was kostet der Cappuccino?",
+      "4,20 €",
+      "4,12 €",
+      "2,40 €"
     ],
     [
       "Guten Morgen! Ich hätte gern vier Brötchen, bitte. Sehr gern.",
@@ -283,7 +283,7 @@ const audioData=[
     ],
     [
       "Guten Tag, ich hätte gern ein Kilo Tomaten. Natürlich, gern.",
-      "Wie viele Tomaten möchte die Person kaufen?",
+      "Wie viele Kilo Tomaten möchte die Person kaufen?",
       "Ein Kilo",
       "Zwei Kilo",
       "Ein halbes Kilo"
@@ -325,6 +325,7 @@ const audioData=[
     ]
   ]
 ];
-const listening=audioData.map(level=>level.map(([script,prompt,answer,b,c])=>q(prompt,answer,[b,c],{kind:"audio",audio:script,detail:script})));
+const dialogueTurns=[["Guten Tag! Was kostet ein Cappuccino?","Ein Cappuccino kostet vier Euro zwanzig."],["Guten Morgen! Ich hätte gern vier Brötchen, bitte.","Sehr gern."],["Hallo Frau Müller, haben Sie morgen Zeit?","Ja, am Nachmittag."],["Guten Tag, was kostet eine Fahrkarte zum Bahnhof?","Zwei Euro achtzig."],["Guten Tag, ich hätte gern ein Kilo Tomaten.","Natürlich, gern."],["Guten Abend. Wann gibt es Frühstück im Hotel?","Ab sieben Uhr."],["Wann haben wir Deutschunterricht?","Morgen um zehn Uhr."],["Entschuldigung, wann schließt die Apotheke?","Heute um achtzehn Uhr."],["Entschuldigung, ist der Bahnhof weit weg?","Nein, fünf Minuten zu Fuß."],["Guten Tag, was kostet diese Karte?","Zwei Euro, bitte."]];
+const listening=audioData.map((level,li)=>level.map(([script,prompt,answer,b,c],i)=>q(prompt,answer,[b,c],{kind:"audio",audio:script,detail:script,...(li===3?{dialogue:dialogueTurns[i]}:{})})));
 window.ADVENTURE={clock:[number,time,date,prices],city:cityQuestions,listen:listening,icons:Object.fromEntries(places.map((p,i)=>[p,icons[i]]))};
 })();

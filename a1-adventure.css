@@ -205,3 +205,10 @@ body.adventure-page.adventure-listen.listen-first-scenes .adv-actions button.lis
 
 /* Listen & Discover levels 2–4: preserve approved panoramic scenes and existing Level 1 controls. */
 body.adventure-page.adventure-listen.listen-advanced-scenes .listen-question-scene{aspect-ratio:600/160;width:100%;height:auto;object-fit:contain;}
+
+/* Listening levels 2–4: keep native artwork sharp and the entire quiz compact. */
+body.adventure-page.adventure-listen.listen-advanced-scenes .adv-main{width:min(100%,680px);max-width:680px;margin-inline:auto;}
+body.adventure-page.adventure-listen.listen-advanced-scenes .adv-panel{padding:clamp(12px,2.4vw,24px);min-width:0;}
+body.adventure-page.adventure-listen.listen-first-scenes .adv-actions{flex-wrap:wrap;}
+body.adventure-page.adventure-listen.listen-first-scenes :is(.adv-option,.adv-button){overflow-wrap:anywhere;white-space:normal;min-width:0;min-height:44px;}
+@media(max-width:480px){body.adventure-page.adventure-listen.listen-first-scenes .adv-main{padding:10px;}body.adventure-page.adventure-listen.listen-first-scenes .adv-actions button{flex:1 1 130px;}}
