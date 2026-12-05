@@ -930,3 +930,55 @@ window.HalloCommonTranslations = {
     "gu": "GOETHE A1 · મૂળ અભ્યાસ"
   }
 };
+Object.assign(window.HalloCommonTranslations, {
+  "Order drinks and food, ask for the price, pay and say goodbye in a friendly ten-turn conversation.": {
+    "de": "Bestelle Getränke und Essen, frage nach dem Preis, bezahle und verabschiede dich in einem Gespräch mit zehn Runden.",
+    "hi": "दस चरणों की बातचीत में पेय और भोजन मँगाएँ, कीमत पूछें, भुगतान करें और विदा लें।",
+    "gu": "દસ તબક્કાની વાતચીતમાં પીણાં અને ખોરાક મંગાવો, ભાવ પૂછો, ચૂકવો અને વિદાય લો."
+  },
+  "10 conversation turns": {
+    "de": "10 Gesprächsrunden",
+    "hi": "बातचीत के 10 चरण",
+    "gu": "વાતચીતના 10 તબક્કા"
+  },
+  "Your table is ready.": {
+    "de": "Dein Tisch ist bereit.",
+    "hi": "आपकी मेज़ तैयार है।",
+    "gu": "તમારું ટેબલ તૈયાર છે."
+  },
+  "You are visiting a Berlin café. Read the server’s line, then choose a natural German reply. Take your time and use a hint whenever you need one.": {
+    "de": "Du besuchst ein Berliner Café. Lies, was die Bedienung sagt, und wähle eine passende deutsche Antwort. Lass dir Zeit und nutze bei Bedarf einen Tipp.",
+    "hi": "आप बर्लिन के एक कैफ़े में हैं। सर्वर की बात पढ़ें और सही जर्मन उत्तर चुनें। आराम से खेलें और ज़रूरत पड़ने पर संकेत लें।",
+    "gu": "તમે બર્લિનના એક કેફેમાં છો. સર્વરની વાત વાંચો અને યોગ્ય જર્મન જવાબ પસંદ કરો. સમય લો અને જરૂર પડે ત્યારે સંકેત વાપરો."
+  },
+  "Practise a friendly A1 café conversation: order a drink, ask for food, and pay politely.": {
+    "de": "Übe ein freundliches A1-Cafégespräch: Bestelle Getränke und Essen und bezahle höflich.",
+    "hi": "कैफ़े की A1 बातचीत का अभ्यास करें: पेय और भोजन मँगाएँ और विनम्रता से भुगतान करें।",
+    "gu": "કેફેની A1 વાતચીતનો અભ્યાસ કરો: પીણું અને ખોરાક મંગાવો અને નમ્રતાથી ચૂકવણી કરો."
+  },
+  "Everyday A1 phrases": {
+    "de": "A1-Alltagsausdrücke",
+    "hi": "रोज़मर्रा के A1 वाक्यांश",
+    "gu": "રોજિંદા A1 વાક્યાંશો"
+  },
+  "Hints and pronunciation": {
+    "de": "Tipps und Aussprache",
+    "hi": "संकेत और उच्चारण",
+    "gu": "સંકેત અને ઉચ્ચારણ"
+  },
+  "THE SERVER SAYS": {
+    "de": "DIE BEDIENUNG SAGT",
+    "hi": "सर्वर कहता है",
+    "gu": "સર્વર કહે છે"
+  },
+  "🔊 Listen in German": {
+    "de": "🔊 Auf Deutsch anhören",
+    "hi": "🔊 जर्मन में सुनें",
+    "gu": "🔊 જર્મનમાં સાંભળો"
+  },
+  "SESSION COMPLETE": {
+    "de": "SPIEL ABGESCHLOSSEN",
+    "hi": "खेल पूरा हुआ",
+    "gu": "રમત પૂર્ણ"
+  }
+});
