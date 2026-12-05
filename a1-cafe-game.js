@@ -311,7 +311,7 @@ const speakerLabels={en:["THE SERVER SAYS","YOUR FRIEND SAYS"],de:["DIE BEDIENUN
 function updateLabels(){
  const q=turns[index],u=ui();
  document.getElementById("round-label").textContent=u.turn(index+1,turns.length);
- document.getElementById("score-label").textContent=u.score(score);
+ document.getElementById("score-label").textContent=u.score(score)+"/"+(turns.length*10);
  document.getElementById("scene-label").textContent=speakerLabels[language()][index===5?1:0];
  document.getElementById("task-text").textContent=phrase(q,"task");
  document.getElementById("hint-text").textContent=phrase(q,"hint");
@@ -367,13 +367,14 @@ function choose(choice){
  feedback.hidden=false;feedback.className="game-feedback"+(correct?"":" is-wrong");feedback.textContent=(correct?"Correct! ":"Not quite. The natural reply is “"+q.choices[q.answer]+"”. ")+q.note;
  document.getElementById("score-label").textContent="Score: "+score;document.getElementById("turn-score").textContent=correct?"+10 points":"Keep going";
  document.getElementById("hint-button").hidden=true;document.getElementById("game-actions").hidden=false;
- answered=correct;updateLabels();
+ answered=correct;const pct=Math.round((index+1)/turns.length*100);document.getElementById("progress-fill").style.width=pct+"%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow",String(pct));updateLabels();
 }
 
 document.getElementById("hint-button").addEventListener("click",()=>{document.getElementById("hint-text").hidden=false});
 document.getElementById("listen-button").addEventListener("click",()=>say(turns[index].line));
 document.getElementById("next-button").addEventListener("click",()=>{
  if(answered===null||play.hidden)return;
+ if("speechSynthesis" in window)speechSynthesis.cancel();
  if(index<turns.length-1){index++;render();return}
  play.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
  updateResult();

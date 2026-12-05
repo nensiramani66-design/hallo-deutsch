@@ -28,3 +28,7 @@ body[data-game="a1-cafe-game"] .game-feedback{margin-top:8px;}
 body[data-game="a1-cafe-game"] .game-actions{margin-top:8px;}
 @media (min-width:800px) and (max-height:850px){body[data-game="a1-cafe-game"] .game-shell,body[data-game="a1-cafe-game"] .hallo-global-nav{width:min(100%,880px,max(660px,calc((100dvh - 365px)*2.77 + 40px)));}body[data-game="a1-cafe-game"] .game-panel.game-play{padding:14px;}body[data-game="a1-cafe-game"] .game-scene-line{font-size:20px;}}
 @media(max-width:560px){body.a1-game-page[data-game="a1-cafe-game"]{padding:8px;}body[data-game="a1-cafe-game"] .game-panel.game-play{padding:12px;border-radius:12px;}body[data-game="a1-cafe-game"] .hallo-global-nav{padding:3px 8px;margin-bottom:8px;}body[data-game="a1-cafe-game"] .game-choice{font-size:15px;min-height:46px;}body[data-game="a1-cafe-game"] .game-progress-head{font-size:13px;}}
+
+/* Keep the approved layout; accommodate longer translated labels and touch targets. */
+body[data-game="a1-cafe-game"] :is(.game-hint-button,.game-primary,.game-secondary){min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+body[data-game="a1-cafe-game"] .game-actions{flex-wrap:wrap;}
