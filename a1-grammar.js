@@ -1,0 +1,62 @@
+(() => {
+"use strict";
+const C=window.HALLO_GRAMMAR, langs=["en","de","hi","gu"], key="hallo-deutsch-language", progressKey="hallo-deutsch-a1-grammar-best-v1";
+const T={
+title:["A1 German Grammar","A1-Grammatik","A1 जर्मन व्याकरण","A1 જર્મન વ્યાકરણ"],
+tag:["A1 · LEARN & PRACTISE","A1 · LERNEN & ÜBEN","A1 · सीखें और अभ्यास करें","A1 · શીખો અને અભ્યાસ કરો"],
+intro:["Build correct German sentences step by step. Study the rules, compare examples and practise with 120 original questions in 12 chapters.","Bilde Schritt für Schritt richtige deutsche Sätze. Lerne die Regeln, vergleiche Beispiele und übe mit 120 eigenen Fragen in 12 Kapiteln.","धीरे-धीरे सही जर्मन वाक्य बनाना सीखें। नियम पढ़ें, उदाहरण देखें और 12 अध्यायों में 120 मौलिक प्रश्नों से अभ्यास करें।","પગલે પગલે સાચાં જર્મન વાક્યો બનાવો. નિયમો વાંચો, ઉદાહરણો સરખાવો અને 12 પ્રકરણોમાં 120 મૂળ પ્રશ્નોથી અભ્યાસ કરો."],
+notice:["Grammar supports all four Goethe A1 skills; it is not a separate official exam module. This is independent practice, not an official Goethe course.","Grammatik unterstützt alle vier Goethe-A1-Fertigkeiten; sie ist kein eigener Prüfungsteil. Dies ist ein unabhängiges Übungsangebot, kein offizieller Goethe-Kurs.","व्याकरण Goethe A1 के चारों कौशलों में सहायक है; यह अलग आधिकारिक परीक्षा भाग नहीं है। यह स्वतंत्र अभ्यास है, आधिकारिक Goethe पाठ्यक्रम नहीं।","વ્યાકરણ Goethe A1ના ચારેય કૌશલ્યોમાં મદદ કરે છે; તે અલગ સત્તાવાર પરીક્ષા ભાગ નથી. આ સ્વતંત્ર અભ્યાસ છે, સત્તાવાર Goethe કોર્સ નથી."],
+language:["Language","Sprache","भाषा","ભાષા"],chapters:["Choose a chapter","Wähle ein Kapitel","अध्याय चुनें","પ્રકરણ પસંદ કરો"],
+completed:["Chapters practised","Geübte Kapitel","अभ्यास किए अध्याय","અભ્યાસ કરેલ પ્રકરણો"],best:["Best score","Bestes Ergebnis","सर्वश्रेष्ठ अंक","શ્રેષ્ઠ ગુણ"],
+start:["Open lesson","Lektion öffnen","पाठ खोलें","પાઠ ખોલો"],back:["All grammar chapters","Alle Grammatik-Kapitel","सभी व्याकरण अध्याय","બધા વ્યાકરણ પ્રકરણો"],
+chapter:["Chapter","Kapitel","अध्याय","પ્રકરણ"],rules:["Learn the rules","Lerne die Regeln","नियम सीखें","નિયમો શીખો"],
+examples:["German examples","Deutsche Beispiele","जर्मन उदाहरण","જર્મન ઉદાહરણો"],mistake:["Common mistake","Häufiger Fehler","सामान्य गलती","સામાન્ય ભૂલ"],
+correction:["Correct form","Richtige Form","सही रूप","સાચું રૂપ"],practice:["Chapter practice","Kapitelübung","अध्याय अभ्यास","પ્રકરણ અભ્યાસ"],
+instructions:["Choose the correct German answer. Check each answer to see the rule. Finish all ten to receive your score.","Wähle die richtige deutsche Antwort. Prüfe jede Antwort und lies die Regel. Beantworte alle zehn Fragen für dein Ergebnis.","सही जर्मन उत्तर चुनें। हर उत्तर की जाँच करके नियम पढ़ें। अंक देखने के लिए सभी दस प्रश्न पूरे करें।","સાચો જર્મન જવાબ પસંદ કરો. દરેક જવાબ તપાસીને નિયમ વાંચો. ગુણ જોવા દસેય પ્રશ્નો પૂર્ણ કરો."],
+begin:["Start practice","Übung starten","अभ्यास शुरू करें","અભ્યાસ શરૂ કરો"],question:["Question","Frage","प्रश्न","પ્રશ્ન"],check:["Check answer","Antwort prüfen","उत्तर जाँचें","જવાબ તપાસો"],
+next:["Next question","Nächste Frage","अगला प्रश्न","આગળનો પ્રશ્ન"],finish:["See result","Ergebnis ansehen","परिणाम देखें","પરિણામ જુઓ"],correct:["Correct!","Richtig!","सही!","સાચું!"],
+incorrect:["Not quite. Review the correct answer.","Noch nicht richtig. Sieh dir die richtige Antwort an.","सही नहीं। सही उत्तर देखें।","સાચું નથી. સાચો જવાબ જુઓ."],
+answer:["Correct answer","Richtige Antwort","सही उत्तर","સાચો જવાબ"],your:["Your answer","Deine Antwort","आपका उत्तर","તમારો જવાબ"],
+why:["Grammar rule","Grammatikregel","व्याकरण नियम","વ્યાકરણનો નિયમ"],result:["Your practice result","Dein Übungsergebnis","आपका अभ्यास परिणाम","તમારું અભ્યાસ પરિણામ"],
+review:["Review answers","Antworten ansehen","उत्तर की समीक्षा","જવાબોની સમીક્ષા"],retry:["Practise again","Erneut üben","फिर अभ्यास करें","ફરી અભ્યાસ કરો"],
+nextChapter:["Next chapter","Nächstes Kapitel","अगला अध्याय","આગળનું પ્રકરણ"],official:["Official Goethe exam training ↗","Offizielles Goethe-Prüfungstraining ↗","आधिकारिक Goethe परीक्षा अभ्यास ↗","સત્તાવાર Goethe પરીક્ષા અભ્યાસ ↗"],
+questions:["10 questions","10 Fragen","10 प्रश्न","10 પ્રશ્નો"],saved:["Best score is saved on this browser.","Das beste Ergebnis wird in diesem Browser gespeichert.","सर्वश्रेष्ठ अंक इस ब्राउज़र में सहेजे जाते हैं।","શ્રેષ્ઠ ગુણ આ બ્રાઉઝરમાં સચવાય છે."],
+restart:["Restart practice","Übung neu starten","अभ्यास फिर शुरू करें","અભ્યાસ ફરી શરૂ કરો"],leave:["Leave this unfinished practice? Your current answers will be lost.","Diese unvollständige Übung verlassen? Deine aktuellen Antworten gehen verloren.","अधूरा अभ्यास छोड़ें? आपके वर्तमान उत्तर खो जाएँगे।","અધૂરો અભ્યાસ છોડવો છે? તમારા હાલના જવાબો ગુમાશે."]
+};
+let lang="en",best={};
+try{lang=localStorage.getItem(key)||localStorage.getItem("hallo-deutsch-home-language")||"en";best=JSON.parse(localStorage.getItem(progressKey)||"{}")||{};}catch(_){}
+if(!langs.includes(lang))lang="en";if(typeof best!=="object"||Array.isArray(best))best={};
+const app=document.getElementById("app"),selector=document.getElementById("language");
+const t=k=>T[k][langs.indexOf(lang)], loc=arr=>arr[langs.indexOf(lang)+1], ruleText=arr=>arr[langs.indexOf(lang)+1];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const g=v=>'<span lang="de" translate="no">'+esc(v)+'</span>';
+const num=n=>String(n).padStart(2,"0");
+let id=Number(new URLSearchParams(location.search).get("chapter"));
+if(!Number.isInteger(id)||id<1||id>C.length)id=0;
+let state={phase:"intro",q:0,selected:null,answers:[]};
+const completed=()=>Object.keys(best).filter(k=>Number(k)>=1&&Number(k)<=C.length&&Number.isInteger(best[k])&&best[k]>=0&&best[k]<=10).length;
+const chapterLink=n=>"a1-grammar.html?chapter="+n;
+function header(){document.documentElement.lang=lang;selector.value=lang;document.getElementById("lang-label").textContent=t("language");selector.setAttribute("aria-label",t("language"));document.getElementById("official").textContent=t("official");document.title=(id?loc(C[id-1])+" · ":"")+t("title")+" · Hallo Deutsch";}
+function overview(){app.innerHTML='<div class="hero"><span class="eyebrow">'+t("tag")+'</span><h1>'+t("title")+'</h1><p>'+t("intro")+'</p><p class="stat">'+t("completed")+' '+completed()+' / 12</p><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="'+completed()+'" aria-label="'+t("completed")+'"><span style="width:'+completed()/12*100+'%"></span></div></div><section><h2 class="section-title">'+t("chapters")+'</h2><div class="grid">'+C.map((c,i)=>'<a class="chapter" href="'+chapterLink(i+1)+'"><div class="chapter-top"><span class="num">'+num(i+1)+'</span><span class="sub">'+t("questions")+'</span></div><h3>'+esc(loc(c))+'</h3>'+(lang==="de"?"":'<p class="sub">'+g(c[0])+'</p>')+'<p class="sub">'+(Number.isInteger(best[i+1])?t("best")+': '+best[i+1]+'/10':'')+'</p><span class="foot">'+t("start")+' →</span></a>').join("")+'</div></section><p class="muted">'+t("notice")+'</p>';}
+function lesson(){const c=C[id-1];app.innerHTML='<a class="crumb" href="a1-grammar.html">← '+t("back")+'</a><div class="hero"><span class="eyebrow">A1 · '+t("chapter")+' '+num(id)+'</span><h1>'+esc(loc(c))+'</h1>'+(lang==="de"?"":'<p>'+g(c[0])+'</p>')+'<p>'+t("questions")+(Number.isInteger(best[id])?' · '+t("best")+': '+best[id]+'/10':'')+'</p></div><section><h2 class="section-title">'+t("rules")+'</h2><div class="rules">'+c[5].map((r,i)=>'<article class="panel"><h3>'+num(i+1)+' · '+g(r[0])+'</h3><p>'+esc(ruleText(r))+'</p><div class="example"><div class="sub">'+t("examples")+'</div>'+g(r[5])+'</div><div class="mistake"><span class="sub">'+t("mistake")+'</span><span class="wrong">✕ '+g(r[6])+'</span><span class="sub">'+t("correction")+'</span><span class="right">✓ '+g(r[7])+'</span></div></article>').join("")+'</div></section><section id="quiz" class="panel quiz" aria-live="polite"></section><div class="actions"><a class="btn secondary" href="a1-grammar.html">← '+t("back")+'</a>'+(id<C.length?'<a class="btn secondary" href="'+chapterLink(id+1)+'">'+t("nextChapter")+' →</a>':'')+'</div><p class="muted" style="margin-top:16px">'+t("notice")+'</p>';renderQuiz();}
+function score(){return state.answers.filter(a=>a===0).length;}
+function renderQuiz(){const box=document.getElementById("quiz"),c=C[id-1];if(!box)return;
+ if(state.phase==="intro"){box.innerHTML='<h2>'+t("practice")+'</h2><p>'+t("instructions")+'</p><div class="actions"><button class="btn" data-act="begin">'+t("begin")+' →</button></div>';return;}
+ if(state.phase==="result"){box.innerHTML='<h2>'+t("result")+'</h2><div class="score">'+score()+' / '+c[6].length+'</div><p class="sub">'+t("best")+': '+best[id]+' / 10 · '+t("saved")+'</p><div class="actions"><button class="btn" data-act="retry">'+t("retry")+'</button>'+(id<C.length?'<a class="btn secondary" href="'+chapterLink(id+1)+'">'+t("nextChapter")+' →</a>':'')+'</div><h3>'+t("review")+'</h3>'+c[6].map((q,i)=>'<div class="review"><strong>'+num(i+1)+' · '+g(q[0])+'</strong><p class="'+(state.answers[i]===0?"right":"wrong")+'">'+t("your")+': '+g(q[1+state.answers[i]])+'</p><p class="right">'+t("answer")+': '+g(q[1])+'</p><p class="sub">'+esc(ruleText(c[5][q[4]]))+'</p></div>').join("");return;}
+ const q=c[6][state.q], checked=state.phase==="checked", order=[0,1,2].map(n=>(n+state.q+id)%3);
+ box.innerHTML='<div class="row"><strong>'+t("question")+' '+(state.q+1)+' / 10</strong><span class="sub">'+t("practice")+'</span></div><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="'+(state.q+(checked?1:0))+'" aria-label="'+t("practice")+'"><span style="width:'+(state.q+(checked?1:0))*10+'%"></span></div><h3 lang="de" translate="no">'+esc(q[0])+'</h3><div class="options" role="group" aria-label="'+t("question")+'">'+order.map(i=>'<button class="option'+(state.selected===i?' selected':'')+(checked&&i===0?' correct':'')+(checked&&state.selected===i&&i!==0?' incorrect':'')+'" data-choice="'+i+'" aria-pressed="'+(state.selected===i)+'" '+(checked?'disabled':'')+'><span lang="de" translate="no">'+esc(q[1+i])+'</span></button>').join("")+'</div>'+(checked?'<div class="feedback"><strong class="'+(state.selected===0?'right':'wrong')+'">'+t(state.selected===0?'correct':'incorrect')+'</strong><p>'+t("answer")+': '+g(q[1])+'</p><p><strong>'+t("why")+'</strong> · '+esc(ruleText(c[5][q[4]]))+'</p></div>':'')+'<div class="actions">'+(checked?'<button class="btn" data-act="next">'+t(state.q===9?"finish":"next")+' →</button>':'<button class="btn" data-act="check" '+(state.selected===null?'disabled':'')+'>'+t("check")+'</button>')+'<button class="btn secondary" data-act="restart">'+t("restart")+'</button></div>';
+}
+function render(){header();id?lesson():overview();}
+function start(){state={phase:"question",q:0,selected:null,answers:[]};renderQuiz();}
+function unfinished(){return state.phase==="question"||state.phase==="checked";}
+app.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!id||b.disabled)return;const act=b.dataset.act;
+ if(b.dataset.choice!==undefined&&state.phase==="question"){state.selected=Number(b.dataset.choice);renderQuiz();document.querySelector('[data-choice="'+state.selected+'"]')?.focus();return;}
+ if(act==="begin"||act==="retry"){start();return;}
+ if(act==="restart"){if(!unfinished()||confirm(t("leave")))start();return;}
+ if(act==="check"&&state.phase==="question"&&state.selected!==null){state.answers[state.q]=state.selected;state.phase="checked";renderQuiz();document.querySelector('[data-act="next"]')?.focus();return;}
+ if(act==="next"&&state.phase==="checked"){if(state.q===9){state.phase="result";best[id]=Math.max(Number.isInteger(best[id])?best[id]:0,score());try{localStorage.setItem(progressKey,JSON.stringify(best));}catch(_){};}else{state.q++;state.selected=null;state.phase="question";}renderQuiz();document.getElementById("quiz").scrollIntoView({block:"start"});}
+});
+document.addEventListener("click",e=>{const a=e.target.closest("a");if(a&&unfinished()&&!a.target&&!confirm(t("leave")))e.preventDefault();});
+selector.addEventListener("change",()=>{lang=langs.includes(selector.value)?selector.value:"en";try{localStorage.setItem(key,lang);}catch(_){}render();});
+render();
+})();
