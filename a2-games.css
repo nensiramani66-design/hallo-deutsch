@@ -11,7 +11,7 @@ body[data-game]{
  min-height:100vh;min-height:100dvh;color:var(--theme-ink);background:var(--theme-bg);position:relative;isolation:isolate;
 }
 body[data-game="mystery"]{--theme-ink:#382b28;--theme-accent:#77513b;--theme-deep:#46342d;--theme-paper:#fcf4e8;--theme-bg:#c9b29b;--theme-wash:#ebdbc6;--theme-line:#b39a7d}
-body[data-game="work"]{--theme-ink:#203b3a;--theme-accent:#3f7068;--theme-deep:#284b46;--theme-paper:#f6faf5;--theme-bg:#c7d7cc;--theme-wash:#e5eee5;--theme-line:#a0b7ac}
+body[data-game="work"]{--theme-ink:#18374f;--theme-accent:#356a97;--theme-deep:#214967;--theme-paper:#f5f9fd;--theme-bg:#a8c2db;--theme-wash:#e1edf7;--theme-line:#9bb7ce}
 body[data-game="escape"]{--theme-ink:#3b3028;--theme-accent:#805c3a;--theme-deep:#4d392c;--theme-paper:#fbf2e3;--theme-bg:#bba58c;--theme-wash:#eaddca;--theme-line:#b5a084}
 body[data-game="messages"]{--theme-ink:#312b4c;--theme-accent:#62568e;--theme-deep:#40355e;--theme-paper:#faf7ff;--theme-bg:#c7bfdc;--theme-wash:#eae4f5;--theme-line:#b5a9cd}
 body[data-game="life"]{--theme-ink:#283c2b;--theme-accent:#4e704b;--theme-deep:#344d35;--theme-paper:#fbf7eb;--theme-bg:#c7cfad;--theme-wash:#e9ebd5;--theme-line:#a7b493}
@@ -73,3 +73,6 @@ body[data-game] .previous-action:hover:not(:disabled){background:var(--theme-was
 body[data-game] .previous-action:disabled{opacity:.55;background:var(--theme-wash);color:var(--theme-deep);border-color:var(--theme-line)}
 body[data-game] .challenge-question:focus{outline:none}
 @media(max-width:720px){body[data-game] .challenge-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body[data-game] .challenge-actions .action{padding:10px 8px;font-size:.95rem}}
+
+/* Cool blue scene tint exclusively for First Day at Work. */
+body[data-game="work"]::before{background-image:linear-gradient(125deg,rgba(168,200,232,.72),rgba(40,86,134,.42)),var(--scene-image);opacity:.88}
