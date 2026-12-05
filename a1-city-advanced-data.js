@@ -1,17 +1,17 @@
-/* 30 independent A1 questions matched to approved photo crops. */
+/* Illustrated route and sign exercises; each direction matches its associated artwork. */
 window.CITY_ADVANCED={
   "2": [
     {
       "prompt": "Sie möchten Brot kaufen. Schauen Sie auf den Weg im Bild. Wie gehen Sie?",
-      "answer": "Zuerst geradeaus, dann nach rechts.",
+      "answer": "Zuerst geradeaus, dann nach links.",
       "options": [
-        "Zuerst geradeaus, dann nach rechts.",
+        "Zuerst geradeaus, dann nach links.",
         "Zuerst nach rechts, dann geradeaus.",
-        "Zuerst geradeaus, dann nach links."
+        "Zuerst geradeaus, dann nach rechts."
       ],
-      "detail": "Zuerst geradeaus, dann nach rechts.",
+      "detail": "Zuerst geradeaus, dann nach links.",
       "audio": "Sie möchten Brot kaufen. Schauen Sie auf den Weg im Bild. Wie gehen Sie?",
-      "art": "assets/explore-city-levels/level-2-question-01.webp",
+      "art": "assets/explore-city-levels/level-2-left-01.svg",
       "scene": "Bäckerei"
     },
     {
@@ -42,28 +42,28 @@ window.CITY_ADVANCED={
     },
     {
       "prompt": "Sie möchten zum Bahnhof. Welche Wegbeschreibung passt zum Bild?",
-      "answer": "Zuerst geradeaus, dann nach rechts.",
+      "answer": "Zuerst geradeaus, dann nach links.",
       "options": [
-        "Zuerst geradeaus, dann nach rechts.",
+        "Zuerst geradeaus, dann nach links.",
         "Zuerst nach rechts, dann geradeaus.",
-        "Zuerst geradeaus, dann nach links."
+        "Zuerst geradeaus, dann nach rechts."
       ],
-      "detail": "Zuerst geradeaus, dann nach rechts.",
+      "detail": "Zuerst geradeaus, dann nach links.",
       "audio": "Sie möchten zum Bahnhof. Welche Wegbeschreibung passt zum Bild?",
-      "art": "assets/explore-city-levels/level-2-question-04.webp",
+      "art": "assets/explore-city-levels/level-2-left-04.svg",
       "scene": "Bahnhof"
     },
     {
       "prompt": "Sie gehen zuerst geradeaus zur Ecke. Wohin gehen Sie danach?",
-      "answer": "Nach rechts.",
+      "answer": "Nach links.",
       "options": [
-        "Nach rechts.",
         "Nach links.",
-        "Geradeaus."
+        "Geradeaus.",
+        "Nach rechts."
       ],
-      "detail": "Nach dem ersten geraden Stück gehen Sie nach rechts.",
+      "detail": "Nach dem ersten geraden Stück gehen Sie nach links.",
       "audio": "Sie gehen zuerst geradeaus zur Ecke. Wohin gehen Sie danach?",
-      "art": "assets/explore-city-levels/level-2-question-05.webp",
+      "art": "assets/explore-city-levels/level-2-left-05.svg",
       "scene": "Bibliothek"
     },
     {
@@ -81,15 +81,15 @@ window.CITY_ADVANCED={
     },
     {
       "prompt": "Sie möchten einen Kaffee trinken. Welche Wegbeschreibung zeigt der Pfeil?",
-      "answer": "Zuerst geradeaus, dann nach rechts.",
+      "answer": "Zuerst geradeaus, dann nach links.",
       "options": [
-        "Zuerst geradeaus, dann nach rechts.",
         "Zuerst geradeaus, dann nach links.",
-        "Zuerst nach rechts, dann geradeaus."
+        "Zuerst nach rechts, dann geradeaus.",
+        "Zuerst geradeaus, dann nach rechts."
       ],
-      "detail": "Zuerst geradeaus, dann nach rechts.",
+      "detail": "Zuerst geradeaus, dann nach links.",
       "audio": "Sie möchten einen Kaffee trinken. Welche Wegbeschreibung zeigt der Pfeil?",
-      "art": "assets/explore-city-levels/level-2-question-07.webp",
+      "art": "assets/explore-city-levels/level-2-left-07.svg",
       "scene": "Café"
     },
     {
@@ -120,43 +120,43 @@ window.CITY_ADVANCED={
     },
     {
       "prompt": "Sie möchten einkaufen. Welche Anweisung passt zum Weg?",
-      "answer": "Zuerst geradeaus, dann nach rechts.",
+      "answer": "Zuerst geradeaus, dann nach links.",
       "options": [
-        "Zuerst geradeaus, dann nach rechts.",
+        "Zuerst geradeaus, dann nach links.",
         "Zuerst nach rechts, dann geradeaus.",
         "Zuerst nach links, dann geradeaus."
       ],
-      "detail": "Zuerst geradeaus, dann nach rechts.",
+      "detail": "Zuerst geradeaus, dann nach links.",
       "audio": "Sie möchten einkaufen. Welche Anweisung passt zum Weg?",
-      "art": "assets/explore-city-levels/level-2-question-10.webp",
+      "art": "assets/explore-city-levels/level-2-left-10.svg",
       "scene": "Supermarkt"
     }
   ],
   "3": [
     {
       "prompt": "Sie möchten mit dem Zug fahren. Welcher Weg passt zum Bild?",
-      "answer": "Zuerst nach rechts, dann geradeaus.",
+      "answer": "Zuerst nach links, dann geradeaus.",
       "options": [
-        "Zuerst nach rechts, dann geradeaus.",
+        "Zuerst nach links, dann geradeaus.",
         "Zuerst geradeaus, dann nach rechts.",
-        "Zuerst nach links, dann geradeaus."
+        "Zuerst nach rechts, dann geradeaus."
       ],
-      "detail": "Zuerst nach rechts, dann geradeaus.",
+      "detail": "Zuerst nach links, dann geradeaus.",
       "audio": "Sie möchten mit dem Zug fahren. Welcher Weg passt zum Bild?",
-      "art": "assets/explore-city-levels/level-3-question-01.webp",
+      "art": "assets/explore-city-levels/level-3-left-01.svg",
       "scene": "Bahnhof"
     },
     {
       "prompt": "Sie möchten zum Rathaus. Was machen Sie zuerst?",
-      "answer": "Ich gehe nach rechts.",
+      "answer": "Ich gehe nach links.",
       "options": [
-        "Ich gehe nach rechts.",
+        "Ich gehe nach links.",
         "Ich gehe geradeaus.",
-        "Ich gehe nach links."
+        "Ich gehe nach rechts."
       ],
-      "detail": "Zuerst gehen Sie nach rechts, dann geradeaus.",
+      "detail": "Zuerst gehen Sie nach links, dann geradeaus.",
       "audio": "Sie möchten zum Rathaus. Was machen Sie zuerst?",
-      "art": "assets/explore-city-levels/level-3-question-02.webp",
+      "art": "assets/explore-city-levels/level-3-left-02.svg",
       "scene": "Rathaus"
     },
     {
@@ -174,15 +174,15 @@ window.CITY_ADVANCED={
     },
     {
       "prompt": "Sie möchten in den Park. Wie gehen Sie vom Startpunkt aus?",
-      "answer": "Zuerst nach rechts, dann geradeaus.",
+      "answer": "Zuerst nach links, dann geradeaus.",
       "options": [
-        "Zuerst nach rechts, dann geradeaus.",
+        "Zuerst nach links, dann geradeaus.",
         "Zuerst geradeaus, dann nach rechts.",
-        "Zuerst nach links, dann geradeaus."
+        "Zuerst nach rechts, dann geradeaus."
       ],
-      "detail": "Zuerst nach rechts, dann geradeaus.",
+      "detail": "Zuerst nach links, dann geradeaus.",
       "audio": "Sie möchten in den Park. Wie gehen Sie vom Startpunkt aus?",
-      "art": "assets/explore-city-levels/level-3-question-04.webp",
+      "art": "assets/explore-city-levels/level-3-left-04.svg",
       "scene": "Park"
     },
     {
@@ -213,15 +213,15 @@ window.CITY_ADVANCED={
     },
     {
       "prompt": "Sie möchten Medikamente kaufen. Welche Wegbeschreibung zeigt der Pfeil?",
-      "answer": "Zuerst nach rechts, dann geradeaus.",
+      "answer": "Zuerst nach links, dann geradeaus.",
       "options": [
-        "Zuerst nach rechts, dann geradeaus.",
+        "Zuerst nach links, dann geradeaus.",
         "Zuerst geradeaus, dann nach rechts.",
-        "Zuerst nach links, dann geradeaus."
+        "Zuerst nach rechts, dann geradeaus."
       ],
-      "detail": "Zuerst nach rechts, dann geradeaus.",
+      "detail": "Zuerst nach links, dann geradeaus.",
       "audio": "Sie möchten Medikamente kaufen. Welche Wegbeschreibung zeigt der Pfeil?",
-      "art": "assets/explore-city-levels/level-3-question-07.webp",
+      "art": "assets/explore-city-levels/level-3-left-07.svg",
       "scene": "Apotheke"
     },
     {
@@ -252,15 +252,15 @@ window.CITY_ADVANCED={
     },
     {
       "prompt": "Sie suchen Ihr Hotel. Welche Anweisung passt zum Bild?",
-      "answer": "Zuerst nach rechts, dann geradeaus.",
+      "answer": "Zuerst nach links, dann geradeaus.",
       "options": [
-        "Zuerst nach rechts, dann geradeaus.",
+        "Zuerst nach links, dann geradeaus.",
         "Zuerst geradeaus, dann nach rechts.",
-        "Zuerst nach links, dann geradeaus."
+        "Zuerst nach rechts, dann geradeaus."
       ],
-      "detail": "Zuerst nach rechts, dann geradeaus.",
+      "detail": "Zuerst nach links, dann geradeaus.",
       "audio": "Sie suchen Ihr Hotel. Welche Anweisung passt zum Bild?",
-      "art": "assets/explore-city-levels/level-3-question-10.webp",
+      "art": "assets/explore-city-levels/level-3-left-10.svg",
       "scene": "Hotel"
     }
   ],
