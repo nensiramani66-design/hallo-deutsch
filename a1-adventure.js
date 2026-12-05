@@ -18,6 +18,8 @@ const t=k=>T[k][langs.indexOf(lang)],tr=a=>a[langs.indexOf(lang)],esc=s=>String(
 let level=Number(params.get("level"));if(!Number.isInteger(level)||level<1||level>4)level=0;
 const app=document.getElementById("app"),selector=document.getElementById("lang");
 document.body.classList.add("adventure-"+game);
+const listenFirst=game==="listen"&&level===1;
+if(listenFirst)document.body.classList.add("listen-first-scenes");
 const cityFirst=game==="city"&&level===1&&Array.isArray(window.CITY_LEVEL1);
 const cityAdvanced=game==="city"&&level>=2&&level<=4&&Array.isArray(window.CITY_ADVANCED?.[level]);
 if(cityFirst||cityAdvanced)document.body.classList.add("city-first-steps");
@@ -78,7 +80,7 @@ const q=questions[state.i],checked=state.phase==="checked",choice=state.answers[
 if(cityFirst){renderCityFirst(q,checked,choice,order);return;}
 if(cityAdvanced){renderCityAdvanced(q,checked,choice,order);return;}
 const listening=game==="listen";
-let visual=q.kind==="clock"?clock(q):q.kind==="map"?map(q,checked):q.kind==="audio"?cover():q.kind==="sign"?'<div style="font-size:2rem" aria-hidden="true">🚏</div>':"";
+let visual=q.kind==="clock"?clock(q):q.kind==="map"?map(q,checked):q.kind==="audio"?(listenFirst?'<img class="listen-question-scene" src="assets/listen-level1/question-'+String(state.i+1).padStart(2,"0")+'.webp" alt="" decoding="async">':cover()):q.kind==="sign"?'<div style="font-size:2rem" aria-hidden="true">🚏</div>':"";
 let audio=q.audio?'<div class="adv-actions"><button class="adv-button alt" data-act="audio" '+(!supported()?'disabled':'')+'>'+t("listen")+'</button>'+(listening?'<button class="adv-button alt" data-act="read">'+t("read")+'</button>':'')+'</div>':"";
 if(listening&&!supported())audio+='<p class="adv-small">'+t("noAudio")+'</p>';
 if(listening&&state.reading&&!checked)audio+='<p class="adv-transcript" lang="de" translate="no">'+esc(q.audio)+'</p>';

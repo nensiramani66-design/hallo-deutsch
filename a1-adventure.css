@@ -189,3 +189,8 @@ body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level,body.adven
 @media(max-width:700px){
  body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level,body.adventure-page.adventure-listen .adv-main .adv-grid > .adv-level:hover{background-image:linear-gradient(90deg,#ebdff0 0%,rgba(235,223,240,.98) 45%,rgba(235,223,240,.90) 62%,rgba(235,223,240,.60) 82%,rgba(235,223,240,.35) 100%),var(--listen-level-art);}
 }
+
+/* Listen & Discover Level 1 only: distinct approved listening scenes, with no cropping. */
+body.adventure-page.adventure-listen.listen-first-scenes .adv-visual{padding:10px;overflow:hidden;}
+body.adventure-page.adventure-listen.listen-first-scenes .listen-question-scene{display:block;max-width:100%;width:auto;height:clamp(190px,29vw,320px);object-fit:contain;object-position:center;border-radius:10px;}
+@media(max-width:700px){body.adventure-page.adventure-listen.listen-first-scenes .listen-question-scene{height:clamp(150px,56vw,270px);}}
