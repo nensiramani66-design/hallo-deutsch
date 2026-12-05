@@ -387,7 +387,7 @@ function choose(choice){
  feedback.hidden=false;feedback.className="game-feedback"+(correct?"":" is-wrong");feedback.textContent=(correct?"Correct! ":"The correct form is “"+q.answer+"”. ")+q.hint+" (“"+q.answer+"” = "+q.meaning+")";
  document.getElementById("score-label").textContent="Score: "+score;document.getElementById("turn-score").textContent=correct?"+10 points":"Keep going";
  document.getElementById("hint-button").hidden=true;document.getElementById("game-actions").hidden=false;
- answered=correct;document.getElementById("listen-button").hidden=!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window);updateLabels();
+ answered=correct;const pct=Math.round((index+1)/clues.length*100);document.getElementById("progress-fill").style.width=pct+"%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow",String(pct));document.getElementById("listen-button").hidden=!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window);updateLabels();
 }
 play.hidden=false;render();
 document.getElementById("hint-button").addEventListener("click",()=>{document.getElementById("hint-text").hidden=false});
