@@ -97,3 +97,18 @@ body.a1-game-page[data-game="a1-sentence-builder"][data-level="veryHard"]{backgr
  }
 }
 
+
+/* Approved illustrated level cards: scoped to the level selection screen only. */
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-card{min-height:0;gap:8px;padding:clamp(14px,2.4vw,23px);height:auto;max-width:100%;overflow-wrap:anywhere;white-space:normal;}
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-card>*{min-width:0;max-width:100%;overflow-wrap:anywhere;}
+.sb-level-card.level-intro{--level-art:url("assets/sentence-level-intro-hd.webp")}
+.sb-level-card.level-market{--level-art:url("assets/sentence-level-market-hd.webp")}
+.sb-level-card.level-safari{--level-art:url("assets/sentence-level-safari-hd.webp")}
+.sb-level-card.level-space{--level-art:url("assets/sentence-level-space-hd.webp")}
+body[data-page="levels"] .sb-level-art{width:100%;aspect-ratio:16/9;flex:0 0 auto;background-color:var(--card);background-image:var(--level-art);background-position:center;background-size:cover;background-repeat:no-repeat;border-radius:11px;border:1px solid rgba(0,0,0,.08);margin-bottom:5px;}
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-card h2{margin:2px 0;line-height:1.24;}
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-card p{margin:0 0 12px;color:var(--ink);}
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-action{padding:9px 0 2px;min-height:35px;color:var(--ink);}
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-tag{color:var(--ink);line-height:1.5;}
+body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-action span{flex-shrink:0;}
+@media(max-width:700px){body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-grid{grid-template-columns:minmax(0,1fr);gap:12px;}body[data-game="a1-sentence-builder"][data-page="levels"] .sb-level-card{padding:14px;}}
