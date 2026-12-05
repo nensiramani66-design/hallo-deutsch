@@ -291,7 +291,7 @@ const turns=[
     }
   }
 ];
-const start=document.getElementById("game-start"),play=document.getElementById("game-play"),results=document.getElementById("game-results");
+const play=document.getElementById("game-play"),results=document.getElementById("game-results");
 const options=document.getElementById("game-options"),feedback=document.getElementById("game-feedback");
 let index=0,score=0,missed=[],previousCorrectSlot=-1;
 
@@ -348,13 +348,12 @@ function shuffleChoices(choices,correctAnswer,previousSlot){
 function say(text){if(!("speechSynthesis"in window)||!("SpeechSynthesisUtterance"in window))return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="de-DE";const v=window.speechSynthesis.getVoices().find(x=>x.lang.toLowerCase().startsWith("de"));if(v)u.voice=v;window.speechSynthesis.speak(u)}
 function render(){
  answered=null;
- start.hidden=index!==0;
  const photo=document.getElementById("cafe-photo");photo.alt=sceneDescriptions[index];photo.src="assets/cafe-game-scenes/question-"+String(index+1).padStart(2,"0")+".webp";
  if("speechSynthesis" in window)window.speechSynthesis.cancel();
  const q=turns[index];const shuffled=shuffleChoices(q.choices,q.choices[q.answer],previousCorrectSlot);q.displayChoices=shuffled.ordered;q.displayAnswer=shuffled.correctSlot;previousCorrectSlot=q.displayAnswer;document.getElementById("round-label").textContent="Turn "+(index+1)+" of "+turns.length;
  document.getElementById("score-label").textContent="Score: "+score;
  const pct=Math.round(index/turns.length*100);document.getElementById("progress-fill").style.width=pct+"%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow",String(pct));
- document.getElementById("scene-line").textContent=q.line;document.getElementById("task-text").textContent=q.task;document.getElementById("sentence-text").textContent="";
+ document.getElementById("scene-line").textContent=q.line;document.getElementById("task-text").textContent=q.task;
  const hint=document.getElementById("hint-text");hint.textContent=q.hint;hint.hidden=true;
  document.getElementById("hint-button").hidden=false;document.getElementById("game-actions").hidden=true;feedback.hidden=true;feedback.className="game-feedback";options.replaceChildren();
  q.displayChoices.forEach((choice,i)=>{const b=document.createElement("button");b.type="button";b.className="game-choice";b.textContent=choice;b.addEventListener("click",()=>choose(i));b.lang="de";b.setAttribute("translate","no");options.append(b)});
@@ -376,10 +375,11 @@ document.getElementById("listen-button").addEventListener("click",()=>say(turns[
 document.getElementById("next-button").addEventListener("click",()=>{
  if(answered===null||play.hidden)return;
  if(index<turns.length-1){index++;render();return}
- play.hidden=true;start.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
+ play.hidden=true;results.hidden=false;document.getElementById("progress-fill").style.width="100%";document.querySelector(".game-progress-track").setAttribute("aria-valuenow","100");
  updateResult();
 });
 document.getElementById("play-again-button").addEventListener("click",()=>{index=0;score=0;missed=[];previousCorrectSlot=-1;answered=null;results.hidden=true;play.hidden=false;render();});
 if(!("speechSynthesis"in window))document.getElementById("listen-button").hidden=true;
+const backLink=document.querySelector(".hallo-global-back");if(backLink)backLink.href="a1-games.html";
 play.hidden=false;render();
 })();

@@ -1,16 +1,30 @@
-/* Café in Berlin only. Preserve the existing café wallpaper and palette. */
-body[data-game="a1-cafe-game"] .game-hero{margin:clamp(16px,3vh,30px) 0 16px}
-body[data-game="a1-cafe-game"] .game-hero p:last-child{white-space:normal}
-body[data-game="a1-cafe-game"] .game-hero + .cafe-instructions{margin:0 0 16px;padding:16px 20px}
-body[data-game="a1-cafe-game"] .cafe-instructions h2{font-size:clamp(17px,2.4vw,22px)}
-body[data-game="a1-cafe-game"] .cafe-instructions p{margin:6px 0 10px}
-body[data-game="a1-cafe-game"] .cafe-instructions .game-facts{margin:10px 0 0}
-body[data-game="a1-cafe-game"] .game-panel.game-play{background:#faf7ed;color:#173b3b}
-body[data-game="a1-cafe-game"] .cafe-photo{display:block;width:100%;height:auto;aspect-ratio:25/9;object-fit:contain;background:#352d1f;border-radius:12px;margin:14px 0}
-body[data-game="a1-cafe-game"] .game-scene{padding:10px 0 0;border:0;background:transparent}
-body[data-game="a1-cafe-game"] .game-scene-label{font-size:11px;margin:0 0 8px;color:#79592e}
-body[data-game="a1-cafe-game"] .game-options{grid-template-columns:1fr}
-body[data-game="a1-cafe-game"] .game-choice{min-height:44px}
-body[data-game="a1-cafe-game"] .game-audio{font-size:14px;min-height:44px}
-body[data-game="a1-cafe-game"] .game-audio[hidden],body[data-game="a1-cafe-game"] .game-sentence[hidden]{display:none}
-@media(max-width:560px){body[data-game="a1-cafe-game"] .game-hero + .cafe-instructions{padding:12px 14px}}
+/* Game 4 only: compact, responsive photo + quiz. No separate introduction. */
+body.a1-game-page[data-game="a1-cafe-game"]{padding:clamp(10px,2vw,24px);min-height:100vh;min-width:0;}
+body[data-game="a1-cafe-game"] .game-shell{width:min(100%,920px);min-height:0;margin:0 auto;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;}
+body[data-game="a1-cafe-game"] .hallo-global-nav{width:min(100%,920px);max-width:920px;margin:0 auto 10px;padding:4px 12px;border:1px solid rgba(255,244,218,.35);border-radius:12px;background:rgba(27,42,33,.88);color:#fff;gap:8px;}
+body[data-game="a1-cafe-game"] .hallo-global-links{display:flex;flex:1;align-items:center;}
+body[data-game="a1-cafe-game"] .hallo-global-menu{display:none;}
+body[data-game="a1-cafe-game"] .hallo-global-nav .hallo-global-back{color:#fff;border:0;background:transparent;padding:4px 6px;}
+body[data-game="a1-cafe-game"] .hallo-global-nav .hallo-global-back:hover{background:#ffffff20;}
+body[data-game="a1-cafe-game"] .hallo-global-language{display:flex;align-items:center;justify-content:flex-end;flex:0 1 152px;gap:8px;}
+body[data-game="a1-cafe-game"] .hallo-global-language>span{display:none;}
+body[data-game="a1-cafe-game"] .hallo-global-language select{min-height:40px;padding:5px 8px;max-width:152px;font-size:14px;}
+body[data-game="a1-cafe-game"] .game-panel.game-play{background:#faf7ed;color:#173b3b;padding:clamp(14px,2vw,24px);border:1px solid #eee5ce;border-radius:16px;box-shadow:0 12px 40px #0004;}
+body[data-game="a1-cafe-game"] .game-progress-head{font-size:14px;color:#405d53;}
+body[data-game="a1-cafe-game"] .game-progress-track{margin:8px 0 12px;height:7px;}
+body[data-game="a1-cafe-game"] .game-progress-fill{background:#287665;}
+body[data-game="a1-cafe-game"] .cafe-photo{display:block;width:100%;height:auto;aspect-ratio:25/9;object-fit:contain;object-position:center;background:#352d1f;border-radius:10px;margin:0 0 12px;}
+body[data-game="a1-cafe-game"] .game-scene{padding:0;border:0;background:transparent;}
+body[data-game="a1-cafe-game"] .game-scene-label{font-size:11px;margin:0 0 4px;color:#79592e;}
+body[data-game="a1-cafe-game"] .game-scene-line{font-size:clamp(18px,2.1vw,24px);line-height:1.35;overflow-wrap:anywhere;}
+body[data-game="a1-cafe-game"] .game-audio{font-size:14px;min-height:44px;margin-top:8px;padding:7px 12px;}
+body[data-game="a1-cafe-game"] .game-task{margin:10px 0 8px;font-size:clamp(14px,1.3vw,16px);color:#425b56;}
+body[data-game="a1-cafe-game"] .game-options{grid-template-columns:1fr;gap:7px;margin:0;}
+body[data-game="a1-cafe-game"] .game-choice{min-height:44px;font-size:clamp(15px,1.4vw,17px);padding:9px 12px;overflow-wrap:anywhere;}
+body[data-game="a1-cafe-game"] .game-hint-row{margin-top:5px;}
+body[data-game="a1-cafe-game"] .game-hint-button{min-height:32px;font-size:13px;}
+body[data-game="a1-cafe-game"] .game-audio[hidden],body[data-game="a1-cafe-game"] .game-play[hidden],body[data-game="a1-cafe-game"] .game-results[hidden],body[data-game="a1-cafe-game"] .game-hint-row:has(.game-hint-button[hidden]):has(.game-hint[hidden]){display:none;}
+body[data-game="a1-cafe-game"] .game-feedback{margin-top:8px;}
+body[data-game="a1-cafe-game"] .game-actions{margin-top:8px;}
+@media (min-width:800px) and (max-height:850px){body[data-game="a1-cafe-game"] .game-shell,body[data-game="a1-cafe-game"] .hallo-global-nav{width:min(100%,880px,max(660px,calc((100dvh - 365px)*2.77 + 40px)));}body[data-game="a1-cafe-game"] .game-panel.game-play{padding:14px;}body[data-game="a1-cafe-game"] .game-scene-line{font-size:20px;}}
+@media(max-width:560px){body.a1-game-page[data-game="a1-cafe-game"]{padding:8px;}body[data-game="a1-cafe-game"] .game-panel.game-play{padding:12px;border-radius:12px;}body[data-game="a1-cafe-game"] .hallo-global-nav{padding:3px 8px;margin-bottom:8px;}body[data-game="a1-cafe-game"] .game-choice{font-size:15px;min-height:46px;}body[data-game="a1-cafe-game"] .game-progress-head{font-size:13px;}}
