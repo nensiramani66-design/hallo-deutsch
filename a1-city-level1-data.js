@@ -1,4 +1,4 @@
-/* Explore Germany — Level 1 only: ten single-step A1 scenarios, with complete town illustrations. */
+/* Explore Germany — Level 1 only: ten single-step A1 scenarios, with complete photorealistic town scenes. */
 window.CITY_LEVEL1=[
   {
     "title": [
@@ -26,7 +26,7 @@ window.CITY_LEVEL1=[
       "Apotheke"
     ],
     "audio": "Sie sind am Bahnhof. Gehen Sie nach rechts. Wo sind Sie jetzt?",
-    "art": "assets/explore-city-level1/town-scene-01.svg"
+    "art": "assets/explore-city-level1/realistic-scene-01.webp"
   },
   {
     "title": [
@@ -54,7 +54,7 @@ window.CITY_LEVEL1=[
       "Supermarkt"
     ],
     "audio": "Sie sind am Hotel. Gehen Sie nach links. Wo können Sie Brot kaufen?",
-    "art": "assets/explore-city-level1/town-scene-02.svg"
+    "art": "assets/explore-city-level1/realistic-scene-02.webp"
   },
   {
     "title": [
@@ -82,7 +82,7 @@ window.CITY_LEVEL1=[
       "Café"
     ],
     "audio": "Sie sind beim Supermarkt. Gehen Sie geradeaus. Welches Geschäft sehen Sie?",
-    "art": "assets/explore-city-level1/town-scene-03.svg"
+    "art": "assets/explore-city-level1/realistic-scene-03.webp"
   },
   {
     "title": [
@@ -110,7 +110,7 @@ window.CITY_LEVEL1=[
       "Bahnhof"
     ],
     "audio": "Sie stehen vor der Bank. Gehen Sie nach rechts. Wo sind Sie jetzt?",
-    "art": "assets/explore-city-level1/town-scene-04.svg"
+    "art": "assets/explore-city-level1/realistic-scene-04.webp"
   },
   {
     "title": [
@@ -138,7 +138,7 @@ window.CITY_LEVEL1=[
       "Museum"
     ],
     "audio": "Sie sind im Park. Gehen Sie geradeaus. Welches Gebäude sehen Sie?",
-    "art": "assets/explore-city-level1/town-scene-05.svg"
+    "art": "assets/explore-city-level1/realistic-scene-05.webp"
   },
   {
     "title": [
@@ -166,7 +166,7 @@ window.CITY_LEVEL1=[
       "Museum"
     ],
     "audio": "Sie stehen vor dem Rathaus. Gehen Sie nach links. Wo können Sie Kaffee trinken?",
-    "art": "assets/explore-city-level1/town-scene-06.svg"
+    "art": "assets/explore-city-level1/realistic-scene-06.webp"
   },
   {
     "title": [
@@ -194,7 +194,7 @@ window.CITY_LEVEL1=[
       "Post"
     ],
     "audio": "Sie sind an der Bushaltestelle. Gehen Sie geradeaus. Wo können Sie Milch kaufen?",
-    "art": "assets/explore-city-level1/town-scene-07.svg"
+    "art": "assets/explore-city-level1/realistic-scene-07.webp"
   },
   {
     "title": [
@@ -222,7 +222,7 @@ window.CITY_LEVEL1=[
       "Bank"
     ],
     "audio": "Sie stehen vor der Schule. Gehen Sie nach rechts. Wo finden Sie Bücher?",
-    "art": "assets/explore-city-level1/town-scene-08.svg"
+    "art": "assets/explore-city-level1/realistic-scene-08.webp"
   },
   {
     "title": [
@@ -250,7 +250,7 @@ window.CITY_LEVEL1=[
       "Park"
     ],
     "audio": "Sie sind am Museum. Gehen Sie nach links. Wo sind Sie jetzt?",
-    "art": "assets/explore-city-level1/town-scene-09.svg"
+    "art": "assets/explore-city-level1/realistic-scene-09.webp"
   },
   {
     "title": [
@@ -278,6 +278,6 @@ window.CITY_LEVEL1=[
       "Bank"
     ],
     "audio": "Sie stehen vor der Apotheke. Gehen Sie geradeaus. Welches Gebäude sehen Sie?",
-    "art": "assets/explore-city-level1/town-scene-10.svg"
+    "art": "assets/explore-city-level1/realistic-scene-10.webp"
   }
 ];

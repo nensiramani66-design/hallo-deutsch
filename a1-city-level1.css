@@ -65,6 +65,6 @@ body.city-first-steps .adv-button.alt{background:#203d57;color:#f5f7fa;border-co
 @media(max-width:760px){body.city-first-steps .city-columns{grid-template-columns:minmax(0,1fr);gap:14px}body.city-first-steps .city-scene{grid-row:1}body.city-first-steps .city-photo{max-height:220px}body.city-first-steps .adv-main{padding:14px}body.city-first-steps .city-question,body.city-first-steps .city-scene{border-radius:16px}body.city-first-steps .city-place{min-height:60px;padding:7px}body.city-first-steps .city-place .city-place-icon{width:30px;height:30px;font-size:1.05rem}body.city-first-steps .city-map{gap:16px;padding:8px}body.city-first-steps .city-map-header h2{font-size:1.1rem}}
 @media(max-width:360px){body.city-first-steps .city-place{gap:5px;font-size:.75rem}body.city-first-steps .city-place .city-place-icon{width:24px;height:24px}}
 
-/* Level 1: the full town illustration is a directional clue, never a cropped photo. */
-body.city-first-steps .city-photo{aspect-ratio:640/510;max-height:none;object-fit:contain;object-position:center;background:#b3c6b7;}
+/* Level 1: the complete photorealistic town scene is a directional clue; never crop landmarks. */
+body.city-first-steps .city-photo{aspect-ratio:4/3;max-height:none;object-fit:contain;object-position:center;background:#102238;}
 @media(max-width:760px){body.city-first-steps .city-photo{max-height:none;}}
