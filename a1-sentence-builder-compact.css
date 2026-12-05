@@ -53,9 +53,11 @@ body[data-game="a1-sentence-builder"][data-page="play"] .sb-scene{
 }
 body[data-game="a1-sentence-builder"][data-page="play"] .sb-scene picture{display:block;width:100%;}
 body[data-game="a1-sentence-builder"][data-page="play"] .sb-scene img{
-  display:block;width:100%;height:auto;aspect-ratio:25/9;max-height:clamp(135px,calc(100vh - 385px),320px);
-  max-height:clamp(135px,calc(100dvh - 385px),320px);
-  object-fit:cover;object-position:center;background:var(--sb-answer);
+  /* Never crop or stretch the actual photograph; only the decorative backdrop may be cropped. */
+  display:block;width:100%;height:auto;aspect-ratio:auto;
+  max-height:clamp(140px,calc(100vh - 385px),340px);
+  max-height:clamp(140px,calc(100dvh - 385px),340px);
+  object-fit:contain;object-position:center;background:transparent;
 }
 body[data-game="a1-sentence-builder"][data-page="play"] .sb-task{
   position:static;z-index:auto;margin:0;padding:0;transform:none;will-change:auto;
@@ -104,7 +106,7 @@ body[data-game="a1-sentence-builder"][data-page="play"] :is(.sb-tile,.sb-text-bu
   body[data-game="a1-sentence-builder"][data-page="play"] .sb-board{padding:12px;border-radius:12px;}
   body[data-game="a1-sentence-builder"][data-page="play"] .game-header{padding:3px 6px;margin-bottom:8px;}
   body[data-game="a1-sentence-builder"][data-page="play"] .game-brand{font-size:12px;}
-  body[data-game="a1-sentence-builder"][data-page="play"] .sb-scene img{aspect-ratio:16/9;max-height:clamp(135px,29vh,235px);max-height:clamp(135px,29dvh,235px);}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-scene img{aspect-ratio:auto;height:auto;max-height:clamp(125px,30vh,235px);max-height:clamp(125px,30dvh,235px);object-fit:contain;}
   body[data-game="a1-sentence-builder"][data-page="play"] .sb-tile{font-size:15px;padding:7px 10px;}
   body[data-game="a1-sentence-builder"][data-page="play"] .sb-compact-heading{gap:7px;}
   body[data-game="a1-sentence-builder"][data-page="play"] .game-progress-head{font-size:13px;}
@@ -115,4 +117,63 @@ body[data-game="a1-sentence-builder"][data-page="play"] :is(.sb-tile,.sb-text-bu
 }
 @media(prefers-reduced-motion:reduce){
   body[data-game="a1-sentence-builder"][data-page="play"] :is(.sb-tile,.game-progress-fill){transition:none;}
+}
+
+/* Full original photo, with a decorative soft image extension under the question.
+   The image itself is never overlapped. All controls remain in document flow. */
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task{
+  position:relative;isolation:isolate;display:flex;flex-direction:column;gap:0;min-width:0;
+  border:1px solid var(--sb-line);border-radius:12px;overflow:hidden;background:var(--sb-answer);
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task::before{
+  content:"";position:absolute;inset:-22px;z-index:-1;pointer-events:none;
+  background-image:var(--sb-scene-art,none);background-repeat:no-repeat;background-size:cover;background-position:center;
+  filter:blur(16px);opacity:.48;
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-scene{
+  position:relative;margin:0;border:0;border-radius:0;background:transparent;
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task{
+  position:relative;z-index:0;min-width:0;margin:0;transform:none;
+  padding:clamp(12px,1.7vw,18px);border:0;border-top:1px solid var(--sb-line);border-radius:0;
+  background:var(--sb-panel);
+  background:color-mix(in srgb,var(--sb-panel) 92%,transparent);
+  box-shadow:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task .sb-instruction{
+  color:var(--sb-ink);
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task .sb-answer-zone{
+  min-width:0;
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task .sb-word-bank{
+  min-width:0;flex-wrap:wrap;
+}
+body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task :is(.sb-prompt,.sb-hint,.sb-feedback,.sb-correction,.sb-explain-link,.sb-instruction){
+  overflow-wrap:anywhere;max-width:100%;
+}
+@media(max-width:700px){
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task{border-radius:10px;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task{
+    padding:11px 10px 12px;
+    background:var(--sb-panel);
+    background:color-mix(in srgb,var(--sb-panel) 96%,transparent);
+    backdrop-filter:none;-webkit-backdrop-filter:none;
+  }
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task-label{font-size:10px;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-prompt{font-size:clamp(17px,4.7vw,21px);}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-tools{gap:16px;flex-wrap:wrap;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-text-button{min-height:44px;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:stretch;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-question-picker{grid-column:1;grid-row:1;justify-self:stretch;justify-content:center;text-align:center;padding:8px;min-width:0;min-height:44px;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task :is(.sb-check,.sb-next){grid-column:2;grid-row:1;justify-self:stretch;min-width:0;width:100%;margin:0;padding:8px;text-align:center;white-space:normal;overflow-wrap:anywhere;}
+}
+@media(max-width:360px){
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-actions{grid-template-columns:minmax(0,1fr);}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task :is(.sb-check,.sb-next){grid-column:1;grid-row:1;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-question-picker{grid-column:1;grid-row:2;}
+}
+@media(forced-colors:active){
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task::before{display:none;}
+  body[data-game="a1-sentence-builder"][data-page="play"] .sb-visual-task .sb-task{background:Canvas;color:CanvasText;}
 }
