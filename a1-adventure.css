@@ -215,3 +215,6 @@ body.adventure-page.adventure-listen.listen-first-scenes :is(.adv-option,.adv-bu
 
 /* Keep the existing palette while avoiding expensive glass compositing on narrow screens. */
 @media(max-width:700px){body.adventure-page :is(.adv-main,.adv-panel,.adv-level,.adv-hero){backdrop-filter:none!important;-webkit-backdrop-filter:none!important;min-width:0}body.adventure-page :is(.adv-option,.adv-button){min-height:44px;overflow-wrap:anywhere;white-space:normal}}
+
+/* Native lazy image loading for the six game-menu cards, using existing approved WebP files. */
+body[data-game="a1-games-menu"] img.adventure-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;background-image:none!important;min-height:0;max-width:100%;border-radius:12px}

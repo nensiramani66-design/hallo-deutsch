@@ -1192,7 +1192,7 @@ window.HALLO_GRAMMAR = [
         1
       ],
       [
-        "Ich fahre ___ Berlin.",
+        "Ich bin in Hamburg und fahre morgen ___ Berlin. (Ziel)",
         "nach",
         "aus",
         "bei",

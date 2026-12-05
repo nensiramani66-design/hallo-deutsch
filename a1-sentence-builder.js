@@ -158,7 +158,7 @@
   $("sb-check-button").addEventListener("click",()=>{
     if(locked||bank.length!==0||!answer.length)return;
     const task=tasks[current], built=buildSentence(answer);
-    const norm=s=>s.trim().replace(/\s+/g," ").replace(/[.!?]$/,"").toLocaleLowerCase("de");
+    const norm=s=>{const t=s.trim().replace(/\s+/g," ").replace(/[.!?]$/,"");return t.charAt(0).toLocaleLowerCase("de")+t.slice(1);};
     const correct=[task.target,...(task.accepted||[])].some(value=>norm(value)===norm(built));
     const record=review[current];
     locked=true;

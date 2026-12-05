@@ -39,9 +39,11 @@
     body.replaceChildren();
     matches.forEach(row => {
       const tr = document.createElement("tr");
-      columns.forEach(([, index]) => {
+      columns.forEach(([label, index]) => {
         const td = document.createElement("td");
         td.textContent = row[index] ?? "";
+        td.dataset.label=label;
+        if(index<8){td.lang="de";td.translate=false;}
         tr.append(td);
       });
       body.append(tr);
