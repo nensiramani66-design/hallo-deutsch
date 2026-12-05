@@ -77,7 +77,7 @@
     const loadingNote=one('p',{role:'status'},'Loading speaking practice…');
     startControl.after(loadingNote);
     const loadScript=src=>new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=reject;document.head.append(script);});
-    loadScript('a1-sprechen-local-feedback.js?v=a1qa3')
+    loadScript('a1-sprechen-local-feedback.js?v=a1qa5')
       .then(()=>loadScript('a1-sprechen-recorder.js?v=a1qa3'))
       .catch(()=>{loadingNote.textContent='Recorder unavailable. You can still practise speaking with a partner.';})
       .finally(()=>{const current=$('.exam-hero .primary');if(current)current.hidden=false;if(loadingNote.textContent==='Loading speaking practice…')loadingNote.remove();});

@@ -25,8 +25,7 @@
     [/\bich\s+heißen\b/gi,'ich heiße','ich heißen → ich heiße'],
     [/\bich\s+sprechen\b/gi,'ich spreche','ich sprechen → ich spreche'],
     [/\bich\s+sein\b/gi,'ich bin','ich sein → ich bin'],
-    [/\bich\s+bin\s+(\d{1,2})\s+jahre?(?!\s+alt)\b/gi,'ich bin $1 Jahre alt','Age: Ich bin … Jahre alt.'],
-    [/\bich\s+habe\s+(\d{1,2})\s+jahre?(?:\s+alt)?\b/gi,'ich bin $1 Jahre alt','Age uses sein: Ich bin … Jahre alt.'],
+    [/\bich\s+habe\s+(\d{1,2})\s+jahre?\s+alt\b/gi,'ich bin $1 Jahre alt','Age uses sein: Ich bin … Jahre alt.'],
     [/\bmein\s+name\s+sein\b/gi,'mein Name ist','mein Name ist (not sein)'],
     [/\bmeine\s+name\s+ist\b/gi,'mein Name ist','Name is masculine: mein Name'],
     [/\bich\s+komme\s+von\s+Deutschland\b/gi,'ich komme aus Deutschland','Country of origin: aus Deutschland'],
@@ -48,16 +47,17 @@
     let corrected=transcript.trim();
     const notes=[]; const errors=[];
     for(const [pattern,replacement,explanation] of fixes){
-      if(pattern.test(corrected)){
-        pattern.lastIndex=0;
-        corrected=corrected.replace(pattern,(...args)=>{
-          const original=args[0];
-          const target=original.replace(new RegExp(pattern.source,pattern.flags.replace('g','')),replacement);
-          if(original!==target)errors.push({original,replacement:target,explanation});
-          return target;
-        });
-        notes.push(explanation);
-      }
+      pattern.lastIndex=0;
+      corrected=corrected.replace(pattern,(...args)=>{
+        const original=args[0], offset=args[args.length-2], input=args[args.length-1];
+        const prefix=input.slice(0,offset).trim();
+        // Pattern-based word order and conjugation cannot safely judge embedded clauses.
+        // Only apply at the beginning of a sentence, or after a short greeting.
+        if(prefix && !/[.!?]$/.test(prefix) && !/(?:^|[.!?]\s*)(?:Hallo|Guten Tag),$/i.test(prefix))return original;
+        const target=original.replace(new RegExp(pattern.source,pattern.flags.replace('g','')),replacement);
+        if(original!==target){errors.push({original,replacement:target,explanation});notes.push(explanation);}
+        return target;
+      });
       pattern.lastIndex=0;
     }
     corrected=tidyGerman(corrected
