@@ -11,33 +11,7 @@
   const haveForms = ["habe", "hast", "hat", "hat", "hat", "haben", "habt", "haben", "haben"];
   const beForms = ["bin", "bist", "ist", "ist", "ist", "sind", "seid", "sind", "sind"];
 
-  function getVerb(row) {
-    const info = details[row[0]] || {};
-    let forms, rawPast, meaning;
-    if (groupKey === "stark") {
-      meaning = row[5];
-      const infinitive = row[0];
-      forms = [row[1], row[2], row[4], row[4], row[4], infinitive, row[3], infinitive, infinitive];
-      rawPast = "";
-    } else {
-      meaning = row[4];
-      const infinitive = row[0];
-      const particle = info.particle || "";
-      const base = particle ? infinitive.slice(particle.length) : infinitive;
-      const stem = base.replace(/en$/, "");
-      const makeFull = value => particle ? value + " " + particle : value;
-      const du = particle ? row[2].replace(new RegExp("\\s+" + particle + "$"), "") : row[2];
-      const er = particle ? row[1].replace(new RegExp("\\s+" + particle + "$"), "") : row[1];
-      forms = [
-        makeFull(stem + "e"), makeFull(du), makeFull(er), makeFull(er), makeFull(er),
-        infinitive, makeFull(er), infinitive, infinitive
-      ];
-      rawPast = row[3];
-    }
-    const auxiliary = info.aux || (rawPast.startsWith("ist") ? "sein" : "haben");
-    const participle = info.participle || rawPast.trim().split(" ").filter(Boolean).pop();
-    return {infinitive:row[0], meaning, forms, auxiliary, participle, info};
-  }
+  function getVerb(row) { return window.A1_BUILD_VERB(groupKey,row,details); }
 
   const requested = params.get("verb");
   const verb = group.verbs.map(getVerb).find(item => item.infinitive === requested);
@@ -77,13 +51,14 @@
   }
 
   verb.forms.forEach((form, index) => {
+    if(verb.infinitive==="stattfinden" && ![2,7].includes(index))return;
     const item = document.createElement("li");
     const label = document.createElement("span");
     label.className = "sentence-pronoun";
-    label.textContent = labels[index];
+    label.textContent = verb.infinitive==="stattfinden"?(index===2?"Singular":"Plural"):labels[index];
     const sentence = document.createElement("p");
     sentence.className = "sentence-example";
-    appendHighlightedSentence(sentence, subjects[index], form, verb.info.tail || "", verb.info.particle || "", index);
+    appendHighlightedSentence(sentence, verb.infinitive==="stattfinden"?(index===2?"Der Kurs":"Die Kurse"):subjects[index], form, verb.info.tail || "", verb.info.particle || "", index);
     item.append(label, sentence);
     list.append(item);
   });
@@ -93,8 +68,9 @@
     note.hidden = false;
   }
 
-  const auxForm = verb.auxiliary === "sein" ? beForms[0] : haveForms[0];
-  perfect.append(document.createTextNode("Ich "));
+  const eventVerb=verb.infinitive==="stattfinden";
+  const auxForm = verb.auxiliary === "sein" ? beForms[eventVerb?2:0] : haveForms[eventVerb?2:0];
+  perfect.append(document.createTextNode(eventVerb?"Der Kurs ":"Ich "));
   const auxMark = document.createElement("mark");
   auxMark.textContent = auxForm;
   perfect.append(auxMark);

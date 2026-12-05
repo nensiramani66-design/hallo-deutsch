@@ -19,12 +19,14 @@
   }
 
   title.textContent = group.title;
-  description.textContent = "Complete A1 verb list. Search by German form or English meaning.";
-  document.querySelector(".pdf-table-scroll table").dataset.columns = String(group.columns.length);
+  description.textContent = group.description;
+  const columns=["Infinitive","ich","du","er / sie / es","wir","ihr","sie / Sie","Perfekt","Meaning"].map((label,i)=>[label,i]);
+  const rows=group.verbs.map(row=>{const v=window.A1_BUILD_VERB(groupKey,row,window.A1_VERB_DETAILS);return [v.infinitive,v.forms[0],v.forms[1],v.forms[2],v.forms[5],v.forms[6],v.forms[7],(v.auxiliary==="sein"?"ist ":"hat ")+v.participle,v.meaning];});
+  document.querySelector(".pdf-table-scroll table").dataset.columns = String(columns.length);
   document.title = group.title + " Table | Hallo Deutsch A1";
   continueLink.href = "a1-verbs-" + groupKey + ".html";
 
-  group.columns.forEach(([label]) => {
+  columns.forEach(([label]) => {
     const th = document.createElement("th");
     th.scope = "col";
     th.textContent = label;
@@ -33,11 +35,11 @@
 
   const render = () => {
     const query = search.value.trim().toLocaleLowerCase();
-    const matches = group.verbs.filter(row => row.some(value => String(value).toLocaleLowerCase().includes(query)));
+    const matches = rows.filter(row => row.some(value => String(value).toLocaleLowerCase().includes(query)));
     body.replaceChildren();
     matches.forEach(row => {
       const tr = document.createElement("tr");
-      group.columns.forEach(([, index]) => {
+      columns.forEach(([, index]) => {
         const td = document.createElement("td");
         td.textContent = row[index] ?? "";
         tr.append(td);

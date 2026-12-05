@@ -1,7 +1,7 @@
 window.A1_VERB_GROUPS = {
   normal: {
-    title: "Normal Verben",
-    description: "Regular and everyday verbs from your A1 list. Search any German form or English meaning.",
+    title: "Verben ohne Vokalwechsel im Präsens",
+    description: "Everyday verbs with mostly regular present-tense endings. Some have irregular past forms, including kommen, gehen and trinken.",
     columns: [["Infinitive",0],["er / sie / es",1],["du",2],["Past participle",3],["Meaning",4]],
     verbs: [
       ["haben","hat","hast","hat gehabt","to have"],
@@ -32,19 +32,19 @@ window.A1_VERB_GROUPS = {
       ["markieren","markiert","markierst","hat markiert","to mark"],
       ["kontaktieren","kontaktiert","kontaktierst","hat kontaktiert","to contact"],
       ["verkaufen","verkauft","verkaufst","hat verkauft","to sell"],
-      ["bewegen","bewegt","bewegst","hat bewogen","to move"],
+      ["bewegen","bewegt","bewegst","hat bewegt","to move"],
       ["unterstützen","unterstützt","unterstützt","hat unterstützt","to support"]
     ]
   },
   td: {
-    title: "T-D Verben",
+    title: "Verben mit Stamm auf -t/-d",
     description: "Verbs with stems ending in t or d. Search any German form or English meaning.",
     columns: [["Infinitive",0],["er / sie / es",1],["du",2],["Past participle",3],["Meaning",4]],
     verbs: [
       ["arbeiten","arbeitet","arbeitest","hat gearbeitet","to work"],
       ["finden","findet","findest","hat gefunden","to find"],
-      ["achten","achtet","achtest","hat geachtet","to respect; to think highly of"],
-      ["kosten","kostet","kostest","hat gekostet","to cost"],
+      ["achten","achtet","achtest","hat geachtet","to pay attention (to)"],
+      ["kosten","kostet","kostest","hat gekostet","to cost; to taste"],
       ["baden","badet","badest","hat gebadet","to bathe"],
       ["melden","meldet","meldest","hat gemeldet","to register"],
       ["warten","wartet","wartest","hat gewartet","to wait"],
@@ -64,7 +64,7 @@ window.A1_VERB_GROUPS = {
       ["übernachten","übernachtet","übernachtest","hat übernachtet","to stay overnight"],
       ["bilden","bildet","bildest","hat gebildet","to form, to build"],
       ["entscheiden","entscheidet","entscheidest","hat entschieden","to decide"],
-      ["landen","landet","landest","ist / hat gelandet","to land"],
+      ["landen","landet","landest","ist gelandet","to land"],
       ["husten","hustet","hustest","hat gehustet","to cough"],
       ["erfinden","erfindet","erfindest","hat erfunden","to invent"],
       ["bereiten","bereitet","bereitest","hat bereitet","to prepare"],
@@ -72,8 +72,8 @@ window.A1_VERB_GROUPS = {
     ]
   },
   stark: {
-    title: "Stark Verben",
-    description: "Strong verbs and their changing present-tense forms from your A1 list.",
+    title: "Verben mit Vokalwechsel und Sonderformen",
+    description: "Practise present-tense vowel changes and special forms such as tun and wissen.",
     columns: [["Infinitive",0],["ich",1],["du",2],["ihr",3],["er / sie / es",4],["Meaning",5]],
     verbs: [
       ["brechen","breche","brichst","brecht","bricht","to break"],
@@ -94,7 +94,7 @@ window.A1_VERB_GROUPS = {
       ["laufen","laufe","läufst","lauft","läuft","to run"],
       ["schlafen","schlafe","schläfst","schlaft","schläft","to sleep"],
       ["schlagen","schlage","schlägst","schlagt","schlägt","to beat"],
-      ["wachsen","wachse","wächst","wachst","wächst","to grow up"],
+      ["wachsen","wachse","wächst","wachst","wächst","to grow"],
       ["waschen","wasche","wäschst","wascht","wäscht","to wash"],
       ["beraten","berate","berätst","beratet","berät","to advise"],
       ["lassen","lasse","lässt","lasst","lässt","to let, to leave"],
@@ -110,4 +110,25 @@ window.A1_VERB_GROUPS = {
       ["nehmen","nehme","nimmst","nehmt","nimmt","to take"]
     ]
   }
+};
+
+/* One verified source of present-tense forms for the table, cards and examples. */
+window.A1_BUILD_VERB = function(groupKey,row,details = {}) {
+  const infinitive=row[0], info=details[infinitive] || {};
+  const particle=info.particle || ({anrufen:"an",vorbereiten:"vor",stattfinden:"statt",einladen:"ein"}[infinitive]||"");
+  const base=particle?infinitive.slice(particle.length):infinitive;
+  const plural=particle?base+" "+particle:base;
+  const full=x=>particle?x+" "+particle:x;
+  let forms, meaning, rawPast;
+  if(groupKey==="stark"){
+    forms=[row[1],row[2],row[4],row[4],row[4],plural,row[3],plural,plural];
+    meaning=row[5];rawPast="";
+  }else{
+    forms=[full(base.replace(/en$/,"")+"e"),row[2],row[1],row[1],row[1],plural,row[1],plural,plural];
+    if(infinitive==="haben")forms[6]="habt";
+    meaning=row[4];rawPast=row[3];
+  }
+  const participle=info.participle || rawPast.trim().split(/\s+/).pop() || "";
+  const auxiliary=info.aux || (rawPast.startsWith("ist")?"sein":"haben");
+  return {infinitive,meaning,forms,participle,auxiliary,info:{...info,particle}};
 };

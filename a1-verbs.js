@@ -17,35 +17,7 @@
   title.textContent = group.title;
   description.textContent = group.description;
 
-  function buildVerb(row) {
-    const info = details[row[0]] || {};
-    const particle = info.particle || "";
-    let forms, meaning, rawPast;
-    if (groupKey === "stark") {
-      meaning = row[5];
-      forms = [row[1], row[2], row[4], row[4], row[4], row[0], row[3], row[0], row[0]];
-      rawPast = "";
-    } else {
-      meaning = row[4];
-      const baseInfinitive = particle ? row[0].slice(particle.length) : row[0];
-      const stem = baseInfinitive.replace(/en$/, "");
-      const stripParticle = value => particle ? value.replace(new RegExp("\\s+" + particle + "$"), "") : value;
-      const appendParticle = value => particle ? value + " " + particle : value;
-      const finiteEr = stripParticle(row[1]);
-      const finiteDu = stripParticle(row[2]);
-      forms = [
-        appendParticle(stem + "e"), appendParticle(finiteDu),
-        appendParticle(finiteEr), appendParticle(finiteEr), appendParticle(finiteEr),
-        row[0], appendParticle(finiteEr), row[0], row[0]
-      ];
-      rawPast = row[3];
-    }
-
-    const pastMatch = rawPast.match(/^(hat|ist)(?:\s*\/\s*(?:hat|ist))?\s+(.+)$/);
-    const participle = info.participle || (pastMatch ? pastMatch[2] : "");
-    const auxiliary = info.aux || (pastMatch && pastMatch[1] === "ist" ? "sein" : "haben");
-    return {infinitive:row[0], meaning, forms, participle, auxiliary};
-  }
+  function buildVerb(row) {return window.A1_BUILD_VERB(groupKey,row,details);}
 
   const entries = group.verbs.map(buildVerb);
 
