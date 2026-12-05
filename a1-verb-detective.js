@@ -64,32 +64,32 @@ const clues=[
   },
   {
     "before": "Am Bahnhof ",
-    "after": " Anna ihre Freundin.",
-    "answer": "trifft",
+    "after": " sie sich.",
+    "answer": "treffen",
     "choices": [
       "treffe",
-      "trefft",
+      "treffen",
       "trifft"
     ],
-    "task": "At the station, Anna meets her friend.",
-    "hint": "treffen changes e → i with er/sie/es.",
+    "task": "At the station, the two friends meet each other.",
+    "hint": "Sie (they) takes treffen. Sich treffen means to meet each other.",
     "group": "Strong verb",
-    "meaning": "to meet",
+    "meaning": "to meet each other",
     "i18n": {
       "de": {
-        "task": "Am Bahnhof: Anna und ihre Freundin. (treffen)",
-        "hint": "Bei treffen wird e zu i mit er/sie/es.",
-        "meaning": "treffen"
+        "task": "Am Bahnhof: Anna und ihre Freundin sehen sich wieder. (sich treffen)",
+        "hint": "Bei sie (Plural) heißt es treffen. Sich treffen bedeutet einander treffen.",
+        "meaning": "sich treffen"
       },
       "hi": {
-        "task": "स्टेशन पर अन्ना अपनी सहेली से मिलती है।",
-        "hint": "treffen में er/sie/es के साथ e बदलकर i हो जाता है।",
-        "meaning": "मिलना"
+        "task": "स्टेशन पर दोनों सहेलियाँ एक-दूसरे से मिलती हैं।",
+        "hint": "sie (बहुवचन) के साथ treffen आता है। sich treffen का अर्थ है एक-दूसरे से मिलना।",
+        "meaning": "एक-दूसरे से मिलना"
       },
       "gu": {
-        "task": "સ્ટેશન પર અન્ના તેની મિત્રને મળે છે.",
-        "hint": "treffen માં er/sie/es સાથે e બદલાઈને i થાય છે.",
-        "meaning": "મળવું"
+        "task": "સ્ટેશને બંને મિત્રો એકબીજાને મળે છે.",
+        "hint": "sie (બહુવચન) સાથે treffen આવે છે. sich treffen એટલે એકબીજાને મળવું.",
+        "meaning": "એકબીજાને મળવું"
       }
     }
   },
@@ -323,7 +323,7 @@ let answered=null;
 function updateLabels(){
  const q=clues[index],u=t();
  document.getElementById("round-label").textContent=u[0]+" "+(index+1)+" "+u[1]+" "+clues.length;
- document.getElementById("score-label").textContent=u[2]+": "+score;
+ document.getElementById("score-label").textContent=u[2]+": "+score+"/"+(clues.length*10);
  document.getElementById("scene-label").textContent=u[3]+" · "+u[q.group==="Strong verb"?5:q.group==="T-D verb"?6:4];
  document.getElementById("scene-line").textContent=index===8?u[8]:index===9?u[9]:u[7];
  document.getElementById("task-text").textContent=phrase(q,"task");
