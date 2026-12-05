@@ -23,6 +23,63 @@
       #a1.a1-with-exam .a1-choice-copy {width:100%;overflow-wrap:anywhere;}
       #a1.a1-with-exam .a1-choice-arrow {display:none;}
     }
+  
+    /* Responsive content containment, all homepage levels. */
+    html,body {min-width:0;}
+    .stage,.a1-feature,.level-feature {height:auto;min-width:0;}
+    .topbar,.topbar>* {min-width:0;}
+    .topbar .brand {min-width:0;max-width:100%;overflow-wrap:anywhere;}
+    .brand-mark,.menu-button {flex-shrink:0;}
+    .topbar .search {min-width:0;}
+    .language-wrap,.language-wrap select {min-width:0;max-width:100%;}
+    .menu-panel {max-width:calc(100% - 28px);max-height:calc(100dvh - 92px);overflow-y:auto;overscroll-behavior:contain;overflow-wrap:anywhere;}
+    .menu-panel a,.menu-panel summary {min-width:0;white-space:normal;}
+    .hero-copy,.hero-copy>* {min-width:0;overflow-wrap:anywhere;}
+    .a1-feature .a1-feature-content,#a1 .a1-feature-content {--inset:clamp(22px,8vw,125px);width:min(1260px,calc(100% - var(--inset) - 22px));min-width:0;margin-left:var(--inset);margin-right:22px;}
+    .a1-feature h2,.a1-description,.a1-eyebrow {overflow-wrap:anywhere;}
+    .a1-feature .a1-choice-card,#a1.a1-with-exam .a1-choice-card {min-width:0;max-width:100%;height:auto;overflow:visible;}
+    .a1-feature .a1-choice-copy,.a1-feature .a1-choice-copy>* {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;}
+    .a1-feature .a1-choice-icon,.a1-feature .a1-choice-arrow {flex-shrink:0;}
+    .a1-feature .a1-choice-copy small {line-height:1.4;}
+    html:is(:lang(hi),:lang(gu)) .a1-feature .a1-choice-copy small {letter-spacing:0;}
+    html:is(:lang(hi),:lang(gu)) .a1-feature .a1-choice-copy strong {line-height:1.4;}
+    #a1.a1-with-exam .a1-cards {grid-auto-rows:auto;}
+    @media(max-width:1100px){
+      #a1.a1-with-exam .a1-cards {grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(32px,8vh,100px);}
+    }
+    @media(max-width:900px){
+      .a1-feature .a1-feature-content,#a1 .a1-feature-content {width:calc(100% - 44px);margin-inline:22px;}
+    }
+    @media(max-width:560px){
+      html {scroll-snap-type:none;}
+      .topbar {grid-template-columns:minmax(0,1fr) minmax(0,112px) auto;gap:8px;padding-inline:14px;}
+      .topbar .brand {gap:5px;font-size:clamp(12px,3.8vw,16px);}
+      .topbar .brand-mark {width:28px;height:28px;}
+      .menu-panel {right:14px;}
+      .a1-feature .a1-feature-content,#a1 .a1-feature-content {width:calc(100% - 28px);margin-inline:14px;padding-bottom:30px;}
+      .a1-feature-content h2 {font-size:clamp(30px,8vw,46px);line-height:1.18;}
+      .a1-feature .a1-cards,#a1.a1-with-exam .a1-cards {width:100%;margin-top:30px;gap:10px;}
+      #a1.a1-with-exam .a1-choice-card {min-height:0;flex-direction:column;align-items:flex-start;padding:12px;gap:9px;}
+      #a1.a1-with-exam .a1-choice-copy {flex:1 1 auto;width:100%;gap:6px;}
+      #a1.a1-with-exam .a1-choice-icon {flex:0 0 auto;width:36px;height:36px;}
+      #a1.a1-with-exam .a1-choice-copy strong {font-size:15px;line-height:1.32;}
+      #a1.a1-with-exam .a1-choice-copy>span {font-size:13px;line-height:1.5;}
+      #a1.a1-with-exam .a1-choice-copy small {font-size:10px;}
+    }
+    @media(max-width:359px){
+      #a1.a1-with-exam .a1-cards {grid-template-columns:minmax(0,1fr);}
+      #a1.a1-with-exam .a1-choice-card {flex-direction:row;align-items:center;}
+      .topbar {grid-template-columns:minmax(0,1fr) auto;}
+      .topbar .brand {grid-column:1;grid-row:1;}
+      .topbar .menu-button {grid-column:2;grid-row:1;}
+      .topbar .language-wrap {grid-column:1/-1;grid-row:2;}
+      .topbar .search {grid-row:3;grid-column:1/-1;}
+    }
+    @media(max-height:500px) and (orientation:landscape){
+      #a1.a1-with-exam .a1-cards {margin-top:26px;}
+      html {scroll-snap-type:none;}
+    }
+
   </style>
 </head>
 <body>
