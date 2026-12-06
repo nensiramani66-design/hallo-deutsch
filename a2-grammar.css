@@ -54,3 +54,6 @@ html:is(:lang(hi),:lang(gu)) .eyebrow{letter-spacing:0}
 @media(max-width:850px){.chapter-dashboard .chapter-body{grid-template-columns:minmax(0,1fr)}.grammar-cue{justify-self:start}}
 @media(max-width:560px){.dashboard-hero{padding:18px;gap:9px}.chapter-dashboard .grid{grid-template-columns:minmax(0,1fr);gap:10px}.chapter-dashboard .chapter{min-height:0;padding:14px;gap:9px}.chapter-dashboard .chapter-body{grid-template-columns:minmax(0,1fr) minmax(0,90px)}.grammar-cue{justify-self:end}.chapter-dashboard .chapter h3{font-size:1rem}.chapter-dashboard .chapter .foot{padding-top:8px}}
 @media(max-width:359px){.chapter-dashboard .chapter-body{grid-template-columns:minmax(0,1fr)}.grammar-cue{justify-self:start}}
+
+/* A2 only: readable narrow-screen exercises. */
+.panel,.option{min-width:0;overflow-wrap:anywhere}.option,.btn{touch-action:manipulation;min-height:44px;white-space:normal}.actions{flex-wrap:wrap}@media(max-width:400px){.actions>*{max-width:100%;min-width:0}.option{font-size:.95rem}}

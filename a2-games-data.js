@@ -1,12 +1,7 @@
 window.A2_GAME_DATA = [
   {
     "id": "apartment",
-    "title": [
-      "Apartment Hunter",
-      "Finde deine Wohnung",
-      "अपना घर खोजें",
-      "તમારું ઘર શોધો"
-    ],
+    "title": ["Find a Home","Finde deine Wohnung","अपना घर खोजें","તમારું ઘર શોધો"],
     "desc": [
       "Compare rental offers",
       "Wohnungen vergleichen",
@@ -144,12 +139,7 @@ window.A2_GAME_DATA = [
   },
   {
     "id": "mystery",
-    "title": [
-      "German Mystery",
-      "Löse das Rätsel",
-      "रहस्य सुलझाएँ",
-      "રહસ્ય ઉકેલો"
-    ],
+    "title": ["Solve the Mystery","Löse das Rätsel","रहस्य सुलझाएँ","રહસ્ય ઉકેલો"],
     "desc": [
       "Investigate clues and past events",
       "Hinweise und Ereignisse untersuchen",
@@ -287,12 +277,7 @@ window.A2_GAME_DATA = [
   },
   {
     "id": "work",
-    "title": [
-      "First Day at Work",
-      "Dein erster Arbeitstag",
-      "काम का पहला दिन",
-      "કામનો પહેલો દિવસ"
-    ],
+    "title": ["German at Work","Deutsch am Arbeitsplatz","कार्यस्थल पर जर्मन","કાર્યસ્થળે જર્મન"],
     "desc": [
       "Handle workplace tasks",
       "Aufgaben im Beruf erledigen",
@@ -430,12 +415,7 @@ window.A2_GAME_DATA = [
   },
   {
     "id": "escape",
-    "title": [
-      "Escape the Room",
-      "Entkomme dem Raum",
-      "कमरे से बाहर निकलें",
-      "ઓરડામાંથી બહાર નીકળો"
-    ],
+    "title": ["Escape the Room","Entkomme dem Raum","कमरे से बाहर निकलें","ઓરડામાંથી બહાર નીકળો"],
     "desc": [
       "Find objects using German clues",
       "Gegenstände mit Hinweisen finden",
@@ -573,12 +553,7 @@ window.A2_GAME_DATA = [
   },
   {
     "id": "messages",
-    "title": [
-      "Message Master",
-      "Nachrichten-Profi",
-      "संदेशों के माहिर",
-      "સંદેશોના નિષ્ણાત"
-    ],
+    "title": ["Everyday Messages","Nachrichten im Alltag","रोज़मर्रा के संदेश","રોજિંદા સંદેશા"],
     "desc": [
       "Choose suitable replies",
       "Passende Antworten wählen",
@@ -716,12 +691,7 @@ window.A2_GAME_DATA = [
   },
   {
     "id": "life",
-    "title": [
-      "Your German Life",
-      "Dein Leben in Deutschland",
-      "जर्मनी में आपका जीवन",
-      "જર્મનીમાં તમારું જીવન"
-    ],
+    "title": ["Daily Life in Germany","Alltag in Deutschland","जर्मनी में रोज़मर्रा का जीवन","જર્મનીમાં રોજિંદું જીવન"],
     "desc": [
       "Solve everyday situations",
       "Alltagssituationen lösen",
@@ -1081,7 +1051,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Lena hat zwei Taschen. Sie nimmt die kleine mit. Welche Tasche fehlt jetzt?",
+          "Lena hat zwei Taschen. Sie nimmt die kleine mit. Welche Tasche nimmt sie mit?",
           "Die kleine Tasche",
           "Die große Tasche",
           "Beide Taschen"

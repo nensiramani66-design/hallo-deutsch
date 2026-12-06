@@ -2702,7 +2702,7 @@ window.HALLO_A2_EXAM={
     },
     {
       "type": "SMS",
-      "prompt": "Dein Nachbar hat dir ein Paket angenommen.",
+      "prompt": "Dein Nachbar hat für dich ein Paket angenommen.",
       "points": [
         "Bedanke dich.",
         "Nenne eine Abholzeit.",
