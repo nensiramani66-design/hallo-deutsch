@@ -1,3 +1,4 @@
+(()=>{try{
 const chapterData=window.a2Chapters;
 const params=new URLSearchParams(location.search);
 const chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1));
@@ -14,6 +15,7 @@ document.getElementById("quiz-chapter-kicker").textContent="A2 · CHAPTER "+chap
 document.getElementById("quiz-chapter-title").textContent=chapter.title;
 document.querySelector(".quiz-back-link").href="a2-vocabulary.html";
 document.getElementById("reader-result-link").href="a2-reader.html?chapter="+chapterNumber;
+document.getElementById("quiz-more-practice").href="a2-vocabulary-practice.html?chapter="+chapterNumber;
 document.getElementById("quiz-number-link").href="a2-quiz-numbers.html?chapter="+chapterNumber;
 function shuffle(list){const copy=[...list];for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]]}return copy}
 function category(word){
@@ -27,11 +29,11 @@ function getOptions(questionIndex){
  if(Array.isArray(cached)&&cached.length===4&&cached.includes(questionIndex)&&cached.every(i=>Number.isInteger(i)&&words[i])&&new Set(cached.map(i=>words[i].german)).size===4&&(state.answers[questionIndex]||cached.every(i=>i===questionIndex||!window.A2VocabularyOverlap(words[i],target))))return cached.map(i=>words[i]);
  const q=words[questionIndex],kind=category(q);
  let pool=words.map((word,i)=>({word,i})).filter(x=>x.i!==questionIndex&&x.word.german!==q.german&&!window.A2VocabularyOverlap(x.word,q));
- pool=pool.filter((x,i,a)=>a.findIndex(y=>y.word.german===x.word.german)===i);
+ const seen=new Set();pool=pool.filter(x=>{if(seen.has(x.word.german))return false;seen.add(x.word.german);return true});
  let similar=pool.filter(x=>category(x.word)===kind);
  if(kind==="noun"){const gender=q.german.match(/^(der|die|das)\b/i)?.[1];if(gender){const matched=similar.filter(x=>new RegExp("^"+gender+"\\b","i").test(x.word.german));if(matched.length>=3)similar=matched}}
  if(similar.length<3)similar=pool;
- const selected=shuffle(similar).slice(0,3).map(x=>x.i);const all=shuffle([questionIndex,...selected]);state.options[questionIndex]=all;save();
+ const selected=shuffle(similar).slice(0,3).map(x=>x.i);const all=shuffle([questionIndex,...selected]);state.options[questionIndex]=all;
  return all.map(i=>words[i]);
 }
 function score(){return Object.values(state.answers).filter(a=>a.correct).length}
@@ -56,18 +58,20 @@ function renderQuestion(){
   answerOptions.append(button);
  });
  feedback.hidden=!prior;feedback.className="feedback"+(prior&&!prior.correct?" is-wrong":"");
- if(prior){feedback.innerHTML='<span class="feedback-icon" aria-hidden="true"></span><span></span>';feedback.querySelector(".feedback-icon").textContent=prior.correct?"✓":"×";const message=feedback.querySelector("span:last-child");message.replaceChildren();const intro=document.createElement("span");intro.textContent=prior.correct?"Correct!":"The correct answer is";message.append(intro,document.createTextNode(" "));const de=document.createElement("span");de.lang="de";de.translate=false;de.textContent=question.german;const en=document.createElement("span");en.lang="en";en.translate=false;en.textContent=" — “"+question.english+"”";message.append(de,en)}
+ if(prior){feedback.innerHTML='<span class="feedback-icon" aria-hidden="true"></span><span></span>';feedback.querySelector(".feedback-icon").textContent=prior.correct?"✓":"×";const message=feedback.querySelector("span:last-child");message.replaceChildren();const intro=document.createElement("span");intro.textContent=window.HalloI18n?.t(prior.correct?"Correct!":"The correct answer is")||(prior.correct?"Correct!":"The correct answer is");message.append(intro,document.createTextNode(" "));const de=document.createElement("span");de.lang="de";de.translate=false;de.textContent=question.german;const en=document.createElement("span");en.lang="en";en.translate=false;en.textContent=" — “"+question.english+"”";message.append(de,en)}
  const answeredCount=Object.keys(state.answers).length,pct=Math.round(answeredCount/words.length*100);
  document.getElementById("progress-fill").style.width=pct+"%";document.querySelector(".progress-track").setAttribute("aria-valuenow",String(pct));
  previousButton.disabled=index===0;
  nextButton.disabled=!prior;
  nextButton.querySelector("span:first-child").textContent=index===words.length-1?"Review & submit":"Next word";
- nextButton.querySelector("span:last-child").textContent="→";
+ nextButton.querySelector("span:last-child").textContent="→";window.A2QuizUI.refresh();
 }
 function choose(item){
  if(state.answers[index])return;
  state.answers[index]={selected:item.german,selectedId:item.id,correct:item.id===words[index].id};save();renderQuestion();
 }
-nextButton.addEventListener("click",()=>{if(index===words.length-1&&state.answers[index]){location.href="a2-quiz-numbers.html?chapter="+chapterNumber;return}if(index<words.length-1&&state.answers[index]){index++;params.set("word",String(index));history.replaceState(null,"",location.pathname+"?"+params.toString());renderQuestion()}});
-previousButton.addEventListener("click",()=>{if(index>0){index--;params.set("word",String(index));history.replaceState(null,"",location.pathname+"?"+params.toString());renderQuestion()}});
+nextButton.addEventListener("click",()=>{if(index===words.length-1&&state.answers[index]){location.href="a2-quiz-numbers.html?chapter="+chapterNumber;return}if(index<words.length-1&&state.answers[index]){index++;params.set("word",String(index));try{history.replaceState(null,"",location.pathname+"?"+params.toString())}catch(_){}renderQuestion()}});
+previousButton.addEventListener("click",()=>{if(index>0){index--;params.set("word",String(index));try{history.replaceState(null,"",location.pathname+"?"+params.toString())}catch(_){}renderQuestion()}});
+window.addEventListener("a2-quiz-language",renderQuestion);
 renderQuestion();
+}catch(e){console.error(e);window.A2QuizUI?.error()}})();

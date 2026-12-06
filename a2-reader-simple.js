@@ -24,7 +24,7 @@ function renderReader(){
   document.getElementById("reader-description").textContent="Choose one of the 12 chapters to open its dictionary.";
   document.getElementById("reader-kicker").textContent="A2 · CHAPTER DICTIONARY";
   document.title="Read A2 vocabularies · Hallo Deutsch";
-  backLink.href="./#a2";
+  backLink.href="./#a2";window.HalloI18n?.refresh();
   return;
  }
  picker.hidden=true;readerContent.hidden=false;
@@ -50,7 +50,7 @@ function renderReader(){
  document.getElementById("reader-previous").disabled=pageNumber===0;
  document.getElementById("reader-next").disabled=pageNumber===totalPages-1;
  params.set("chapter",String(chapterNumber));params.set("page",String(pageNumber));
- try{history.replaceState(null,"",location.pathname+"?"+params.toString())}catch(_){}
+ try{history.replaceState(null,"",location.pathname+"?"+params.toString())}catch(_){}window.HalloI18n?.refresh();
 }
 function makeCell(label,text,locale){
  const cell=document.createElement("div");cell.className="reader-cell"+(label==="English"?" english":"");

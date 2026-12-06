@@ -1,3 +1,4 @@
+(()=>{try{
 const chapters=window.a2Chapters,params=new URLSearchParams(location.search);
 const chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1)),chapter=chapters[chapterNumber],words=chapter.words;
 const state=window.A2QuizState.load(chapterNumber,words);
@@ -7,7 +8,7 @@ document.title="Quiz number · "+chapter.title+" · Hallo Deutsch";
 document.getElementById("numbers-kicker").textContent="A2 · CHAPTER "+chapterNumber+" · QUIZ REVIEW";
 document.getElementById("number-card-kicker").textContent="CHAPTER "+chapterNumber+" · "+chapter.title;
 const back=document.getElementById("numbers-back");back.href=selectedGroup===null?"a2-chapter.html?chapter="+chapterNumber:"a2-quiz-numbers.html?chapter="+chapterNumber;
-back.addEventListener("click",event=>{if(document.referrer&&new URL(document.referrer).origin===location.origin){event.preventDefault();history.back()}});
+const globalBack=document.querySelector(".hallo-global-back");if(globalBack)globalBack.href=back.href;
 function save(){window.A2QuizState.save(chapterNumber,words,state)}
 function answered(i){return Object.prototype.hasOwnProperty.call(state.answers,i)}
 function addRange(label,index){
@@ -30,7 +31,7 @@ if(selectedGroup===null){
    state.finishAttempted=true;save();
    document.querySelectorAll(".range-choice").forEach((link,g)=>{const start=g*groupSize,end=Math.min(words.length,start+groupSize);const incomplete=Array.from({length:end-start},(_,n)=>!answered(start+n)).some(Boolean);link.classList.toggle("range-incomplete",incomplete);link.classList.toggle("range-complete",!incomplete)});
    document.getElementById("submit-message").textContent=missing.length+" question"+(missing.length===1?"":"s")+" unanswered. The red ranges show where to continue.";
-   confirmation.hidden=false;submitButton.hidden=true;document.getElementById("confirm-submit").focus();return;
+   confirmation.hidden=false;submitButton.hidden=true;window.A2QuizUI.refresh();document.getElementById("confirm-submit").focus();return;
   }
   location.href="a2-quiz-results.html?chapter="+chapterNumber;
  });
@@ -50,3 +51,6 @@ if(selectedGroup===null){
   questionGrid.append(link);
  }
 }
+
+window.A2QuizUI.refresh();
+}catch(e){console.error(e);window.A2QuizUI?.error()}})();

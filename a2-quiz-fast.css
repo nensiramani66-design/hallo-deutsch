@@ -1,0 +1,22 @@
+/* A2 vocabulary quiz only. */
+body.a2-fast-quiz .vocabulary-page{background:linear-gradient(145deg,#173b55,#285d7a 65%,#214d69);min-width:0}
+body.a2-fast-quiz .photo-layer{display:none;background-image:none;transform:none}
+body.a2-fast-quiz .back-link{backdrop-filter:none}
+body.a2-fast-quiz .chapter-ready,body.a2-fast-quiz .quiz-card,body.a2-fast-quiz .number-card,body.a2-fast-quiz .results-card{box-shadow:0 6px 16px #0e2d4422}
+body.a2-fast-quiz .chapter-choice,body.a2-fast-quiz .answer-option,body.a2-fast-quiz .range-choice,body.a2-fast-quiz .question-number-choice,body.a2-fast-quiz .quiz-bottom a,body.a2-fast-quiz button{touch-action:manipulation;min-height:44px;min-width:0}
+body.a2-fast-quiz .chapter-choice:focus-visible,body.a2-fast-quiz .range-choice:focus-visible,body.a2-fast-quiz .question-number-choice:focus-visible{outline:3px solid #f4d17c;outline-offset:3px}
+body.a2-fast-quiz .chapter-name,body.a2-fast-quiz .answer-option>span:first-child,body.a2-fast-quiz .quiz-bottom>*{min-width:0;overflow-wrap:anywhere}
+body.a2-fast-quiz .chapter-name strong{font-size:clamp(14px,1.6vw,16px)}
+body.a2-fast-quiz .chapter-name small{font-size:13px}
+body.a2-fast-quiz .progress-copy{flex-wrap:wrap;justify-content:flex-end;gap:6px 12px}
+body.a2-fast-quiz .progress-copy span{white-space:normal}
+body.a2-fast-quiz .quiz-topline{flex-wrap:wrap}
+body.a2-fast-quiz .quiz-bottom>#quiz-number-link{white-space:normal;text-align:center}
+body.a2-fast-quiz .quiz-notice{margin:12px auto;padding:12px;border:1px solid #e8c484;border-radius:10px;background:#fff3d8;color:#654513;line-height:1.5}
+body.a2-fast-quiz .quiz-notice a{text-decoration:underline}
+body.a2-fast-quiz [hidden]{display:none!important}
+body.a2-fast-quiz .score-ring-wrap,body.a2-fast-quiz .score-ring{max-width:100%}
+@media(max-width:700px){body.a2-fast-quiz .quiz-bottom{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}body.a2-fast-quiz .quiz-bottom>#quiz-number-link{grid-column:1/-1;grid-row:2;min-height:44px}body.a2-fast-quiz .quiz-bottom>.next-button{font-size:13px;min-height:48px;line-height:1.35}body.a2-fast-quiz .answer-option{min-height:54px}body.a2-fast-quiz .chapter-choice{min-height:64px}body.a2-fast-quiz .page-shell{max-width:calc(100% - 24px)}}
+@media(hover:none),(prefers-reduced-motion:reduce){body.a2-fast-quiz .chapter-ready,body.a2-fast-quiz .answer-option,body.a2-fast-quiz .progress-track>span{transition:none}body.a2-fast-quiz .chapter-ready:hover,body.a2-fast-quiz .answer-option:hover{transform:none}}
+
+.a2-fast-quiz .quiz-more-practice{display:block;color:white;text-align:center;padding:12px;min-height:44px}.a2-fast-quiz .quiz-more-practice:focus-visible{outline:2px solid white}
