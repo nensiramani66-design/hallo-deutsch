@@ -5,3 +5,25 @@
 @media(max-width:350px){.a2-exam-page .hub-module-grid{grid-template-columns:1fr}.a2-exam-page .hub-information-card{flex-direction:column}.a2-exam-page .labels .label{flex-basis:100%}}
 
 .a2-exam-page .recorder-box{margin:18px 0;padding:16px;border:1px solid var(--module-border,#c5d9bc);border-radius:14px;background:var(--module-bg,#f0f7ef)}.a2-exam-page .recorder-box audio{width:100%;margin-top:12px;max-width:100%}.a2-exam-page .recorder-box .actions{margin:10px 0}.a2-exam-page .guide-section h2{margin-top:20px}
+
+/* A2 hub: same information + four-skill hierarchy as A1. Mock tests remain a secondary link. */
+.a2-exam-page[data-view="hub"] #app{width:min(100%,1240px);margin-inline:auto;padding-inline:clamp(16px,4vw,36px);padding-bottom:clamp(22px,4vw,44px)}
+.a2-exam-page[data-view="hub"] .a2-hub-breadcrumbs{max-width:1050px;margin:clamp(18px,3vw,30px) auto 0}
+.a2-exam-page[data-view="hub"] .a2-hub-shell{max-width:1050px;min-height:0;margin:0 auto;padding:clamp(20px,3vw,32px) 0 0}
+.a2-exam-page[data-view="hub"] .hub-heading{display:block;margin:0 0 24px}
+.a2-exam-page[data-view="hub"] .hub-heading .eyebrow{margin:0 0 10px}
+.a2-exam-page[data-view="hub"] .hub-heading h1{font-size:clamp(1.9rem,4vw,2.5rem);line-height:1.2;letter-spacing:-.03em;margin:0;max-width:100%;overflow-wrap:anywhere}
+.a2-exam-page[data-view="hub"] .hub-information-card{min-height:120px;padding:clamp(18px,3vw,28px);gap:clamp(14px,2.5vw,24px)}
+.a2-exam-page[data-view="hub"] .hub-information-card>div{min-width:0}
+.a2-exam-page[data-view="hub"] .hub-information-card h2{line-height:1.25;font-size:clamp(1.15rem,2.6vw,1.6rem)}
+.a2-exam-page[data-view="hub"] .hub-practice{margin-top:28px}
+.a2-exam-page[data-view="hub"] .hub-module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.a2-exam-page[data-view="hub"] .hub-module-card{min-height:158px;min-width:0;padding:clamp(16px,2.8vw,25px);overflow-wrap:anywhere}
+.a2-exam-page[data-view="hub"] .hub-module-card h3{line-height:1.25}
+.a2-exam-page[data-view="hub"] .hub-module-card .skill-translation{line-height:1.5}
+.a2-exam-page .a2-mock-shortcut{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid #d5e2cb}
+.a2-exam-page .a2-mock-shortcut p{margin:0;font-size:.94rem}
+.a2-exam-page .a2-mock-link{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:1px solid #b5c9ad;border-radius:10px;background:#edf4e7;color:#264b33;font-weight:650;text-decoration:none;overflow-wrap:anywhere}
+.a2-exam-page .a2-mock-link:hover{background:#e2efd7}
+@media(max-width:600px){.a2-exam-page[data-view="hub"] .hub-module-grid{gap:12px}.a2-exam-page[data-view="hub"] .hub-module-card{min-height:142px;padding:14px}.a2-exam-page[data-view="hub"] .hub-module-card h3{font-size:clamp(17px,4.7vw,22px)}.a2-exam-page[data-view="hub"] .hub-module-card .skill-translation{font-size:.88rem}.a2-exam-page[data-view="hub"] .hub-information-card{align-items:flex-start}.a2-exam-page .a2-mock-shortcut{align-items:flex-start}}
+@media(max-width:350px){.a2-exam-page[data-view="hub"] .hub-module-grid{grid-template-columns:minmax(0,1fr)}}
