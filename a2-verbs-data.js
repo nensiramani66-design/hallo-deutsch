@@ -370,6 +370,12 @@ window.A2_VERBS = [
       "strong",
       "separable",
       "preposition"
+    ],
+    "usageI18n": [
+      "in + accusative (destination)",
+      "in + Akk. (destination)",
+      "in + Akkusativ (गंतव्य)",
+      "in + Akkusativ (ગંતવ્ય)"
     ]
   },
   {
@@ -423,6 +429,12 @@ window.A2_VERBS = [
     "tags": [
       "strong",
       "separable"
+    ],
+    "usageI18n": [
+      "Accusative (item); dative (recipient)",
+      "Akk.; Dat. (recipient)",
+      "वस्तु Akkusativ में; प्राप्तकर्ता Dativ में",
+      "વસ્તુ Akkusativમાં; પ્રાપ્તકર્તા Dativમાં"
     ]
   },
   {
@@ -858,6 +870,12 @@ window.A2_VERBS = [
       "regular",
       "reflexive",
       "preposition"
+    ],
+    "usageI18n": [
+      "auf + accusative (looking forward); über + accusative (pleased about something)",
+      "auf + Akk. (Zukunft); über + Akk. (Anlass/Gegenwart/Vergangenheit)",
+      "auf + Akkusativ (आने वाली बात की खुशी); über + Akkusativ (किसी बात पर खुशी)",
+      "auf + Akkusativ (આવનારી બાબતની ખુશી); über + Akkusativ (કોઈ બાબતથી ખુશી)"
     ]
   },
   {
@@ -967,8 +985,8 @@ window.A2_VERBS = [
     "meaning": [
       "borrow; lend",
       "etwas für eine begrenzte Zeit nehmen oder geben",
-      "उधार लेना",
-      "ઉધાર લેવું"
+      "उधार लेना या देना",
+      "ઉધાર લેવું અથવા આપવું"
     ],
     "forms": [
       "leihe aus",
@@ -985,6 +1003,12 @@ window.A2_VERBS = [
     "tags": [
       "strong",
       "separable"
+    ],
+    "usageI18n": [
+      "Borrow: sich (dative) etwas ausleihen. Lend: jemandem (dative) etwas ausleihen.",
+      "sich (Dat.) etwas ausleihen = borrow; jemandem (Dat.) etwas ausleihen = lend",
+      "उधार लेना: sich (Dativ) etwas ausleihen। उधार देना: jemandem (Dativ) etwas ausleihen।",
+      "ઉધાર લેવું: sich (Dativ) etwas ausleihen. ઉધાર આપવું: jemandem (Dativ) etwas ausleihen."
     ]
   },
   {
@@ -993,8 +1017,8 @@ window.A2_VERBS = [
     "meaning": [
       "terminate a contract; resign",
       "einen Vertrag beenden oder eine Arbeitsstelle aufgeben",
-      "अनुबंध समाप्त करना",
-      "કરાર સમાપ્ત કરવો"
+      "अनुबंध समाप्त करना या नौकरी छोड़ना",
+      "કરાર સમાપ્ત કરવો અથવા નોકરી છોડવી"
     ],
     "forms": [
       "kündige",
@@ -1010,6 +1034,12 @@ window.A2_VERBS = [
     "usage": "einen Vertrag (Akk.) kündigen; ohne Objekt: eine Arbeitsstelle aufgeben",
     "tags": [
       "regular"
+    ],
+    "usageI18n": [
+      "Terminate a contract (accusative); without object: resign from a job.",
+      "einen Vertrag (Akk.) kündigen; ohne Objekt: eine Arbeitsstelle aufgeben",
+      "अनुबंध समाप्त करना (Akkusativ); बिना कर्म के: नौकरी छोड़ना।",
+      "કરાર સમાપ્ત કરવો (Akkusativ); કર્મ વિના: નોકરી છોડવી."
     ]
   },
   {
@@ -1086,6 +1116,12 @@ window.A2_VERBS = [
     "tags": [
       "regular",
       "preposition"
+    ],
+    "usageI18n": [
+      "Answer someone (dative); answer a question (auf + accusative).",
+      "jemandem (Dat.) antworten; auf + Akk.",
+      "किसी व्यक्ति को जवाब देना (Dativ); किसी प्रश्न का जवाब देना (auf + Akkusativ)।",
+      "કોઈ વ્યક્તિને જવાબ આપવો (Dativ); પ્રશ્નનો જવાબ આપવો (auf + Akkusativ)."
     ]
   },
   {
@@ -1313,6 +1349,12 @@ window.A2_VERBS = [
     "tags": [
       "regular",
       "preposition"
+    ],
+    "usageI18n": [
+      "Thank someone (dative) for something (für + accusative).",
+      "jemandem (Dat.) für etwas (Akk.) danken",
+      "किसी व्यक्ति को (Dativ) किसी बात के लिए (für + Akkusativ) धन्यवाद देना।",
+      "કોઈ વ્યક્તિનો (Dativ) કોઈ બાબત માટે (für + Akkusativ) આભાર માનવો."
     ]
   },
   {
@@ -2740,6 +2782,12 @@ window.A2_VERBS = [
     "usage": "etwas trocknen: hat getrocknet; etwas trocknet: ist getrocknet (intransitive)",
     "tags": [
       "regular"
+    ],
+    "usageI18n": [
+      "Transitive: hat getrocknet; intransitive: ist getrocknet (became dry).",
+      "etwas trocknen: hat getrocknet; etwas trocknet: ist getrocknet (intransitive)",
+      "सकर्मक: hat getrocknet; अकर्मक: ist getrocknet (सूख गया)।",
+      "સકર્મક: hat getrocknet; અકર્મક: ist getrocknet (સુકાઈ ગયું)."
     ]
   },
   {
@@ -2890,6 +2938,12 @@ window.A2_VERBS = [
     "usage": "Bei Ortswechsel meist sein: Ich bin nach Hause gefahren. Transitiver Gebrauch kann haben verlangen: Ich habe das Auto gefahren.",
     "tags": [
       "strong"
+    ],
+    "usageI18n": [
+      "Movement to a destination usually takes sein. Transitive uses may take haben: Ich habe das Auto gefahren.",
+      "Bei Ortswechsel meist sein: Ich bin nach Hause gefahren. Transitiver Gebrauch kann haben verlangen: Ich habe das Auto gefahren.",
+      "स्थान परिवर्तन में सामान्यतः sein; सकर्मक प्रयोग में haben आ सकता है: Ich habe das Auto gefahren.",
+      "સ્થળ બદલવામાં સામાન્ય રીતે sein; સકર્મક પ્રયોગમાં haben આવી શકે છે: Ich habe das Auto gefahren."
     ]
   },
   {
@@ -3316,6 +3370,12 @@ window.A2_VERBS = [
     "usage": "Mit Infinitiv: Ersatzinfinitiv. Ich habe ihn gehen lassen.",
     "tags": [
       "strong"
+    ],
+    "usageI18n": [
+      "With another infinitive use the replacement infinitive: Ich habe ihn gehen lassen.",
+      "Mit Infinitiv: Ersatzinfinitiv. Ich habe ihn gehen lassen.",
+      "दूसरी क्रिया के Infinitiv के साथ Ersatzinfinitiv आता है: Ich habe ihn gehen lassen.",
+      "બીજા Infinitiv સાથે Ersatzinfinitiv વપરાય છે: Ich habe ihn gehen lassen."
     ]
   },
   {
@@ -3566,6 +3626,12 @@ window.A2_VERBS = [
     "usage": "Richtung: ist geschwommen; je nach Gebrauch auch hat geschwommen.",
     "tags": [
       "strong"
+    ],
+    "usageI18n": [
+      "Movement towards a destination: ist geschwommen; in some uses, hat geschwommen is also possible.",
+      "Richtung: ist geschwommen; je nach Gebrauch auch hat geschwommen.",
+      "गंतव्य की ओर गति: ist geschwommen; कुछ प्रयोगों में hat geschwommen भी संभव है।",
+      "ગંતવ્ય તરફ ગતિ: ist geschwommen; કેટલાક પ્રયોગોમાં hat geschwommen પણ શક્ય છે."
     ]
   },
   {
@@ -3767,6 +3833,12 @@ window.A2_VERBS = [
     "usage": "Allein: hat gekonnt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe gestern arbeiten können.",
     "tags": [
       "modal"
+    ],
+    "usageI18n": [
+      "Standalone: hat gekonnt. With another infinitive, usually use the replacement infinitive: Ich habe gestern arbeiten können.",
+      "Allein: hat gekonnt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe gestern arbeiten können.",
+      "अकेले: hat gekonnt। दूसरी क्रिया के Infinitiv के साथ सामान्यतः Ersatzinfinitiv: Ich habe gestern arbeiten können.",
+      "એકલા: hat gekonnt. બીજા Infinitiv સાથે સામાન્ય રીતે Ersatzinfinitiv: Ich habe gestern arbeiten können."
     ]
   },
   {
@@ -3792,6 +3864,12 @@ window.A2_VERBS = [
     "usage": "Allein: hat gemusst. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe gestern arbeiten müssen.",
     "tags": [
       "modal"
+    ],
+    "usageI18n": [
+      "Standalone: hat gemusst. With another infinitive, usually use the replacement infinitive: Ich habe gestern arbeiten müssen.",
+      "Allein: hat gemusst. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe gestern arbeiten müssen.",
+      "अकेले: hat gemusst। दूसरी क्रिया के Infinitiv के साथ सामान्यतः Ersatzinfinitiv: Ich habe gestern arbeiten müssen.",
+      "એકલા: hat gemusst. બીજા Infinitiv સાથે સામાન્ય રીતે Ersatzinfinitiv: Ich habe gestern arbeiten müssen."
     ]
   },
   {
@@ -3817,6 +3895,12 @@ window.A2_VERBS = [
     "usage": "Allein: hat gedurft. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe dort parken dürfen.",
     "tags": [
       "modal"
+    ],
+    "usageI18n": [
+      "Standalone: hat gedurft. With another infinitive, usually use the replacement infinitive: Ich habe dort parken dürfen.",
+      "Allein: hat gedurft. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe dort parken dürfen.",
+      "अकेले: hat gedurft। दूसरी क्रिया के Infinitiv के साथ सामान्यतः Ersatzinfinitiv: Ich habe dort parken dürfen.",
+      "એકલા: hat gedurft. બીજા Infinitiv સાથે સામાન્ય રીતે Ersatzinfinitiv: Ich habe dort parken dürfen."
     ]
   },
   {
@@ -3842,6 +3926,12 @@ window.A2_VERBS = [
     "usage": "Allein: hat gesollt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe den Raum vorbereiten sollen.",
     "tags": [
       "modal"
+    ],
+    "usageI18n": [
+      "Standalone: hat gesollt. With another infinitive, usually use the replacement infinitive: Ich habe den Raum vorbereiten sollen.",
+      "Allein: hat gesollt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe den Raum vorbereiten sollen.",
+      "अकेले: hat gesollt। दूसरी क्रिया के Infinitiv के साथ सामान्यतः Ersatzinfinitiv: Ich habe den Raum vorbereiten sollen.",
+      "એકલા: hat gesollt. બીજા Infinitiv સાથે સામાન્ય રીતે Ersatzinfinitiv: Ich habe den Raum vorbereiten sollen."
     ]
   },
   {
@@ -3867,6 +3957,12 @@ window.A2_VERBS = [
     "usage": "Allein: hat gewollt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Wir haben einen Kurs besuchen wollen.",
     "tags": [
       "modal"
+    ],
+    "usageI18n": [
+      "Standalone: hat gewollt. With another infinitive, usually use the replacement infinitive: Wir haben einen Kurs besuchen wollen.",
+      "Allein: hat gewollt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Wir haben einen Kurs besuchen wollen.",
+      "अकेले: hat gewollt। दूसरी क्रिया के Infinitiv के साथ सामान्यतः Ersatzinfinitiv: Wir haben einen Kurs besuchen wollen.",
+      "એકલા: hat gewollt. બીજા Infinitiv સાથે સામાન્ય રીતે Ersatzinfinitiv: Wir haben einen Kurs besuchen wollen."
     ]
   },
   {
@@ -3892,6 +3988,12 @@ window.A2_VERBS = [
     "usage": "Allein: hat gemocht. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Er hat nicht kommen mögen. Allein: Ich habe das Essen gemocht.",
     "tags": [
       "modal"
+    ],
+    "usageI18n": [
+      "Standalone: hat gemocht. With another infinitive, usually use the replacement infinitive: Er hat nicht kommen mögen.",
+      "Allein: hat gemocht. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Er hat nicht kommen mögen. Allein: Ich habe das Essen gemocht.",
+      "अकेले: hat gemocht। दूसरी क्रिया के Infinitiv के साथ सामान्यतः Ersatzinfinitiv: Er hat nicht kommen mögen.",
+      "એકલા: hat gemocht. બીજા Infinitiv સાથે સામાન્ય રીતે Ersatzinfinitiv: Er hat nicht kommen mögen."
     ]
   },
   {

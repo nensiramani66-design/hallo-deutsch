@@ -111,8 +111,8 @@ window.a2Chapters = {
         "id": "a2-1-021"
       },
       {
-        "german": "fett (z. B. Fettdruck)",
-        "english": "fat; bold (e.g. bold type)",
+        "german": "fett gedruckt",
+        "english": "printed in bold",
         "id": "a2-1-022",
         "previousGerman": "fett"
       },
