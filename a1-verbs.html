@@ -8,6 +8,35 @@
   <link rel="stylesheet" href="a1-verbs.css?v=a1qa4">
   <link rel="stylesheet" href="site-i18n.css?v=1">
   <script src="a1-i18n.js?v=1" defer></script>
+  <style>
+    /* Page-local banner: other verb pages and shared styles remain unchanged. */
+    .essential-verbs-banner {
+      display:grid; grid-template-columns:52px minmax(0,1fr) auto; align-items:center;
+      gap:20px; margin:24px 0 0; padding:16px 22px; min-height:84px;
+      border:1px solid #a9d77c; border-radius:17px;
+      background:linear-gradient(120deg,#f1f7e9,#deedda);
+      color:#123e2d; text-decoration:none; box-shadow:0 12px 30px rgba(4,25,27,.16);
+      transition:background .18s,box-shadow .18s,transform .18s;
+    }
+    .essential-verbs-banner:link,.essential-verbs-banner:visited{color:#123e2d;text-decoration:none}
+    .essential-verbs-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:#125c39;color:#fff}
+    .essential-verbs-copy{min-width:0;padding-left:18px;border-left:1px solid #a8c9a1;font-size:clamp(15px,1.55vw,18px);font-weight:750;line-height:1.55;overflow-wrap:anywhere}
+    .essential-verbs-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:10px;background:#125c39;color:#fff;font-size:14px;font-weight:800;line-height:1.3;text-align:center}
+    .essential-verbs-action>span[class^="essential-cta-"]{display:none}
+    .essential-verbs-action .essential-cta-en{display:inline!important}
+    html:is([lang="de"],[lang="hi"],[lang="gu"]) .essential-verbs-action .essential-cta-en{display:none!important}
+    html[lang="de"] .essential-verbs-action .essential-cta-de,html[lang="hi"] .essential-verbs-action .essential-cta-hi,html[lang="gu"] .essential-verbs-action .essential-cta-gu{display:inline}
+    .essential-verbs-banner:hover{background:#e8f4e1;box-shadow:0 16px 36px rgba(4,25,27,.24);transform:translateY(-2px)}
+    .essential-verbs-banner:hover .essential-verbs-action{background:#0d4930}
+    .essential-verbs-banner:focus-visible{outline:3px solid #d5f8b7;outline-offset:4px}
+    @media(max-width:600px){
+      .essential-verbs-banner{grid-template-columns:44px minmax(0,1fr);gap:12px;padding:15px;margin-top:18px}
+      .essential-verbs-icon{width:44px;height:44px;align-self:start}
+      .essential-verbs-copy{padding-left:12px;font-size:15px}
+      .essential-verbs-action{grid-column:2;justify-self:start;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+    }
+    @media(prefers-reduced-motion:reduce){.essential-verbs-banner{transition:none}.essential-verbs-banner:hover{transform:none}}
+  </style>
 </head>
 <body class="verb-site">
   <main class="verbs-shell">
@@ -35,7 +64,15 @@
         <span class="category-arrow" aria-hidden="true">→</span>
       </a>
     </section>
-    <p class="intro-copy"><a href="a1-grammar.html">Start with essential verbs: sein, haben and modal verbs (grammar chapters 3 and 10).</a></p>
+    <a class="essential-verbs-banner" href="a1-grammar.html">
+      <span class="essential-verbs-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Z"/><path d="M12 6v14"/></svg>
+      </span>
+      <span class="essential-verbs-copy">Start with essential verbs: sein, haben and modal verbs (grammar chapters 3 and 10).</span>
+      <span class="essential-verbs-action" aria-hidden="true" translate="no">
+        <span class="essential-cta-en">Open now</span><span class="essential-cta-de">Jetzt öffnen</span><span class="essential-cta-hi">अभी खोलें</span><span class="essential-cta-gu">હમણાં ખોલો</span><span aria-hidden="true">→</span>
+      </span>
+    </a>
     <footer class="verbs-footer">Small steps make confident German.</footer>
   </main>
 </body>
