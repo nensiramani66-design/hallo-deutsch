@@ -15,6 +15,26 @@ window.HALLO_A2_GRAMMAR = [
         "Wir sind früh losgefahren.",
         "Der Bus hat angekommen.",
         "Der Bus ist angekommen."
+      ],
+      [
+        "Hilfsverben",
+        "Choose sein for many verbs of movement to a destination or change of state; choose haben for most other verbs.",
+        "Bei vielen Orts- und Zustandsveränderungen steht sein, sonst meist haben.",
+        "स्थान या अवस्था बदलने वाली कई क्रियाओं में sein, बाकी अधिकांश में haben आता है।",
+        "સ્થળ કે સ્થિતિ બદલતી ઘણી ક્રિયાઓમાં sein, બાકીની મોટાભાગની ક્રિયાઓમાં haben આવે છે.",
+        "Wir sind angekommen.",
+        "Ich bin die Rechnung bezahlt.",
+        "Ich habe die Rechnung bezahlt."
+      ],
+      [
+        "Partizip II",
+        "Separable prefixes usually take ge between prefix and stem. Inseparable prefixes and verbs ending in -ieren do not take ge.",
+        "Bei trennbaren Verben steht ge meist zwischen Vorsilbe und Stamm. Untrennbare Verben und Verben auf -ieren haben kein ge.",
+        "वियोज्य क्रियाओं में ge बीच में आता है; अवियोज्य और -ieren वाली क्रियाओं में ge नहीं आता।",
+        "વિભાજ્ય ક્રિયામાં ge વચ્ચે આવે છે; અવિભાજ્ય અને -ieren વાળી ક્રિયામાં ge આવતું નથી.",
+        "Sie hat angerufen und telefoniert.",
+        "Er hat getelefoniert.",
+        "Er hat telefoniert."
       ]
     ],
     [
@@ -23,70 +43,70 @@ window.HALLO_A2_GRAMMAR = [
         "hat",
         "ist",
         "haben",
-        0
+        1
       ],
       [
         "Die Gäste ___ schon angekommen.",
         "sind",
         "haben",
         "ist",
-        0
+        1
       ],
       [
         "Ich ___ die Rechnung bezahlt.",
         "habe",
         "bin",
         "hat",
-        0
+        1
       ],
       [
         "Mila hat das Fenster ___.",
         "geöffnet",
         "geöffnen",
         "öffnen",
-        0
+        2
       ],
       [
         "Wir sind gestern nach Ulm ___.",
         "gefahren",
         "gefahrt",
         "fahren",
-        0
+        2
       ],
       [
         "Er hat das Paket ___.",
         "abgeholt",
         "geabholt",
         "abholen",
-        0
+        2
       ],
       [
         "Sie hat die Reise ___.",
         "gebucht",
         "gebuchen",
         "bucht",
-        0
+        2
       ],
       [
         "Das Kind ist schnell ___.",
         "eingeschlafen",
         "eingeschlaft",
         "einschlafen",
-        0
+        2
       ],
       [
         "Ihr ___ die Küche aufgeräumt.",
         "habt",
         "seid",
         "hat",
-        0
+        1
       ],
       [
         "Ich habe gestern lange ___.",
         "telefoniert",
         "getelefoniert",
         "telefonieren",
-        0
+        2
       ]
     ]
   ],
@@ -106,6 +126,26 @@ window.HALLO_A2_GRAMMAR = [
         "Ich musste gestern länger bleiben.",
         "Ich musste gearbeitet.",
         "Ich musste arbeiten."
+      ],
+      [
+        "sein und haben",
+        "War and hatte must agree with the subject; wir/sie use waren and hatten.",
+        "War und hatte werden nach dem Subjekt konjugiert; wir/sie: waren und hatten.",
+        "war और hatte कर्ता के अनुसार बदलते हैं; wir/sie के साथ waren और hatten।",
+        "war અને hatte કર્તા પ્રમાણે બદલાય છે; wir/sie સાથે waren અને hatten.",
+        "Wir waren müde.",
+        "Wir war müde.",
+        "Wir waren müde."
+      ],
+      [
+        "Modalverben",
+        "A past modal verb is followed by a bare infinitive, normally at the end of the clause.",
+        "Ein Modalverb im Präteritum steht mit einem Infinitiv ohne zu am Satzende.",
+        "भूतकाल की modal क्रिया के साथ बिना zu का infinitive अंत में आता है।",
+        "ભૂતકાળની modal ક્રિયા સાથે zu વગરનો infinitive અંતે આવે છે.",
+        "Ich musste länger arbeiten.",
+        "Ich musste länger gearbeitet.",
+        "Ich musste länger arbeiten."
       ]
     ],
     [
@@ -114,70 +154,70 @@ window.HALLO_A2_GRAMMAR = [
         "waren",
         "war",
         "wäre",
-        0
+        1
       ],
       [
         "Gestern ___ ich krank.",
         "war",
         "waren",
         "wart",
-        0
+        1
       ],
       [
         "Wir ___ früher keine Waschmaschine.",
         "hatten",
         "hatte",
         "hattet",
-        0
+        1
       ],
       [
         "Du ___ gestern nicht arbeiten.",
         "musstest",
         "musste",
         "mussten",
-        0
+        2
       ],
       [
         "Ihr ___ früher nach Hause gehen.",
         "durftet",
         "durfte",
         "durften",
-        0
+        2
       ],
       [
         "Er ___ das Fenster öffnen, aber es war kaputt.",
         "wollte",
         "wollten",
         "wolltest",
-        0
+        2
       ],
       [
         "Ich konnte den Schlüssel nicht ___.",
         "finden",
         "gefunden",
         "finde",
-        0
+        2
       ],
       [
         "Die Kinder ___ im Urlaub viel Freizeit.",
         "hatten",
         "hatte",
         "hattest",
-        0
+        1
       ],
       [
         "Frau Klein, ___ Sie gestern im Büro?",
         "waren",
         "war",
         "wart",
-        0
+        1
       ],
       [
         "Wir ___ früher jeden Samstag helfen.",
         "mussten",
         "musste",
         "musstet",
-        0
+        2
       ]
     ]
   ],
@@ -197,6 +237,26 @@ window.HALLO_A2_GRAMMAR = [
         "Ich wasche mir die Hände.",
         "Wir freuen sich auf morgen.",
         "Wir freuen uns auf morgen."
+      ],
+      [
+        "Akkusativpronomen",
+        "Use mich, dich, sich, uns, euch, sich for accusative reflexive verbs.",
+        "Bei reflexiven Verben im Akkusativ stehen mich, dich, sich, uns, euch, sich.",
+        "Akkusativ में mich, dich, sich, uns, euch, sich का प्रयोग करें।",
+        "Akkusativમાં mich, dich, sich, uns, euch, sich વાપરો.",
+        "Ich freue mich auf morgen.",
+        "Ich freue mir auf morgen.",
+        "Ich freue mich auf morgen."
+      ],
+      [
+        "Dativpronomen",
+        "When a body part or clothing is the accusative object, the reflexive pronoun is often dative.",
+        "Ist ein Körperteil oder Kleidungsstück das Akkusativobjekt, steht das Reflexivpronomen oft im Dativ.",
+        "शरीर के अंग या कपड़े के Akkusativ होने पर reflexive सर्वनाम अक्सर Dativ में आता है।",
+        "શરીરના અંગ કે કપડું Akkusativમાં હોય ત્યારે reflexive સર્વનામ ઘણી વાર Dativમાં આવે છે.",
+        "Du putzt dir die Zähne.",
+        "Du putzt dich die Zähne.",
+        "Du putzt dir die Zähne."
       ]
     ],
     [
@@ -205,70 +265,70 @@ window.HALLO_A2_GRAMMAR = [
         "sich",
         "mir",
         "euch",
-        0
+        1
       ],
       [
         "Ich habe ___ für den Kurs angemeldet.",
         "mich",
         "mir",
         "sich",
-        0
+        1
       ],
       [
         "Freust du ___ auf die Ferien?",
         "dich",
         "dir",
         "euch",
-        0
+        1
       ],
       [
         "Wir treffen ___ vor dem Museum.",
         "uns",
         "sich",
         "euch",
-        0
+        1
       ],
       [
         "Ihr müsst ___ beeilen.",
         "euch",
         "uns",
         "sich",
-        0
+        1
       ],
       [
         "Paul wäscht ___ das Gesicht.",
         "sich",
         "ihn",
         "ihm",
-        0
+        2
       ],
       [
         "Ich ziehe ___ eine Jacke an.",
         "mir",
         "mich",
         "sich",
-        0
+        2
       ],
       [
         "Du solltest ___ die Zähne putzen.",
         "dir",
         "dich",
         "mir",
-        0
+        2
       ],
       [
         "Die Nachbarn haben ___ entschuldigt.",
         "sich",
         "uns",
         "euch",
-        0
+        1
       ],
       [
         "Wir erholen ___ am Wochenende.",
         "uns",
         "euch",
         "sich",
-        0
+        1
       ]
     ]
   ],
@@ -288,6 +348,26 @@ window.HALLO_A2_GRAMMAR = [
         "Wir warten auf den Techniker.",
         "Ich warte für den Bus.",
         "Ich warte auf den Bus."
+      ],
+      [
+        "Feste Präpositionen",
+        "Memorize the verb with its preposition: warten auf, denken an, sich kümmern um.",
+        "Lerne das Verb mit seiner festen Präposition: warten auf, denken an, sich kümmern um.",
+        "क्रिया के साथ उसका निश्चित पूर्वसर्ग याद करें।",
+        "ક્રિયા સાથે તેનો નિશ્ચિત પૂર્વસર્ગ યાદ રાખો.",
+        "Ich kümmere mich um den Hund.",
+        "Ich kümmere mich für den Hund.",
+        "Ich kümmere mich um den Hund."
+      ],
+      [
+        "Kasus",
+        "The verb-preposition combination determines the case: teilnehmen an + dative, warten auf + accusative.",
+        "Die Verbindung bestimmt den Kasus: teilnehmen an + Dativ, warten auf + Akkusativ.",
+        "क्रिया और पूर्वसर्ग का मेल case तय करता है: teilnehmen an + Dativ।",
+        "ક્રિયા અને પૂર્વસર્ગનું જોડાણ case નક્કી કરે છે: teilnehmen an + Dativ.",
+        "Sie nimmt an einem Kurs teil.",
+        "Sie nimmt an einen Kurs teil.",
+        "Sie nimmt an einem Kurs teil."
       ]
     ],
     [
@@ -296,70 +376,70 @@ window.HALLO_A2_GRAMMAR = [
         "an",
         "auf",
         "für",
-        0
+        1
       ],
       [
         "Sie interessiert sich ___ moderne Kunst.",
         "für",
         "mit",
         "bei",
-        0
+        1
       ],
       [
         "Wir sprechen ___ dem Hausmeister.",
         "mit",
         "für",
         "auf",
-        0
+        1
       ],
       [
         "Er denkt oft ___ seine Familie.",
         "an",
         "mit",
         "bei",
-        0
+        1
       ],
       [
         "Ich freue mich ___ den Besuch morgen.",
         "auf",
         "mit",
         "bei",
-        0
+        1
       ],
       [
         "Sie hat sich ___ das Geschenk gefreut.",
         "über",
         "mit",
         "bei",
-        0
+        1
       ],
       [
         "Wir kümmern uns ___ die Katze.",
         "um",
         "an",
         "mit",
-        0
+        1
       ],
       [
         "Ich bewerbe mich ___ eine Stelle.",
         "um",
         "mit",
         "an",
-        0
+        1
       ],
       [
         "Er wartet auf ___ Antwort.",
         "eine",
         "einer",
         "einem",
-        0
+        2
       ],
       [
         "Sie nimmt an ___ Workshop teil.",
         "einem",
         "einen",
         "ein",
-        0
+        2
       ]
     ]
   ],
@@ -379,6 +459,26 @@ window.HALLO_A2_GRAMMAR = [
         "Sie gibt ihrem Bruder den Schlüssel.",
         "Ich gebe ihn das Geld.",
         "Ich gebe ihm das Geld."
+      ],
+      [
+        "Empfänger und Sache",
+        "Ask wem for the recipient and was/wen for the direct object.",
+        "Frage wem nach dem Empfänger und was/wen nach dem Akkusativobjekt.",
+        "प्राप्तकर्ता के लिए wem और सीधे कर्म के लिए was/wen पूछें।",
+        "મેળવનાર માટે wem અને સીધા કર્મ માટે was/wen પૂછો.",
+        "Ich schenke dem Kind ein Buch.",
+        "Ich schenke das Kind ein Buch.",
+        "Ich schenke dem Kind ein Buch."
+      ],
+      [
+        "Personalpronomen",
+        "With two unstressed pronouns, the accusative pronoun usually precedes the dative pronoun.",
+        "Bei zwei unbetonten Personalpronomen steht meist Akkusativ vor Dativ.",
+        "दो बिना बल वाले सर्वनामों में Akkusativ अक्सर Dativ से पहले आता है।",
+        "બે ભાર વિનાના સર્વનામમાં Akkusativ સામાન્ય રીતે Dativ પહેલાં આવે છે.",
+        "Ich gebe es dir.",
+        "Ich gebe dir es.",
+        "Ich gebe es dir."
       ]
     ],
     [
@@ -387,70 +487,70 @@ window.HALLO_A2_GRAMMAR = [
         "der",
         "die",
         "den",
-        0
+        1
       ],
       [
         "Ich bringe ___ Nachbarn das Paket. (der Nachbar)",
         "dem",
         "den",
         "der",
-        0
+        1
       ],
       [
         "Sie schenkt ihrer Tante ___ Schal. (der Schal)",
         "einen",
         "einem",
         "ein",
-        0
+        1
       ],
       [
         "Der Arzt erklärt ___ Patienten die Übung. (der Patient)",
         "dem",
         "den",
         "der",
-        0
+        1
       ],
       [
         "Wo ist die Rechnung? Ich schicke ___ dir.",
         "sie",
         "ihr",
         "ihnen",
-        0
+        2
       ],
       [
         "Kannst du ___ bitte den Weg zeigen? (ich)",
         "mir",
         "mich",
         "mein",
-        0
+        2
       ],
       [
         "Der Vater liest ___ Kind eine Geschichte vor.",
         "dem",
         "das",
         "den",
-        0
+        1
       ],
       [
         "Ich gebe meiner Kollegin ___ Stift.",
         "einen",
         "einem",
         "einer",
-        0
+        1
       ],
       [
         "Kennst du Max? Ich leihe ___ mein Fahrrad.",
         "ihm",
         "ihn",
         "er",
-        0
+        2
       ],
       [
         "Wo sind die Schlüssel? Ich gebe ___ ihr.",
         "sie",
         "ihnen",
         "ihr",
-        0
+        2
       ]
     ]
   ],
@@ -470,6 +570,26 @@ window.HALLO_A2_GRAMMAR = [
         "Die Jacke hängt an der Tür. Ich hänge sie an die Tür.",
         "Das Bild hängt an die Wand.",
         "Das Bild hängt an der Wand."
+      ],
+      [
+        "Wo?",
+        "A fixed location after a two-way preposition takes dative.",
+        "Ein fester Ort nach einer Wechselpräposition verlangt Dativ.",
+        "स्थिर स्थान के लिए Dativ आता है।",
+        "સ્થિર સ્થળ માટે Dativ આવે છે.",
+        "Die Tasche steht neben dem Tisch.",
+        "Die Tasche steht neben den Tisch.",
+        "Die Tasche steht neben dem Tisch."
+      ],
+      [
+        "Wohin?",
+        "A destination or new spatial relation takes accusative.",
+        "Ein Ziel oder eine neue räumliche Beziehung verlangt Akkusativ.",
+        "गंतव्य या नई स्थानिक स्थिति के लिए Akkusativ आता है।",
+        "ગંતવ્ય કે નવી સ્થાનિક સ્થિતિ માટે Akkusativ આવે છે.",
+        "Ich stelle die Tasche neben den Tisch.",
+        "Ich stelle die Tasche neben dem Tisch.",
+        "Ich stelle die Tasche neben den Tisch."
       ]
     ],
     [
@@ -478,70 +598,70 @@ window.HALLO_A2_GRAMMAR = [
         "dem",
         "den",
         "des",
-        0
+        1
       ],
       [
         "Ich stelle den Korb neben ___ Schrank.",
         "den",
         "dem",
         "des",
-        0
+        2
       ],
       [
         "Der Korb steht neben ___ Schrank.",
         "dem",
         "den",
         "der",
-        0
+        1
       ],
       [
         "Wir gehen in ___ Bibliothek.",
         "die",
         "der",
         "dem",
-        0
+        2
       ],
       [
         "Sie arbeitet in ___ Bibliothek.",
         "der",
         "die",
         "den",
-        0
+        1
       ],
       [
         "Die Katze schläft unter ___ Sofa.",
         "dem",
         "das",
         "den",
-        0
+        1
       ],
       [
         "Ich schiebe die Kiste unter ___ Sofa.",
         "das",
         "dem",
         "der",
-        0
+        2
       ],
       [
         "Er hängt das Poster über ___ Bett.",
         "das",
         "dem",
         "der",
-        0
+        2
       ],
       [
         "Das Poster hängt über ___ Bett.",
         "dem",
         "das",
         "die",
-        0
+        1
       ],
       [
         "Die Kinder spielen auf ___ Hof.",
         "dem",
         "den",
         "der",
-        0
+        1
       ]
     ]
   ],
@@ -561,6 +681,26 @@ window.HALLO_A2_GRAMMAR = [
         "Wir wohnen in einer kleinen Wohnung.",
         "Ich suche einen heller Raum.",
         "Ich suche einen hellen Raum."
+      ],
+      [
+        "Mit bestimmtem Artikel",
+        "After der/die/das, the adjective usually ends in -e or -en.",
+        "Nach der/die/das endet das Adjektiv meistens auf -e oder -en.",
+        "der/die/das के बाद विशेषण में अक्सर -e या -en लगता है।",
+        "der/die/das પછી વિશેષણમાં મોટાભાગે -e અથવા -en આવે છે.",
+        "Die neuen Schuhe sind bequem.",
+        "Die neue Schuhe sind bequem.",
+        "Die neuen Schuhe sind bequem."
+      ],
+      [
+        "Mit ein oder ohne Artikel",
+        "After ein, an adjective may carry the missing gender or case ending; without an article it often carries strong endings.",
+        "Nach ein trägt das Adjektiv bei fehlender Artikelendung die Markierung; ohne Artikel oft starke Endungen.",
+        "ein की अनुपस्थित ending विशेषण लेता है; बिना article अक्सर strong ending आती है।",
+        "einની ગેરહાજર ending વિશેષણ લે છે; article વગર ઘણી વાર strong ending આવે છે.",
+        "Ein kleines Zimmer; kaltes Wasser.",
+        "Ein kleine Zimmer.",
+        "Ein kleines Zimmer."
       ]
     ],
     [
@@ -569,70 +709,70 @@ window.HALLO_A2_GRAMMAR = [
         "gebrauchten",
         "gebrauchter",
         "gebrauchtes",
-        0
+        2
       ],
       [
         "Das ist ein ___ Angebot. (gut)",
         "gutes",
         "gute",
         "guten",
-        0
+        2
       ],
       [
         "Wir kaufen eine ___ Lampe. (neu)",
         "neue",
         "neuen",
         "neuer",
-        0
+        2
       ],
       [
         "Sie trägt einen ___ Mantel. (warm)",
         "warmen",
         "warmer",
         "warmes",
-        0
+        2
       ],
       [
         "Er wohnt in einem ___ Haus. (alt)",
         "alten",
         "altes",
         "alter",
-        0
+        2
       ],
       [
         "Ich spreche mit der ___ Kollegin. (neu)",
         "neuen",
         "neue",
         "neuer",
-        0
+        1
       ],
       [
         "Die ___ Schuhe sind bequem. (schwarz)",
         "schwarzen",
         "schwarze",
         "schwarzer",
-        0
+        1
       ],
       [
         "Ein ___ Bus hält hier. (klein)",
         "kleiner",
         "kleinen",
         "kleines",
-        0
+        2
       ],
       [
         "Wir brauchen ___ Wasser. (kalt)",
         "kaltes",
         "kalte",
         "kalten",
-        0
+        2
       ],
       [
         "Sie sucht ihre ___ Tasche. (rot)",
         "rote",
         "roten",
         "rotes",
-        0
+        2
       ]
     ]
   ],
@@ -652,6 +792,26 @@ window.HALLO_A2_GRAMMAR = [
         "Das Rad ist leichter als das alte.",
         "Das Ticket ist billiger wie das andere.",
         "Das Ticket ist billiger als das andere."
+      ],
+      [
+        "Gleichheit und Unterschied",
+        "Use genauso ... wie for equality and comparative + als for difference.",
+        "Gleichheit: genauso ... wie; Unterschied: Komparativ + als.",
+        "समानता में genauso ... wie और अंतर में Komparativ + als।",
+        "સમાનતામાં genauso ... wie અને તફાવતમાં Komparativ + als.",
+        "Mein Rad ist schneller als deins.",
+        "Mein Rad ist schneller wie deins.",
+        "Mein Rad ist schneller als deins."
+      ],
+      [
+        "Unregelmäßige Formen",
+        "Learn gut–besser–am besten, viel–mehr–am meisten and gern–lieber–am liebsten.",
+        "Lerne gut–besser–am besten, viel–mehr–am meisten und gern–lieber–am liebsten.",
+        "gut–besser–am besten, viel–mehr–am meisten और gern–lieber–am liebsten याद करें।",
+        "gut–besser–am besten, viel–mehr–am meisten અને gern–lieber–am liebsten યાદ રાખો.",
+        "Ich trinke lieber Tee.",
+        "Ich trinke gerner Tee.",
+        "Ich trinke lieber Tee."
       ]
     ],
     [
@@ -660,35 +820,35 @@ window.HALLO_A2_GRAMMAR = [
         "wie",
         "als",
         "ob",
-        0
+        1
       ],
       [
         "Die neue Wohnung ist größer ___ die alte.",
         "als",
         "wie",
         "dass",
-        0
+        1
       ],
       [
         "Mein Koffer ist genauso schwer ___ deiner.",
         "wie",
         "als",
         "ob",
-        0
+        1
       ],
       [
         "Dieser Weg ist ___ als der andere. (kurz)",
         "kürzer",
         "kurz",
         "am kürzesten",
-        0
+        1
       ],
       [
         "Heute schmeckt die Suppe ___. (gut, Komparativ)",
         "besser",
         "guter",
         "am besten",
-        0
+        2
       ],
       [
         "Von allen läuft Lea am ___. (schnell)",
@@ -702,21 +862,21 @@ window.HALLO_A2_GRAMMAR = [
         "mehr",
         "vieler",
         "am meisten",
-        0
+        2
       ],
       [
         "Ich trinke ___ Tee als Kaffee. (gern)",
         "lieber",
         "gerner",
         "am liebsten",
-        0
+        2
       ],
       [
         "Dieser Stuhl ist genauso ___ wie jener. (bequem)",
         "bequem",
         "bequemer",
         "am bequemsten",
-        0
+        1
       ],
       [
         "Von allen Zimmern ist dieses am ___. (hell)",
@@ -743,6 +903,26 @@ window.HALLO_A2_GRAMMAR = [
         "Ich bleibe zu Hause, weil ich Besuch bekomme.",
         "Ich bleibe hier, weil ich bin müde.",
         "Ich bleibe hier, weil ich müde bin."
+      ],
+      [
+        "Nebensatz am Ende",
+        "Place a comma before weil and move the finite verb to the end of the subordinate clause.",
+        "Setze ein Komma vor weil und das finite Verb ans Ende des Nebensatzes.",
+        "weil से पहले comma और आश्रित वाक्य की क्रिया अंत में रखें।",
+        "weil પહેલાં comma અને ગૌણ વાક્યની ક્રિયા અંતે મૂકો.",
+        "Er bleibt hier, weil er krank ist.",
+        "Er bleibt hier, weil er ist krank.",
+        "Er bleibt hier, weil er krank ist."
+      ],
+      [
+        "Nebensatz am Anfang",
+        "If the weil clause comes first, the finite verb of the main clause follows the comma.",
+        "Steht der weil-Satz zuerst, folgt nach dem Komma das finite Verb des Hauptsatzes.",
+        "weil वाला वाक्य पहले हो तो comma के बाद मुख्य क्रिया आती है।",
+        "weil વાક્ય પહેલાં હોય તો comma પછી મુખ્ય ક્રિયા આવે છે.",
+        "Weil es regnet, bleiben wir hier.",
+        "Weil es regnet, wir bleiben hier.",
+        "Weil es regnet, bleiben wir hier."
       ]
     ],
     [
@@ -751,70 +931,70 @@ window.HALLO_A2_GRAMMAR = [
         "muss",
         "müssen",
         "musst",
-        0
+        1
       ],
       [
         "Ich spare Geld, weil ich ein Rad kaufen ___.",
         "möchte",
         "möchten",
         "möchtest",
-        0
+        1
       ],
       [
         "Wir bleiben drinnen, weil es stark ___.",
         "regnet",
         "regnen",
         "regnest",
-        0
+        1
       ],
       [
         "Er kommt nicht, weil er krank ___.",
         "ist",
         "sind",
         "bist",
-        0
+        1
       ],
       [
         "Sie ist müde, weil sie schlecht geschlafen ___.",
         "hat",
         "ist",
         "haben",
-        0
+        1
       ],
       [
         "Ich gehe früh, ___ ich morgen arbeiten muss.",
         "weil",
         "ob",
         "als",
-        0
+        1
       ],
       [
         "Wähle die Wortstellung im weil-Satz.",
         "weil ich den Bus verpasst habe",
         "weil ich habe den Bus verpasst",
         "weil habe ich den Bus verpasst",
-        0
+        1
       ],
       [
         "Wir gehen zu Fuß, weil die Bahn nicht ___.",
         "fährt",
         "fahren",
         "fährst",
-        0
+        1
       ],
       [
         "Sie lernt viel, weil sie die Prüfung bestehen ___.",
         "will",
         "wollen",
         "willst",
-        0
+        1
       ],
       [
         "Weil das Geschäft geschlossen ist, ___ wir morgen wieder.",
         "kommen",
         "wir kommen",
         "kommt",
-        0
+        2
       ]
     ]
   ],
@@ -834,6 +1014,26 @@ window.HALLO_A2_GRAMMAR = [
         "Er sagt, dass der Raum frei ist.",
         "Sie sagt, dass sie kommt morgen.",
         "Sie sagt, dass sie morgen kommt."
+      ],
+      [
+        "Aussagen mit dass",
+        "Dass connects an expressed thought or statement to a subordinate clause.",
+        "Dass verbindet eine Aussage oder einen Gedanken mit einem Nebensatz.",
+        "dass किसी कथन या विचार को आश्रित वाक्य से जोड़ता है।",
+        "dass નિવેદન કે વિચારને ગૌણ વાક્ય સાથે જોડે છે.",
+        "Ich hoffe, dass du Zeit hast.",
+        "Ich hoffe, das du Zeit hast.",
+        "Ich hoffe, dass du Zeit hast."
+      ],
+      [
+        "Verbklammer",
+        "With an auxiliary or modal verb in a dass clause, the finite auxiliary or modal verb comes last.",
+        "Mit Hilfs- oder Modalverb steht die finite Form im dass-Satz am Ende.",
+        "dass में सहायक या modal क्रिया की finite form अंत में आती है।",
+        "dassમાં સહાયક કે modal ક્રિયાનું finite રૂપ અંતે આવે છે.",
+        "Ich weiß, dass er bezahlt hat.",
+        "Ich weiß, dass er hat bezahlt.",
+        "Ich weiß, dass er bezahlt hat."
       ]
     ],
     [
@@ -842,70 +1042,70 @@ window.HALLO_A2_GRAMMAR = [
         "beginnt",
         "beginnen",
         "beginnst",
-        0
+        1
       ],
       [
         "Ich hoffe, dass du Zeit ___.",
         "hast",
         "hat",
         "haben",
-        0
+        1
       ],
       [
         "Er sagt, ___ die Lieferung morgen kommt.",
         "dass",
         "das",
         "ob",
-        0
+        1
       ],
       [
         "Wir glauben, dass der Zug pünktlich ___.",
         "ist",
         "sind",
         "bist",
-        0
+        1
       ],
       [
         "Sie weiß, dass wir die Rechnung bezahlt ___.",
         "haben",
         "hat",
         "sind",
-        0
+        2
       ],
       [
         "Wähle die Wortstellung im dass-Satz.",
         "dass die Kinder draußen spielen",
         "dass spielen die Kinder draußen",
         "dass die Kinder spielen draußen",
-        0
+        1
       ],
       [
         "Ich finde, dass das Zimmer hell ___.",
         "ist",
         "sind",
         "sein",
-        0
+        1
       ],
       [
         "Er erklärt, dass er später anrufen ___.",
         "wird",
         "werden",
         "wirst",
-        0
+        2
       ],
       [
         "Sie hofft, dass ihr mitkommen ___.",
         "könnt",
         "kann",
         "können",
-        0
+        2
       ],
       [
         "Ich denke, dass die Preise bald ___.",
         "steigen",
         "steigt",
         "steigst",
-        0
+        1
       ]
     ]
   ],
@@ -925,6 +1125,26 @@ window.HALLO_A2_GRAMMAR = [
         "Wenn es regnet, bleiben wir drinnen.",
         "Wenn es regnet, wir bleiben hier.",
         "Wenn es regnet, bleiben wir hier."
+      ],
+      [
+        "Bedingung",
+        "Wenn can introduce a condition or a repeated situation.",
+        "Wenn kann eine Bedingung oder eine wiederholte Situation einleiten.",
+        "wenn शर्त या बार-बार होने वाली स्थिति बता सकता है।",
+        "wenn શરત કે વારંવાર બનતી સ્થિતિ બતાવી શકે છે.",
+        "Ich komme, wenn ich Zeit habe.",
+        "Ich komme, wenn ich habe Zeit.",
+        "Ich komme, wenn ich Zeit habe."
+      ],
+      [
+        "Wenn-Satz zuerst",
+        "A fronted wenn clause is followed by the finite verb of the main clause.",
+        "Nach einem vorangestellten wenn-Satz folgt das finite Hauptsatzverb.",
+        "पहले wenn वाक्य के बाद मुख्य क्रिया आती है।",
+        "પહેલાં wenn વાક્ય પછી મુખ્ય ક્રિયા આવે છે.",
+        "Wenn du willst, helfe ich dir.",
+        "Wenn du willst, ich helfe dir.",
+        "Wenn du willst, helfe ich dir."
       ]
     ],
     [
@@ -933,70 +1153,70 @@ window.HALLO_A2_GRAMMAR = [
         "rufe",
         "rufen",
         "rufst",
-        0
+        2
       ],
       [
         "Wenn du Hilfe brauchst, ___ mich an.",
         "ruf",
         "du rufst",
         "rufen",
-        0
+        2
       ],
       [
         "Wenn der Film beginnt, ___ wir leise.",
         "sind",
         "wir sind",
         "ist",
-        0
+        2
       ],
       [
         "Ich komme mit, wenn ich Zeit ___.",
         "habe",
         "haben",
         "hat",
-        0
+        1
       ],
       [
         "Wenn es kalt ist, ___ sie eine Mütze. (sie = eine Person)",
         "trägt",
         "sie trägt",
         "tragen",
-        0
+        2
       ],
       [
         "Wenn ihr fertig seid, ___ wir los.",
         "fahren",
         "wir fahren",
         "fährt",
-        0
+        2
       ],
       [
         "Wir grillen, wenn das Wetter gut ___.",
         "ist",
         "sind",
         "sein",
-        0
+        1
       ],
       [
         "Wenn ich müde bin, ___ ich eine Pause.",
         "mache",
         "ich mache",
         "machen",
-        0
+        2
       ],
       [
         "Wenn der Akku leer ist, ___ das Handy nicht.",
         "funktioniert",
         "funktionieren",
         "funktionierst",
-        0
+        2
       ],
       [
         "Wenn Sie Fragen haben, ___ Sie uns bitte an.",
         "rufen",
         "Sie rufen",
         "ruft",
-        0
+        2
       ]
     ]
   ],
@@ -1016,6 +1236,26 @@ window.HALLO_A2_GRAMMAR = [
         "Wissen Sie, wann das Büro öffnet?",
         "Ich weiß nicht, wann kommt er.",
         "Ich weiß nicht, wann er kommt."
+      ],
+      [
+        "Ja oder Nein: ob",
+        "Use ob when the embedded question can be answered yes or no.",
+        "Verwende ob bei einer eingebetteten Ja/Nein-Frage.",
+        "अप्रत्यक्ष हाँ/नहीं प्रश्न में ob प्रयोग करें।",
+        "અપ્રત્યક્ષ હા/ના પ્રશ્નમાં ob વાપરો.",
+        "Wissen Sie, ob der Bus fährt?",
+        "Wissen Sie, ob fährt der Bus?",
+        "Wissen Sie, ob der Bus fährt?"
+      ],
+      [
+        "W-Fragen",
+        "Keep the question word, but move the finite verb to the end.",
+        "Das Fragewort bleibt; das finite Verb steht am Ende.",
+        "प्रश्नवाचक शब्द रखें, क्रिया अंत में रखें।",
+        "પ્રશ્નવાચક શબ્દ રાખો, ક્રિયા અંતે મૂકો.",
+        "Weißt du, wann der Zug kommt?",
+        "Weißt du, wann kommt der Zug?",
+        "Weißt du, wann der Zug kommt?"
       ]
     ],
     [
@@ -1024,70 +1264,70 @@ window.HALLO_A2_GRAMMAR = [
         "ob",
         "weil",
         "dass",
-        0
+        1
       ],
       [
         "Wissen Sie, ___ der Bus heute fährt? (Ja/Nein)",
         "ob",
         "dass",
         "weil",
-        0
+        1
       ],
       [
         "Ich möchte wissen, wann der Film ___.",
         "beginnt",
         "beginnen",
         "beginnst",
-        0
+        2
       ],
       [
         "Können Sie mir sagen, wo die Post ___?",
         "ist",
         "sind",
         "sein",
-        0
+        2
       ],
       [
         "Ich weiß nicht, ___ das Ticket kostet. (Preis)",
         "wie viel",
         "wann",
         "wer",
-        0
+        2
       ],
       [
         "Wähle die Wortstellung in der indirekten Frage.",
         "ob wir hier parken dürfen",
         "ob dürfen wir hier parken",
         "ob wir dürfen hier parken",
-        0
+        1
       ],
       [
         "Weißt du, ___ morgen kommt? (Person)",
         "wer",
         "wann",
         "wie viel",
-        0
+        2
       ],
       [
         "Ich frage mich, ob er die Nachricht gelesen ___.",
         "hat",
         "ist",
         "haben",
-        0
+        1
       ],
       [
         "Sag mir bitte, ___ du so früh gehst. (Grund)",
         "warum",
         "wo",
         "wer",
-        0
+        2
       ],
       [
         "Wissen Sie, wann wir aussteigen ___?",
         "müssen",
         "muss",
         "müsst",
-        0
+        2
       ]
     ]
   ],
@@ -1107,6 +1347,26 @@ window.HALLO_A2_GRAMMAR = [
         "Es ist kalt. Trotzdem gehen wir spazieren.",
         "Es regnet. Deshalb ich bleibe hier.",
         "Es regnet. Deshalb bleibe ich hier."
+      ],
+      [
+        "Folge und Gegensatz",
+        "Deshalb/deswegen express a result; trotzdem expresses a contrast. When first, they are followed by the finite verb.",
+        "Deshalb/deswegen drücken eine Folge aus, trotzdem einen Gegensatz. Danach folgt in Position zwei das finite Verb.",
+        "deshalb/deswegen परिणाम, trotzdem विरोध बताते हैं; फिर finite क्रिया आती है।",
+        "deshalb/deswegen પરિણામ, trotzdem વિરોધ દર્શાવે છે; પછી finite ક્રિયા આવે છે.",
+        "Es regnet. Trotzdem gehen wir raus.",
+        "Es regnet. Trotzdem wir gehen raus.",
+        "Es regnet. Trotzdem gehen wir raus."
+      ],
+      [
+        "denn, aber, sondern",
+        "These coordinating conjunctions do not change the usual main-clause word order.",
+        "Diese Konjunktionen verändern die normale Hauptsatzstellung nicht.",
+        "इन conjunctions से मुख्य वाक्य का सामान्य शब्दक्रम नहीं बदलता।",
+        "આ conjunctions મુખ્ય વાક્યનો સામાન્ય શબ્દક્રમ બદલતા નથી.",
+        "Ich bleibe hier, denn ich bin müde.",
+        "Ich bleibe hier, denn bin ich müde.",
+        "Ich bleibe hier, denn ich bin müde."
       ]
     ],
     [
@@ -1115,70 +1375,70 @@ window.HALLO_A2_GRAMMAR = [
         "gehe",
         "gehen",
         "gehst",
-        0
+        1
       ],
       [
         "Der Laden ist zu. Deshalb ___ wir morgen.",
         "kommen",
         "wir kommen",
         "kommt",
-        0
+        1
       ],
       [
         "Es ist teuer. Trotzdem ___ er das Rad.",
         "kauft",
         "er kauft",
         "kaufen",
-        0
+        1
       ],
       [
         "Ich gehe schlafen, denn ___ müde.",
         "ich bin",
         "bin ich",
         "ich müde bin",
-        0
+        2
       ],
       [
         "Ich habe Hunger. ___ esse ich etwas. (Folge)",
         "Deshalb",
         "Trotzdem",
         "Ob",
-        0
+        1
       ],
       [
         "Es regnet, aber ___ spazieren.",
         "wir gehen",
         "gehen wir",
         "wir spazieren gehen",
-        0
+        2
       ],
       [
         "Zuerst frühstücken wir, danach ___ wir los.",
         "fahren",
         "wir fahren",
         "fährt",
-        0
+        1
       ],
       [
         "Sie ist nicht krank, ___ nur müde.",
         "sondern",
         "denn",
         "deshalb",
-        0
+        2
       ],
       [
         "Die Bahn fällt aus. ___ nimmt er den Bus. (Folge)",
         "Deswegen",
         "Trotzdem",
         "Denn",
-        0
+        1
       ],
       [
         "Er hat wenig Zeit. Trotzdem ___ er uns.",
         "hilft",
         "er hilft",
         "helfen",
-        0
+        1
       ]
     ]
   ],
@@ -1198,6 +1458,26 @@ window.HALLO_A2_GRAMMAR = [
         "Könnten Sie bitte langsamer sprechen?",
         "Könnten Sie mir geholfen?",
         "Könnten Sie mir helfen?"
+      ],
+      [
+        "könnte und würde",
+        "For requests use the appropriate Konjunktiv II form followed by a bare infinitive.",
+        "Für Bitten steht die passende Konjunktiv-II-Form mit einem Infinitiv ohne zu.",
+        "विनम्र अनुरोध में उपयुक्त Konjunktiv II और बिना zu का infinitive आता है।",
+        "વિનમ્ર વિનંતીમાં યોગ્ય Konjunktiv II અને zu વગરનો infinitive આવે છે.",
+        "Könnten Sie mir helfen?",
+        "Könntest Sie mir helfen?",
+        "Könnten Sie mir helfen?"
+      ],
+      [
+        "hätte und wäre",
+        "Use hätte gern for wishes and wäre for hypothetical or polite statements.",
+        "Hätte gern drückt Wünsche aus; wäre steht bei hypothetischen oder höflichen Aussagen.",
+        "hätte gern इच्छा और wäre काल्पनिक या विनम्र कथन बताता है।",
+        "hätte gern ઇચ્છા અને wäre કાલ્પનિક કે વિનમ્ર નિવેદન દર્શાવે છે.",
+        "Ich hätte gern einen Kaffee.",
+        "Ich hätten gern einen Kaffee.",
+        "Ich hätte gern einen Kaffee."
       ]
     ],
     [
@@ -1206,70 +1486,70 @@ window.HALLO_A2_GRAMMAR = [
         "hätte",
         "habe gehabt",
         "hat",
-        0
+        2
       ],
       [
         "___ Sie bitte die Tür schließen? (höfliche Bitte)",
         "Könnten",
         "Könntest",
         "Könnte",
-        0
+        1
       ],
       [
         "Ich ___ gern zwei Fahrkarten.",
         "hätte",
         "hättest",
         "hätten",
-        0
+        2
       ],
       [
         "___ du mir kurz helfen?",
         "Könntest",
         "Könnten",
         "Könnte",
-        0
+        1
       ],
       [
         "Das ___ sehr nett von Ihnen.",
         "wäre",
         "wären",
         "wärst",
-        0
+        2
       ],
       [
         "Würden Sie bitte hier ___?",
         "unterschreiben",
         "unterschrieben",
         "unterschreibt",
-        0
+        1
       ],
       [
         "Wir ___ gern einen Tisch für vier Personen.",
         "hätten",
         "hätte",
         "hättest",
-        0
+        2
       ],
       [
         "Könntet ihr bitte leiser ___?",
         "sprechen",
         "gesprochen",
         "sprecht",
-        0
+        1
       ],
       [
         "Ich würde gern einen Termin ___.",
         "vereinbaren",
         "vereinbart",
         "vereinbare",
-        0
+        1
       ],
       [
         "___ es möglich, morgen zu kommen?",
         "Wäre",
         "Wären",
         "Wärst",
-        0
+        2
       ]
     ]
   ],
@@ -1289,6 +1569,26 @@ window.HALLO_A2_GRAMMAR = [
         "Seit zwei Wochen wohnt er hier.",
         "Seit einen Monat arbeite ich hier.",
         "Seit einem Monat arbeite ich hier."
+      ],
+      [
+        "seit und vor",
+        "Seit describes an ongoing period; vor locates a completed past event. Both take dative.",
+        "Seit beschreibt eine andauernde Zeit, vor einen Zeitpunkt in der Vergangenheit. Beide stehen mit Dativ.",
+        "seit जारी अवधि और vor बीते समय को बताता है; दोनों Dativ लेते हैं।",
+        "seit ચાલુ સમયગાળો અને vor ભૂતકાળનો સમય દર્શાવે છે; બંને Dativ લે છે.",
+        "Seit einem Jahr lerne ich Deutsch.",
+        "Seit einen Jahr lerne ich Deutsch.",
+        "Seit einem Jahr lerne ich Deutsch."
+      ],
+      [
+        "ab, bis und nach",
+        "Ab marks a start, bis an endpoint and nach a later time. Nach takes dative.",
+        "Ab nennt einen Beginn, bis ein Ende und nach einen späteren Zeitpunkt. Nach verlangt Dativ.",
+        "ab शुरुआत, bis अंत और nach बाद का समय बताता है। nach Dativ लेता है।",
+        "ab શરૂઆત, bis અંત અને nach પછીનો સમય દર્શાવે છે. nach Dativ લે છે.",
+        "Nach dem Kurs gehe ich heim.",
+        "Nach den Kurs gehe ich heim.",
+        "Nach dem Kurs gehe ich heim."
       ]
     ],
     [
@@ -1297,70 +1597,70 @@ window.HALLO_A2_GRAMMAR = [
         "einem",
         "einen",
         "ein",
-        0
+        1
       ],
       [
         "Seit ___ Woche ist die Praxis geschlossen.",
         "einer",
         "eine",
         "einen",
-        0
+        1
       ],
       [
         "Vor ___ Tagen kam der Brief.",
         "zwei",
         "zweien",
         "zweiter",
-        0
+        1
       ],
       [
         "Nach ___ Arbeit gehe ich einkaufen.",
         "der",
         "die",
         "den",
-        0
+        2
       ],
       [
         "Der Kurs dauert von Montag ___ Freitag.",
         "bis",
         "seit",
         "vor",
-        0
+        2
       ],
       [
         "___ morgen gilt der neue Fahrplan.",
         "Ab",
         "Seit",
         "Vor",
-        0
+        2
       ],
       [
         "Wir bleiben ___ Sonntag im Hotel. (Ende)",
         "bis",
         "seit",
         "vor",
-        0
+        2
       ],
       [
         "Ich wohne seit ___ Monaten hier.",
         "sechs",
         "sechsen",
         "sechster",
-        0
+        1
       ],
       [
         "Vor ___ Stunde hat er angerufen.",
         "einer",
         "eine",
         "einen",
-        0
+        1
       ],
       [
         "Nach ___ Essen gehen wir spazieren.",
         "dem",
         "das",
         "den",
-        0
+        2
       ]
     ]
   ],
@@ -1380,6 +1680,26 @@ window.HALLO_A2_GRAMMAR = [
         "Ich habe Ihre Nachricht gelesen. Leider kann ich am Freitag nicht kommen.",
         "Ich habe den Termin verpassen.",
         "Ich habe den Termin verpasst."
+      ],
+      [
+        "Termin ändern",
+        "Use polite questions and a reason to arrange a new date.",
+        "Verwende höfliche Fragen und eine Begründung, um einen Termin zu ändern.",
+        "नया समय तय करने के लिए विनम्र प्रश्न और कारण दें।",
+        "નવો સમય નક્કી કરવા વિનમ્ર પ્રશ્ન અને કારણ આપો.",
+        "Könnten wir den Termin verschieben?",
+        "Könnten wir den Termin verschoben?",
+        "Könnten wir den Termin verschieben?"
+      ],
+      [
+        "Antwort und Dank",
+        "Acknowledge messages and use fixed expressions such as vielen Dank für + accusative.",
+        "Bestätige Nachrichten und verwende feste Wendungen wie vielen Dank für + Akkusativ.",
+        "संदेश की पुष्टि करें और vielen Dank für + Akkusativ जैसे निश्चित वाक्यांश प्रयोग करें।",
+        "સંદેશની પુષ્ટિ કરો અને vielen Dank für + Akkusativ જેવા નિશ્ચિત પ્રયોગ વાપરો.",
+        "Vielen Dank für Ihre Hilfe.",
+        "Vielen Dank mit Ihre Hilfe.",
+        "Vielen Dank für Ihre Hilfe."
       ]
     ],
     [
@@ -1388,7 +1708,7 @@ window.HALLO_A2_GRAMMAR = [
         "verschieben",
         "verschoben",
         "verschiebt",
-        0
+        1
       ],
       [
         "Leider ___ ich gestern nicht kommen.",
@@ -1409,7 +1729,7 @@ window.HALLO_A2_GRAMMAR = [
         "schicken",
         "geschickt",
         "schickt",
-        0
+        1
       ],
       [
         "Ich komme später, weil ich noch arbeiten ___.",
@@ -1423,14 +1743,14 @@ window.HALLO_A2_GRAMMAR = [
         "für",
         "mit",
         "an",
-        0
+        2
       ],
       [
         "Wir freuen uns ___ das Treffen morgen.",
         "auf",
         "mit",
         "bei",
-        0
+        2
       ],
       [
         "Ich habe mich für den Kurs ___.",
@@ -1444,7 +1764,7 @@ window.HALLO_A2_GRAMMAR = [
         "komme",
         "ich komme",
         "kommen",
-        0
+        1
       ],
       [
         "Der Termin passt mir nicht. ___ möchte ich ihn verschieben. (Folge)",

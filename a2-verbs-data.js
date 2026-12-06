@@ -2178,14 +2178,14 @@ window.A2_VERBS = [
     ],
     "forms": [
       "wohne",
-      "wohnest",
-      "wohnet",
+      "wohnst",
+      "wohnt",
       "wohnen",
-      "wohnet",
+      "wohnt",
       "wohnen"
     ],
-    "past": "wohnete",
-    "perfect": "hat gewohnet",
+    "past": "wohnte",
+    "perfect": "hat gewohnt",
     "example": "Sie wohnt in Berlin.",
     "usage": "",
     "tags": [
@@ -2764,7 +2764,7 @@ window.A2_VERBS = [
     "example": "Ich bin heute zu Hause.",
     "usage": "",
     "tags": [
-      "strong"
+      "auxiliary"
     ]
   },
   {
@@ -2789,7 +2789,7 @@ window.A2_VERBS = [
     "example": "Wir haben morgen Zeit.",
     "usage": "",
     "tags": [
-      "strong"
+      "auxiliary"
     ]
   },
   {
@@ -2814,7 +2814,7 @@ window.A2_VERBS = [
     "example": "Es wird langsam kalt.",
     "usage": "",
     "tags": [
-      "strong"
+      "auxiliary"
     ]
   },
   {
@@ -3665,7 +3665,7 @@ window.A2_VERBS = [
     "example": "Ich bringe dir die Bücher.",
     "usage": "",
     "tags": [
-      "strong"
+      "irregular"
     ]
   },
   {
@@ -3690,8 +3690,8 @@ window.A2_VERBS = [
     "example": "Ich denke an meine Familie.",
     "usage": "an + Akk.",
     "tags": [
-      "strong",
-      "preposition"
+      "preposition",
+      "irregular"
     ]
   },
   {
@@ -3716,7 +3716,7 @@ window.A2_VERBS = [
     "example": "Kennst du diese Straße?",
     "usage": "",
     "tags": [
-      "strong"
+      "irregular"
     ]
   },
   {
@@ -3741,7 +3741,7 @@ window.A2_VERBS = [
     "example": "Ich weiß die Antwort.",
     "usage": "",
     "tags": [
-      "strong"
+      "irregular"
     ]
   },
   {
@@ -3766,7 +3766,7 @@ window.A2_VERBS = [
     "example": "Ich kann morgen kommen.",
     "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
     "tags": [
-      "strong"
+      "modal"
     ]
   },
   {
@@ -3791,7 +3791,7 @@ window.A2_VERBS = [
     "example": "Wir müssen jetzt gehen.",
     "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
     "tags": [
-      "strong"
+      "modal"
     ]
   },
   {
@@ -3816,7 +3816,7 @@ window.A2_VERBS = [
     "example": "Darf ich hier parken?",
     "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
     "tags": [
-      "strong"
+      "modal"
     ]
   },
   {
@@ -3841,7 +3841,7 @@ window.A2_VERBS = [
     "example": "Du sollst den Raum vorbereiten.",
     "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
     "tags": [
-      "strong"
+      "modal"
     ]
   },
   {
@@ -3866,7 +3866,7 @@ window.A2_VERBS = [
     "example": "Wir wollen einen Kurs besuchen.",
     "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
     "tags": [
-      "strong"
+      "modal"
     ]
   },
   {
@@ -3891,7 +3891,7 @@ window.A2_VERBS = [
     "example": "Ich mag Gemüse.",
     "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
     "tags": [
-      "strong"
+      "modal"
     ]
   },
   {
