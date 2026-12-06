@@ -154,7 +154,7 @@ window.A2_INDEPENDENT_PRACTICE={
         ]
       },
       {
-        "text": "Wohnungsangebot\nZwei Zimmer, 48 m², im zweiten Stock. Die Wohnung hat einen Balkon, aber keinen Aufzug. Die Warmmiete beträgt 740 Euro. Haustiere sind nach Absprache erlaubt. Einzug ab 1. August. Besichtigungen finden nur am Samstag statt.",
+        "text": "Wohnungsangebot\nZwei Zimmer, 48 m², im zweiten Stock. Die Wohnung hat einen Balkon, aber das Haus hat keinen Aufzug. Die Warmmiete beträgt 740 Euro. Haustiere sind nach Absprache erlaubt. Einzug ab 1. August. Besichtigungen finden nur am Samstag statt.",
         "questions": [
           {
             "q": "Wie viele Zimmer hat die Wohnung?",
@@ -460,7 +460,7 @@ window.A2_INDEPENDENT_PRACTICE={
         ]
       },
       {
-        "text": "Arztpraxis am Park\nUnsere Sprechstunde ist montags und donnerstags bis 19 Uhr geöffnet. Dienstag und Mittwoch schließen wir um 13 Uhr. Rezepte können Sie online bestellen und am nächsten Werktag abholen. Bitte bringen Sie beim ersten Besuch Ihre Versicherungskarte mit.",
+        "text": "Arztpraxis am Park\nUnsere Praxis ist montags und donnerstags bis 19 Uhr geöffnet. Dienstag und Mittwoch schließen wir um 13 Uhr. Rezepte können Sie online bestellen und am nächsten Werktag abholen. Bitte bringen Sie beim ersten Besuch Ihre Versicherungskarte mit.",
         "questions": [
           {
             "q": "Wann ist die Praxis bis 19 Uhr geöffnet?",
@@ -970,7 +970,7 @@ window.A2_INDEPENDENT_PRACTICE={
         ]
       },
       {
-        "text": "Liebe Ella, ich möchte am Sonntag mit dir wandern. Wir fahren um 8 Uhr mit dem Bus zum Ausgangspunkt. Die Strecke dauert ungefähr drei Stunden. Bring bitte feste Schuhe und ausreichend Wasser mit. Nach der Wanderung können wir in einem Gasthaus essen. Bei Gewitter bleiben wir zu Hause.",
+        "text": "Liebe Ella, ich möchte am Sonntag mit dir wandern. Wir fahren um 8 Uhr mit dem Bus zum Ausgangspunkt. Die Wanderung dauert ungefähr drei Stunden. Bring bitte feste Schuhe und ausreichend Wasser mit. Nach der Wanderung können wir in einem Gasthaus essen. Bei Gewitter bleiben wir zu Hause.",
         "questions": [
           {
             "q": "Wann fährt der Bus?",
@@ -1176,7 +1176,7 @@ window.A2_INDEPENDENT_PRACTICE={
         ]
       },
       {
-        "text": "Mann: Guten Tag, ich möchte einen Termin zur Fahrradreparatur vereinbaren. Frau: Wir haben morgen um zehn Uhr einen freien Platz. Mann: Da arbeite ich leider. Frau: Dann am Freitag um drei. Die Reparatur dauert etwa zwei Stunden. Mann: Prima, ich bringe das Fahrrad am Freitag.",
+        "text": "Mann: Guten Tag, ich möchte einen Termin zur Fahrradreparatur vereinbaren. Frau: Wir haben morgen um zehn Uhr einen freien Platz. Mann: Da arbeite ich leider. Frau: Dann am Freitag um drei Uhr nachmittags. Die Reparatur dauert etwa zwei Stunden. Mann: Prima, ich bringe das Fahrrad am Freitag.",
         "questions": [
           {
             "q": "Was möchte der Mann reparieren lassen?",
@@ -1380,7 +1380,7 @@ window.A2_INDEPENDENT_PRACTICE={
         ]
       },
       {
-        "text": "Mann: Hallo Aylin, ich habe die Kinokarten für Freitag gekauft. Der Film beginnt um 19 Uhr. Frau: Können wir vorher etwas essen? Mann: Ja, das italienische Restaurant neben dem Kino hat ab fünf geöffnet. Frau: Dann treffen wir uns um halb sechs dort. Mann: Abgemacht.",
+        "text": "Mann: Hallo Aylin, ich habe die Kinokarten für Freitag gekauft. Der Film beginnt um 19 Uhr. Frau: Können wir vorher etwas essen? Mann: Ja, das italienische Restaurant neben dem Kino hat ab fünf Uhr nachmittags geöffnet. Frau: Dann treffen wir uns um halb sechs dort. Mann: Abgemacht.",
         "questions": [
           {
             "q": "Für welchen Tag sind die Karten?",
@@ -1485,7 +1485,7 @@ window.A2_INDEPENDENT_PRACTICE={
         "text": "Frau: Ich suche einen Deutschkurs am Abend. Mann: Wir bieten montags und mittwochs von 18 bis 19 Uhr 30 einen A2-Kurs an. Frau: Wie viel kostet er? Mann: 95 Euro für acht Wochen. Das Lehrbuch müssen Sie selbst kaufen. Frau: Gut, ich melde mich online an.",
         "questions": [
           {
-            "q": "Wann sucht die Frau einen Kurs?",
+            "q": "Zu welcher Tageszeit möchte die Frau einen Deutschkurs besuchen?",
             "options": [
               "Abends",
               "Morgens",
@@ -1503,7 +1503,7 @@ window.A2_INDEPENDENT_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Wann endet eine Stunde?",
+            "q": "Wann endet der Unterricht?",
             "options": [
               "19:30 Uhr",
               "18 Uhr",
@@ -1534,7 +1534,7 @@ window.A2_INDEPENDENT_PRACTICE={
     ],
     [
       {
-        "text": "Hallo Deniz, ich bin noch im Büro. Ich schaffe es nicht, um sechs beim Fußball zu sein. Ich komme etwa eine halbe Stunde später. Fangt bitte ohne mich an. Meine Sportschuhe liegen schon bei euch in der Kabine. Nach dem Training gehen wir wie geplant zusammen essen.",
+        "text": "Hallo Deniz, ich bin noch im Büro. Ich schaffe es nicht, um 18 Uhr beim Fußball zu sein. Ich komme etwa eine halbe Stunde später. Fangt bitte ohne mich an. Meine Sportschuhe liegen schon bei euch in der Kabine. Nach dem Training gehen wir wie geplant zusammen essen.",
         "questions": [
           {
             "q": "Wo ist Deniz' Freund?",

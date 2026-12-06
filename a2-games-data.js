@@ -160,7 +160,7 @@ window.A2_GAME_DATA = [
     "icon": "◇",
     "items": [
       [
-        "Lea hat ihren Rucksack im Büro gelassen, und Ben hat ihn dort gefunden. Wo ist der Fundort?",
+        "Lea hat ihren Rucksack im Büro gelassen, und Ben hat ihn dort gefunden. Wo wurde der Rucksack gefunden?",
         "Im Büro",
         "Im Flur",
         "Im Besprechungsraum"
@@ -321,13 +321,13 @@ window.A2_GAME_DATA = [
         "Den Drucker einfach ausschalten"
       ],
       [
-        "Deine Kollegin möchte wissen, wann du morgen anfangen kannst. Du hast ab acht Uhr Zeit.",
+        "Deine Kollegin möchte wissen, wann du morgen frühestens anfangen kannst. Du hast ab acht Uhr Zeit.",
         "Ich kann um acht Uhr anfangen.",
         "Ich kann um neun Uhr anfangen.",
         "Ich kann erst um zehn Uhr anfangen."
       ],
       [
-        "Du hast die falsche Datei geschickt und möchtest dich entschuldigen.",
+        "Du hast die falsche Datei geschickt. Du möchtest dich entschuldigen und die richtige Datei sofort senden.",
         "Entschuldigung, ich schicke gleich die richtige Datei.",
         "Entschuldigung, ich schicke die Datei nächste Woche.",
         "Danke, ich habe die richtige Datei erhalten."
@@ -339,7 +339,7 @@ window.A2_GAME_DATA = [
         "Mittwoch eintragen"
       ],
       [
-        "Der Kunde braucht eine Kopie des Vertrags.",
+        "Der Kunde braucht eine Kopie des Vertrags auf Papier.",
         "Vertrag kopieren",
         "Den Vertrag unterschreiben",
         "Den Vertrag per E-Mail verschicken"
@@ -690,7 +690,7 @@ window.A2_GAME_DATA = [
       "Auf der Webseite ausfüllen means fill in the form online, which matches the requested method.",
       "Kein Problem, ich warte auf dich accepts the ten-minute delay at the same meeting. The other responses change the time or date.",
       "Ihn refers to the masculine noun Ausweis. Morgen means tomorrow, not next week.",
-      "Die Rechnung is the proof of purchase commonly relevant to a return. The other questions do not ask for that document.",
+      "An invoice can serve as proof of purchase; a receipt (Kassenbon) is another common example. The other questions do not ask for that document.",
       "Gern geschehen means you’re welcome, the appropriate response to thanks for help already given.",
       "Morgen is tomorrow. The correct reply confirms that someone will be at home on that new delivery day.",
       "Sonntag means Sunday. The reply confirming Sunday is correct; Saturday is a different day and keine Zeit means the invitation is declined.",
@@ -756,7 +756,7 @@ window.A2_GAME_DATA = [
         "Beim Reisebüro nachfragen"
       ],
       [
-        "Du möchtest am Wochenende mit Freunden grillen, aber es soll regnen. Ihr möchtet euch trotzdem treffen.",
+        "Du möchtest am Wochenende mit Freunden grillen, aber es soll regnen. Ihr möchtet euch trotzdem treffen, ohne draußen zu sein.",
         "Ein Treffen drinnen planen",
         "Das Treffen wie geplant im Freien lassen",
         "Das Treffen auf einen unbestimmten Zeitpunkt verschieben"
@@ -929,7 +929,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Du möchtest ab April einziehen. Im Inserat steht: frei ab 1. Mai. Passt das?",
+          "Du möchtest spätestens am 1. April einziehen. Im Inserat steht: frei ab 1. Mai. Passt das?",
           "Nein, die Wohnung ist erst im Mai frei.",
           "Ja, sie ist schon im März frei.",
           "Ja, sie ist im April frei."
@@ -948,7 +948,7 @@ window.A2_GAME_ADDITIONS = {
       {
         "item": [
           "Du willst mit einer Freundin zusammenwohnen. Jede Person braucht ein eigenes Zimmer. Was sucht ihr?",
-          "Eine Wohnung mit zwei getrennten Zimmern zum Schlafen",
+          "Eine Wohnung mit zwei getrennten Schlafzimmern",
           "Ein gemeinsames Einzelbett",
           "Ein Zimmer ohne Tür"
         ],
@@ -1034,8 +1034,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du hast eine Besichtigung verpasst. Was ist eine passende Nachricht?",
           "Es tut mir leid, dass ich nicht kommen konnte. Wäre ein neuer Termin möglich?",
-          "Ich komme gestern, danke.",
-          "Sie müssen auf mich warten."
+          "Danke, ich habe den Termin notiert.",
+          "Ich möchte den Termin absagen."
         ],
         "why": "The message apologizes and politely requests another appointment."
       },
@@ -1091,9 +1091,9 @@ window.A2_GAME_ADDITIONS = {
       {
         "item": [
           "Auf dem Zettel steht: Raum 12. Wohin musst du gehen?",
-          "Zu Raum 12",
-          "Zu Raum 20",
-          "Zu Raum 2"
+          "In Raum 12",
+          "In Raum 20",
+          "In Raum 2"
         ],
         "why": "The note identifies room 12."
       }
@@ -1234,7 +1234,7 @@ window.A2_GAME_ADDITIONS = {
           "Der Zeuge hat sich geirrt. Welche höfliche Rückfrage passt?",
           "Sind Sie sicher, dass der Koffer rot war?",
           "Sie sind sicher, dass der Koffer rot war!",
-          "Wo ist morgen gestern?"
+          "Wissen Sie, wie spät es ist?"
         ],
         "why": "The question politely checks the witness's certainty."
       }
@@ -1263,7 +1263,7 @@ window.A2_GAME_ADDITIONS = {
       {
         "item": [
           "Du möchtest eine Datei speichern. Was machst du?",
-          "Auf Speichern klicken",
+          "Auf „Speichern“ klicken",
           "Den Bildschirm ausschalten",
           "Die Datei löschen"
         ],
@@ -1271,7 +1271,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Du hast heute um 12 Uhr Mittagspause. Wann kannst du essen?",
+          "Deine Mittagspause beginnt heute um 12 Uhr. Wann beginnt sie?",
           "Um zwölf Uhr",
           "Um sechs Uhr morgens",
           "Um Mitternacht"
@@ -1374,7 +1374,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Du hast zwei Aufgaben: Die Post muss vor 12 Uhr weg, der Bericht erst morgen. Was erledigst du zuerst?",
+          "Du hast zwei Aufgaben: Die Post muss vor 12 Uhr verschickt werden, der Bericht ist erst morgen fällig. Was erledigst du zuerst?",
           "Die Post",
           "Den Bericht",
           "Keine der Aufgaben"
@@ -1443,7 +1443,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Das blaue Buch steht neben dem roten Buch. Welches suchst du?",
+          "Du suchst das blaue Buch. Es steht neben dem roten Buch. Welches Buch musst du nehmen?",
           "Das blaue Buch",
           "Das rote Buch",
           "Das gelbe Buch"
@@ -1461,7 +1461,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Die Tür ist zu. Was machst du mit der Türklinke, um sie zu öffnen?",
+          "Die Tür ist geschlossen, aber nicht abgeschlossen. Was machst du mit der Türklinke, um sie zu öffnen?",
           "Du drückst sie herunter.",
           "Du stellst sie ins Regal.",
           "Du klebst einen Zettel daran."
@@ -1627,7 +1627,7 @@ window.A2_GAME_ADDITIONS = {
           "Dein Freund schreibt: Danke für das Geschenk! Wie antwortest du?",
           "Gern geschehen!",
           "Gute Besserung!",
-          "Herzlichen Glückwunsch zum Termin!"
+          "Herzlichen Glückwunsch zum Geburtstag!"
         ],
         "why": "Gern geschehen is a natural reply to thanks."
       },
@@ -1645,7 +1645,7 @@ window.A2_GAME_ADDITIONS = {
           "Ein Freund schreibt: Bis morgen! Was passt?",
           "Bis morgen!",
           "Guten Appetit!",
-          "Gute Reise nach gestern!"
+          "Gute Reise!"
         ],
         "why": "Bis morgen is a natural farewell until tomorrow."
       },
@@ -1654,13 +1654,13 @@ window.A2_GAME_ADDITIONS = {
           "Deine Freundin sagt: Ich bin im Urlaub. Was wünschst du ihr?",
           "Schönen Urlaub!",
           "Gute Besserung!",
-          "Viel Erfolg bei der Rechnung!"
+          "Viel Erfolg bei der Prüfung!"
         ],
         "why": "Schönen Urlaub wishes someone a pleasant holiday."
       },
       {
         "item": [
-          "Dein Freund schreibt: Kommst du heute mit? Du hast Zeit. Was antwortest du?",
+          "Dein Freund schreibt: Kommst du heute mit? Du hast Zeit und möchtest mitkommen. Was antwortest du?",
           "Ja, ich komme gern mit.",
           "Nein, ich kann nicht.",
           "Ich bin gestern gekommen."
@@ -1719,7 +1719,7 @@ window.A2_GAME_ADDITIONS = {
       {
         "item": [
           "Dein Freund lädt dich für Samstag ein, aber du arbeitest. Du möchtest Sonntag vorschlagen. Was schreibst du?",
-          "Leider arbeite ich Samstag. Passt dir Sonntag?",
+          "Leider arbeite ich am Samstag. Passt dir Sonntag?",
           "Samstag passt mir gut.",
           "Ich komme gestern."
         ],
@@ -1935,7 +1935,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Du kannst nur vegetarisch essen. Auf der Karte stehen Gemüsesuppe, Rindersteak und Hähnchen. Welche Wahl ist am besten, wenn die Suppe ohne Fleischbrühe gekocht ist?",
+          "Du ernährst dich vegetarisch. Auf der Karte stehen Gemüsesuppe, Rindersteak und Hähnchen. Welche Wahl ist am besten, wenn die Suppe ohne Fleischbrühe gekocht ist?",
           "Gemüsesuppe",
           "Rindersteak",
           "Hähnchen"
@@ -1945,11 +1945,11 @@ window.A2_GAME_ADDITIONS = {
       {
         "item": [
           "Die Bibliothek hat heute bis 17 Uhr geöffnet. Du brauchst 20 Minuten dorthin, und es ist 16:50 Uhr. Was ist sinnvoll?",
-          "Morgen wiederkommen",
+          "Die Öffnungszeiten für den nächsten Tag prüfen",
           "Um 17:10 Uhr noch hineingehen",
           "Erst um 18 Uhr losgehen"
         ],
-        "why": "You would arrive after closing, so another visit is sensible."
+        "why": "You would arrive after closing. Check the opening hours before planning another visit."
       }
     ],
     [
@@ -1973,9 +1973,9 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Du möchtest eine kaputte Ware zurückgeben. Welche höfliche Frage passt?",
+          "Du möchtest eine kaputte Ware gegen eine neue austauschen. Welche höfliche Frage passt?",
           "Könnte ich diesen Artikel bitte umtauschen?",
-          "Ich kaufe den Artikel gestern.",
+          "Kann ich diesen Artikel bitte bezahlen?",
           "Du musst den Artikel kaputt machen."
         ],
         "why": "Umtauschen means exchange; Könnte ich is polite."

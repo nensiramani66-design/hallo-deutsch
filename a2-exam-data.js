@@ -102,12 +102,12 @@ window.HALLO_A2_EXAM = {
         ]
       },
       {
-        "text": "Hallo Noor,\nmeine neue Wohnung ist endlich fertig. Am Samstag möchte ich mit ein paar Freunden kochen. Wir treffen uns um 17 Uhr bei mir, nicht im Restaurant. Ich kaufe Gemüse und Reis; bring bitte ein Brot mit. Meine Schwester hat eine Nussallergie. Mach bitte keinen Kuchen mit Nüssen. Wenn du mit dem Bus kommst, steig an der Haltestelle Markt aus. Ich freue mich! Lina",
+        "text": "Hallo Noor,\nmeine neue Wohnung ist endlich fertig. Das möchte ich am Samstag mit ein paar Freunden beim Kochen feiern. Wir treffen uns um 17 Uhr bei mir, nicht im Restaurant. Ich kaufe Gemüse und Reis; bring bitte ein Brot mit. Meine Schwester hat eine Nussallergie. Mach bitte keinen Kuchen mit Nüssen. Wenn du mit dem Bus kommst, steig an der Haltestelle Markt aus. Ich freue mich! Lina",
         "questions": [
           {
-            "q": "Was feiert Lina indirekt?",
+            "q": "Was feiert Lina?",
             "options": [
-              "Ihre fertige Wohnung.",
+              "Dass ihre neue Wohnung fertig ist.",
               "Einen neuen Arbeitsplatz.",
               "Ihre bestandene Prüfung."
             ],
@@ -516,7 +516,7 @@ window.HALLO_A2_EXAM = {
         ]
       },
       {
-        "text": "Guten Tag Frau König,\nIhr Reparaturtermin für die Waschmaschine muss leider verschoben werden. Unser Techniker kommt nicht am Dienstag, sondern am Mittwoch zwischen 10 und 12 Uhr. Die Reparatur dauert wahrscheinlich etwa eine Stunde. Bitte halten Sie die Rechnung bereit und lassen Sie den Zugang zur Maschine frei. Wenn der Termin nicht passt, rufen Sie uns bis Montag an. Freundliche Grüße, Service Hoffmann",
+        "text": "Guten Tag, Frau König,\nIhr Reparaturtermin für die Waschmaschine muss leider verschoben werden. Unser Techniker kommt nicht am Dienstag, sondern am Mittwoch zwischen 10 und 12 Uhr. Die Reparatur dauert wahrscheinlich etwa eine Stunde. Bitte halten Sie die Rechnung bereit und lassen Sie den Zugang zur Maschine frei. Wenn der Termin nicht passt, rufen Sie uns bis Montag an. Freundliche Grüße, Service Hoffmann",
         "questions": [
           {
             "q": "Was ist der Grund für die Nachricht?",
@@ -773,7 +773,7 @@ window.HALLO_A2_EXAM = {
         ]
       },
       {
-        "text": "A: Fahrradverleih – Räder für einen Tag oder eine Woche.\nB: Reisezentrum – Zugtickets, Beratung zu Verbindungen.\nC: Fahrschule – Führerschein Klasse B.\nD: Hotel am See – Zimmer mit Frühstück.\nE: Stadtführung – zu Fuß, täglich 14 Uhr.\nF: Paketshop – Pakete abholen und verschicken.\nX: Kein passendes Angebot.",
+        "text": "A: Fahrradverleih – Räder für einen oder mehrere Tage oder eine Woche.\nB: Reisezentrum – Zugtickets, Beratung zu Verbindungen.\nC: Fahrschule – Führerschein Klasse B.\nD: Hotel am See – Zimmer mit Frühstück.\nE: Stadtführung – zu Fuß, täglich 14 Uhr.\nF: Paketshop – Pakete abholen und verschicken.\nX: Kein passendes Angebot.",
         "questions": [
           {
             "q": "Amin möchte für zwei Tage ein Fahrrad leihen.",
@@ -1574,7 +1574,7 @@ window.HALLO_A2_EXAM = {
           "correct": 0
         },
         {
-          "audio": "Mann: Ist das Buch noch da? Frau: Nein, es ist bis Montag ausgeliehen.",
+          "audio": "Mann: Ist das Buch noch da? Frau: Nein, es wird voraussichtlich am Montag zurückgebracht.",
           "q": "Wann ist es voraussichtlich wieder da?",
           "options": [
             "Montag",
@@ -1694,7 +1694,7 @@ window.HALLO_A2_EXAM = {
         }
       ],
       {
-        "text": "Frau: Am Samstag ziehen wir um. Ben trägt die Bücher. Lea packt die Küche ein. Nils baut das Bett ab. Ada holt den Transporter. Ich gebe dem Vermieter den Schlüssel.",
+        "text": "Frau: Am Samstag ziehen wir um. Ben trägt die Bücher. Lea packt die Sachen aus der Küche ein. Nils baut das Bett ab. Ada holt den Transporter. Ich gebe dem Vermieter den Schlüssel.",
         "questions": [
           {
             "q": "Wer trägt die Bücher?",
@@ -1706,7 +1706,7 @@ window.HALLO_A2_EXAM = {
             "correct": 0
           },
           {
-            "q": "Wer packt die Küche ein?",
+            "q": "Wer packt die Sachen aus der Küche ein?",
             "options": [
               "Lea",
               "Nils",
@@ -1766,7 +1766,7 @@ window.HALLO_A2_EXAM = {
         },
         {
           "audio": "Mann: Wo ist mein Rucksack? Frau: Auf dem Stuhl neben der Tür.",
-          "q": "Wo liegt der Rucksack?",
+          "q": "Wo ist der Rucksack?",
           "options": [
             "Auf dem Stuhl",
             "Unter dem Tisch",
@@ -2052,7 +2052,7 @@ window.HALLO_A2_EXAM = {
         "Nenne den Grund.",
         "Schlage einen neuen Termin vor."
       ],
-      "model": "Liebe Mia, es tut mir leid, aber ich muss am Samstag arbeiten. Können wir uns stattdessen am Sonntag um drei Uhr treffen? Liebe Grüße, Kim",
+      "model": "Liebe Mia,\nes tut mir leid, aber ich muss am Samstag arbeiten. Können wir uns stattdessen am Sonntag um drei Uhr treffen?\nLiebe Grüße\nKim",
       "min": 20,
       "max": 30
     },
@@ -2064,7 +2064,7 @@ window.HALLO_A2_EXAM = {
         "Fragen Sie nach den Zeiten.",
         "Fragen Sie nach der Gebühr."
       ],
-      "model": "Sehr geehrte Damen und Herren, ich möchte gern einen Deutschkurs auf Niveau A2 besuchen. Wann findet der Abendkurs statt und wie viel kostet er? Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Sara",
+      "model": "Sehr geehrte Damen und Herren,\nich möchte gern einen Deutschkurs auf Niveau A2 besuchen. Wann findet der Abendkurs statt und wie viel kostet er? Vielen Dank für Ihre Hilfe.\nMit freundlichen Grüßen\nSara",
       "min": 30,
       "max": 40
     },
@@ -2076,7 +2076,7 @@ window.HALLO_A2_EXAM = {
         "Erkläre die Verspätung.",
         "Bitte um einen neuen Treffpunkt."
       ],
-      "model": "Hallo Ben, entschuldige bitte, mein Bus hat Verspätung. Ich komme etwa zehn Minuten später. Warte bitte vor dem Kino auf mich. Bis gleich, Lina.",
+      "model": "Hallo Ben,\nentschuldige bitte, mein Bus hat Verspätung. Ich komme etwa zehn Minuten später. Können wir uns statt vor dem Kino an der Kasse treffen?\nBis gleich\nLina",
       "min": 20,
       "max": 30
     },
@@ -2088,7 +2088,7 @@ window.HALLO_A2_EXAM = {
         "Bitten Sie um einen Termin.",
         "Nennen Sie Ihre verfügbare Zeit."
       ],
-      "model": "Guten Tag, meine Waschmaschine funktioniert seit gestern nicht mehr. Könnten Sie bitte einen Reparaturtermin vereinbaren? Ich bin am Dienstag und Mittwoch ab vierzehn Uhr zu Hause. Vielen Dank. Freundliche Grüße, Amir",
+      "model": "Guten Tag,\nmeine Waschmaschine funktioniert seit gestern nicht mehr. Könnten Sie mir bitte einen Reparaturtermin anbieten? Ich bin am Dienstag und Mittwoch ab 14 Uhr zu Hause.\nVielen Dank.\nFreundliche Grüße\nAmir",
       "min": 30,
       "max": 40
     },
@@ -2100,7 +2100,7 @@ window.HALLO_A2_EXAM = {
         "Sage, dass du kommst.",
         "Frage, was du mitbringen sollst."
       ],
-      "model": "Liebe Eva, alles Gute zum Geburtstag! Ich freue mich auf deine Feier und komme gern am Samstag. Soll ich etwas zu essen mitbringen? Liebe Grüße, Noor.",
+      "model": "Liebe Eva,\nalles Gute zum Geburtstag! Ich freue mich auf deine Feier und komme gern am Samstag. Soll ich etwas zu essen mitbringen?\nLiebe Grüße\nNoor",
       "min": 20,
       "max": 30
     },
@@ -2112,7 +2112,7 @@ window.HALLO_A2_EXAM = {
         "Fragen Sie nach der Warmmiete.",
         "Bitten Sie um eine Besichtigung."
       ],
-      "model": "Sehr geehrte Frau Roth, ich suche eine Wohnung mit zwei Schlafzimmern. Wie hoch ist die monatliche Warmmiete? Könnte ich die Wohnung am Freitag nach der Arbeit besichtigen? Vielen Dank. Mit freundlichen Grüßen, Ben",
+      "model": "Sehr geehrte Frau Roth,\nich suche eine Wohnung mit zwei Zimmern. Wie hoch ist die monatliche Warmmiete? Könnte ich die Wohnung am Freitag nach der Arbeit besichtigen?\nVielen Dank.\nMit freundlichen Grüßen\nBen",
       "min": 30,
       "max": 40
     },
@@ -2124,7 +2124,7 @@ window.HALLO_A2_EXAM = {
         "Biete Hilfe an.",
         "Frage, wann du anrufen kannst."
       ],
-      "model": "Hallo Tom, gute Besserung! Wenn du etwas brauchst, kann ich gern für dich einkaufen. Wann kann ich dich heute anrufen? Erhol dich gut! Liebe Grüße, Nina.",
+      "model": "Hallo Tom,\ngute Besserung! Wenn du etwas brauchst, kann ich gern für dich einkaufen. Wann kann ich dich heute anrufen? Erhol dich gut!\nLiebe Grüße\nNina",
       "min": 20,
       "max": 30
     },
@@ -2136,7 +2136,7 @@ window.HALLO_A2_EXAM = {
         "Nennen Sie den Grund.",
         "Bitten Sie um einen neuen Termin."
       ],
-      "model": "Sehr geehrte Damen und Herren, leider kann ich am Montag nicht zu meinem Termin kommen, weil ich arbeiten muss. Könnte ich stattdessen am Mittwoch einen Termin bekommen? Vielen Dank. Mit freundlichen Grüßen, Kim",
+      "model": "Sehr geehrte Damen und Herren,\nentschuldigen Sie bitte, ich kann am Montag nicht zu meinem Termin kommen, weil ich arbeiten muss. Könnte ich stattdessen am Mittwoch einen Termin bekommen?\nMit freundlichen Grüßen\nKim",
       "min": 30,
       "max": 40
     },
@@ -2148,7 +2148,7 @@ window.HALLO_A2_EXAM = {
         "Bitte um Rückgabe.",
         "Nenne einen Zeitpunkt."
       ],
-      "model": "Hallo Alex, du hast noch mein Buch über Fotografie. Ich brauche es für den Kurs. Könntest du es mir bitte morgen mitbringen? Danke und liebe Grüße, Mia.",
+      "model": "Hallo Alex,\ndu hast noch mein Buch über Fotografie. Ich brauche es für den Kurs. Könntest du es mir bitte morgen mitbringen? Danke und liebe Grüße, Mia.",
       "min": 20,
       "max": 30
     },
@@ -2160,7 +2160,7 @@ window.HALLO_A2_EXAM = {
         "Erklären Sie das Problem.",
         "Bitten Sie um einen Umtausch."
       ],
-      "model": "Sehr geehrte Damen und Herren, ich habe letzte Woche eine grüne Jacke bei Ihnen bestellt. Leider ist sie zu klein. Könnte ich die Jacke gegen eine größere Größe umtauschen? Mit freundlichen Grüßen, Nora",
+      "model": "Sehr geehrte Damen und Herren,\nich habe letzte Woche eine grüne Jacke bei Ihnen bestellt. Leider ist sie zu klein. Könnte ich die Jacke gegen eine größere Größe umtauschen?\nMit freundlichen Grüßen\nNora",
       "min": 30,
       "max": 40
     },
@@ -2172,7 +2172,7 @@ window.HALLO_A2_EXAM = {
         "Schlage ein vegetarisches Gericht vor.",
         "Nenne Zeit und Ort."
       ],
-      "model": "Hallo ihr beiden, kommt am Sonntag gern zu mir. Wir könnten Gemüse mit Reis kochen, damit alle mitessen können. Treffen wir uns um sechs? Liebe Grüße, Sam.",
+      "model": "Hallo ihr beiden,\nkommt am Sonntag gern zu mir. Wir könnten Gemüse mit Reis kochen, damit alle mitessen können. Treffen wir uns um sechs?\nLiebe Grüße\nSam",
       "min": 20,
       "max": 30
     },
@@ -2184,7 +2184,7 @@ window.HALLO_A2_EXAM = {
         "Nennen Sie die Buslinie und den Tag.",
         "Fragen Sie nach der Abholung."
       ],
-      "model": "Guten Tag, ich habe gestern einen schwarzen Regenschirm im Bus der Linie drei vergessen. Hat jemand den Schirm bei Ihnen abgegeben? Wann könnte ich ihn im Fundbüro abholen? Freundliche Grüße, Eva",
+      "model": "Guten Tag,\nich habe gestern einen schwarzen Regenschirm im Bus der Linie drei vergessen. Hat jemand den Schirm bei Ihnen abgegeben? Wann könnte ich ihn im Fundbüro abholen?\nFreundliche Grüße\nEva",
       "min": 30,
       "max": 40
     },
@@ -2196,7 +2196,7 @@ window.HALLO_A2_EXAM = {
         "Nenne deine freie Zeit.",
         "Frage, was zu tragen ist."
       ],
-      "model": "Hallo Daniel, willkommen im Haus! Ich kann dir am Samstagvormittag gern beim Umzug helfen. Welche Kisten müssen wir noch in die Wohnung tragen? Viele Grüße, Lea.",
+      "model": "Hallo Daniel,\nwillkommen im Haus! Ich kann dir am Samstagvormittag gern beim Umzug helfen. Welche Kisten müssen wir noch in die Wohnung tragen?\nViele Grüße\nLea",
       "min": 20,
       "max": 30
     },
@@ -2208,7 +2208,7 @@ window.HALLO_A2_EXAM = {
         "Erklären Sie, was unklar ist.",
         "Bitten Sie um eine Erklärung."
       ],
-      "model": "Sehr geehrte Damen und Herren, ich habe Ihre Rechnung vom Montag erhalten. Die zusätzlichen Kosten verstehe ich leider nicht. Könnten Sie mir bitte erklären, wofür ich diesen Betrag bezahlen soll? Mit freundlichen Grüßen, Ali",
+      "model": "Sehr geehrte Damen und Herren,\nich habe Ihre Rechnung vom Montag erhalten. Die zusätzlichen Kosten verstehe ich leider nicht. Könnten Sie mir bitte erklären, wofür ich diesen Betrag bezahlen soll?\nMit freundlichen Grüßen\nAli",
       "min": 30,
       "max": 40
     },
@@ -2220,7 +2220,7 @@ window.HALLO_A2_EXAM = {
         "Sage, was besonders hilfreich war.",
         "Lade ihn zum Essen ein."
       ],
-      "model": "Hallo Karim, vielen Dank für deine Hilfe beim Umzug! Ohne dich hätte ich die schweren Kisten nicht geschafft. Kommst du am Sonntag zum Essen? Liebe Grüße, Ben.",
+      "model": "Hallo Karim,\nvielen Dank für deine Hilfe beim Umzug! Ohne dich hätte ich die schweren Kisten nicht tragen können. Kommst du am Sonntag zum Essen?\nLiebe Grüße\nBen",
       "min": 20,
       "max": 30
     },
@@ -2232,7 +2232,7 @@ window.HALLO_A2_EXAM = {
         "Erklären Sie, wofür Sie die Bescheinigung brauchen.",
         "Fragen Sie nach der Abholung."
       ],
-      "model": "Sehr geehrte Damen und Herren, ich habe bei Ihnen den Deutschkurs A2 besucht. Für meine Bewerbung brauche ich eine Kursbescheinigung. Wann kann ich diese im Kursbüro abholen? Vielen Dank. Freundliche Grüße, Lina",
+      "model": "Sehr geehrte Damen und Herren,\nich habe bei Ihnen den Deutschkurs A2 besucht. Für meine Bewerbung brauche ich eine Kursbescheinigung. Wann kann ich diese im Kursbüro abholen? Vielen Dank.\nFreundliche Grüße\nLina",
       "min": 30,
       "max": 40
     },
@@ -2244,7 +2244,7 @@ window.HALLO_A2_EXAM = {
         "Sage höflich ab.",
         "Schlage ein anderes Treffen vor."
       ],
-      "model": "Liebe Sara, vielen Dank für deine Einladung! Leider kann ich am Freitag nicht kommen. Hast du vielleicht nächste Woche Zeit für einen Kaffee? Liebe Grüße, Anna.",
+      "model": "Liebe Sara,\nvielen Dank für deine Einladung! Leider kann ich am Freitag nicht kommen. Hast du vielleicht nächste Woche Zeit für einen Kaffee?\nLiebe Grüße\nAnna",
       "min": 20,
       "max": 30
     },
@@ -2256,7 +2256,7 @@ window.HALLO_A2_EXAM = {
         "Fragen Sie nach Anfängerkursen.",
         "Fragen Sie nach den Kosten."
       ],
-      "model": "Guten Tag, ich möchte gern besser schwimmen lernen und suche einen Kurs für Erwachsene. Bieten Sie auch Anfängerkurse am Abend an? Wie viel kostet ein Kurs? Vielen Dank. Freundliche Grüße, Paul",
+      "model": "Guten Tag,\nich möchte gern besser schwimmen lernen und suche einen Kurs für Erwachsene. Bieten Sie auch Anfängerkurse am Abend an? Wie viel kostet ein Kurs? Vielen Dank.\nFreundliche Grüße\nPaul",
       "min": 30,
       "max": 40
     },
@@ -2268,7 +2268,7 @@ window.HALLO_A2_EXAM = {
         "Schlage einen Innenraum vor.",
         "Bestätige die Uhrzeit."
       ],
-      "model": "Hallo Leute, am Samstag soll es regnen. Wir können statt im Garten bei mir zu Hause essen. Bleiben wir bei siebzehn Uhr? Bis Samstag, Mia.",
+      "model": "Hallo Leute,\nam Samstag soll es regnen. Wir können deshalb bei mir zu Hause essen. Wir treffen uns wie geplant um 17 Uhr.\nBis Samstag\nMia",
       "min": 20,
       "max": 30
     },
@@ -2280,7 +2280,7 @@ window.HALLO_A2_EXAM = {
         "Erklären Sie den Fehler.",
         "Sagen Sie, wann Sie die richtige Datei schicken."
       ],
-      "model": "Liebe Frau Klein, entschuldigen Sie bitte, ich habe Ihnen heute versehentlich die falsche Datei geschickt. Die richtige Version ist bereits fertig und ich sende sie Ihnen gleich per E-Mail. Freundliche Grüße, Max",
+      "model": "Liebe Frau Klein,\nentschuldigen Sie bitte, ich habe Ihnen heute versehentlich die falsche Datei geschickt. Die richtige Version ist bereits fertig und ich sende sie Ihnen gleich per E-Mail.\nFreundliche Grüße\nMax",
       "min": 30,
       "max": 40
     }
@@ -2358,7 +2358,7 @@ window.HALLO_A2_EXAM = {
         "Wetter"
       ],
       "topic": "Erzählen Sie von einer Reise.",
-      "plan": "Planen Sie einen Deutsch-Lernabend.",
+      "plan": "Planen Sie gemeinsam einen Lernabend für Deutsch.",
       "details": [
         "Ort",
         "Material",
@@ -2421,7 +2421,7 @@ window.HALLO_A2_EXAM = {
         "Arbeit",
         "Computer"
       ],
-      "topic": "Erzählen Sie von Ihrem Deutschlernen.",
+      "topic": "Erzählen Sie, wie Sie Deutsch lernen.",
       "plan": "Planen Sie gemeinsam die Prüfungsvorbereitung.",
       "details": [
         "Tag",
