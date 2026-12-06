@@ -1204,7 +1204,7 @@ window.HALLO_A2_EXAM = {
             "correct": 0
           },
           {
-            "q": "Sie arbeitete früher in dieser Schule.",
+            "q": "Sie wohnt jetzt in Köln.",
             "options": [
               "Falsch",
               "Richtig"
@@ -1865,7 +1865,7 @@ window.HALLO_A2_EXAM = {
         },
         {
           "audio": "Hallo Anna, ich habe morgen einen Arzttermin. Kannst du meine Schicht am Morgen übernehmen?",
-          "q": "Wann braucht Anna Hilfe?",
+          "q": "Wann braucht die Person Hilfe?",
           "options": [
             "Morgen früh",
             "Heute Abend",
