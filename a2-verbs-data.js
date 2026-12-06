@@ -3548,7 +3548,7 @@ window.A2_VERBS = [
     "past": "stand",
     "perfect": "hat gestanden",
     "example": "Der Schrank steht neben der Tür.",
-    "usage": "",
+    "usage": "Überregional oft haben; in Süddeutschland, Österreich und der Schweiz auch sein.",
     "tags": [
       "strong"
     ]
@@ -3573,7 +3573,7 @@ window.A2_VERBS = [
     "past": "saß",
     "perfect": "hat gesessen",
     "example": "Wir sitzen im Café.",
-    "usage": "",
+    "usage": "Überregional oft haben; in Süddeutschland, Österreich und der Schweiz auch sein.",
     "tags": [
       "strong"
     ]
@@ -3598,7 +3598,7 @@ window.A2_VERBS = [
     "past": "lag",
     "perfect": "hat gelegen",
     "example": "Die Karte liegt auf dem Tisch.",
-    "usage": "",
+    "usage": "Überregional oft haben; in Süddeutschland, Österreich und der Schweiz auch sein.",
     "tags": [
       "strong"
     ]
@@ -3654,7 +3654,7 @@ window.A2_VERBS = [
     "past": "flog",
     "perfect": "ist geflogen",
     "example": "Wir fliegen nach Berlin.",
-    "usage": "",
+    "usage": "Bei Ortswechsel meist sein: Wir sind nach Berlin geflogen. Beim transitiven Gebrauch auch haben: Er hat das Flugzeug geflogen.",
     "tags": [
       "strong"
     ]

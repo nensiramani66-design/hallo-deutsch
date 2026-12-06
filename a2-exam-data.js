@@ -152,7 +152,7 @@ window.HALLO_A2_EXAM={
         ]
       },
       {
-        "text": "A: Fahrradservice Nord – Reparaturen ohne Termin, Mo–Fr 9–18 Uhr.\nB: Schwimmverein – Anfängerkurs für Erwachsene, Dienstagabend.\nC: Bücherei – Bücher und Hörbücher kostenlos ausleihen.\nD: VHS – Deutsch A2, Abendkurs, Anmeldung online.\nE: Kochstudio – Vegetarisch kochen am Samstag.\nF: Reisebüro – Bustickets und Hotelbuchungen.\nX: Kein passendes Angebot.",
+        "text": "A: Fahrradservice Nord – Reparaturen und Fahrradschläuche, ohne Termin, Mo–Fr 9–18 Uhr.\nB: Schwimmverein – Anfängerkurs für Erwachsene, Dienstagabend.\nC: Bücherei – Bücher und Hörbücher kostenlos ausleihen.\nD: VHS – Deutsch A2, Abendkurs, Anmeldung online.\nE: Kochstudio – Vegetarisch kochen am Samstag.\nF: Reisebüro – Bustickets und Hotelbuchungen.\nX: Kein passendes Angebot.",
         "questions": [
           {
             "q": "Amir braucht einen neuen Fahrradschlauch.",

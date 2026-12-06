@@ -150,7 +150,7 @@ window.HALLO_A2_GRAMMAR = [
     ],
     [
       [
-        "Die Büros ___ am Feiertag geschlossen.",
+        "Die Büros ___ am Feiertag geschlossen. (sein, Präteritum)",
         "waren",
         "war",
         "wäre",
@@ -282,7 +282,7 @@ window.HALLO_A2_GRAMMAR = [
         1
       ],
       [
-        "Wir treffen ___ vor dem Museum.",
+        "Wir treffen ___ vor dem Museum. (sich treffen)",
         "uns",
         "sich",
         "euch",
@@ -317,7 +317,7 @@ window.HALLO_A2_GRAMMAR = [
         2
       ],
       [
-        "Die Nachbarn haben ___ entschuldigt.",
+        "Die Nachbarn haben ___ entschuldigt. (sich entschuldigen)",
         "sich",
         "uns",
         "euch",

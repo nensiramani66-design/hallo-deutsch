@@ -2034,7 +2034,7 @@ window.a2Chapters = {
       },
       {
         "german": "das Liebe (Singular)",
-        "english": "here: best",
+        "english": "best wishes (in Alles Liebe!)",
         "id": "a2-4-027"
       },
       {
@@ -4326,7 +4326,7 @@ window.a2Chapters = {
       },
       {
         "german": "die Arbeit, -en",
-        "english": "here: exam",
+        "english": "written school test (in this context)",
         "id": "a2-7-026"
       },
       {
