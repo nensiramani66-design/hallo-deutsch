@@ -113,7 +113,7 @@ window.A2_GAME_DATA = [
       "Erdgeschoss means ground floor. The offer explicitly says there are no steps. Both other apartments are on upper floors without a lift, so they do not meet your accessibility requirement.",
       "Haustiere erlaubt includes cats. Nur Hunde erlaubt excludes cats; keine Haustiere erlaubt prohibits them.",
       "Einziehen means to move into a home. Frei ab 1. Februar means available from 1 February. April and June are later than the month you need.",
-      "Zwei getrennte Schlafzimmer means two separate bedrooms. Only the first offer has two; one bedroom or a single living space is not enough.",
+      "Zwei getrennte Schlafzimmer means two separate bedrooms. Choose the offer with two bedrooms; one bedroom or a single living space is not enough.",
       "Unmöbliert means unfurnished, so you can bring your own furniture. The other offers require the existing furniture to stay or forbid your furniture.",
       "Tagsüber means during the day. A quiet side street is the only offer described as quiet. The construction site and workshop are both described as noisy.",
       "Direkt neben means right next to. A bus stop in front of the building meets this condition; a stop three kilometres away or no bus connection does not.",
@@ -649,7 +649,7 @@ window.A2_GAME_DATA = [
         "Natürlich, ich bringe meine Fahrkarte mit."
       ],
       [
-        "Ich habe die falsche Größe bestellt und möchte die Hose zurückgeben. Frage nach dem Kaufbeleg.",
+        "Dein Freund schreibt: Ich habe die falsche Größe bestellt und möchte die Hose zurückgeben. Frage ihn nach dem Kaufbeleg.",
         "Hast du noch die Rechnung?",
         "Hast du schon eine neue Hose gekauft?",
         "Welche Farbe hat die neue Hose?"
@@ -693,7 +693,7 @@ window.A2_GAME_DATA = [
       "Die Rechnung is the proof of purchase commonly relevant to a return. The other questions do not ask for that document.",
       "Gern geschehen means you’re welcome, the appropriate response to thanks for help already given.",
       "Morgen is tomorrow. The correct reply confirms that someone will be at home on that new delivery day.",
-      "Sonntag means Sunday. The first reply names Saturday; the second refuses the invitation.",
+      "Sonntag means Sunday. The reply confirming Sunday is correct; Saturday is a different day and keine Zeit means the invitation is declined.",
       "Kein Problem acknowledges the other person’s apology; vielen Dank für Ihre Antwort thanks them for their reply. The alternatives describe the responder's own delay."
     ],
     "sceneDescriptions": [
@@ -744,7 +744,7 @@ window.A2_GAME_DATA = [
         "Fahrradverleih"
       ],
       [
-        "Du brauchst eine Bescheinigung über deinen Sprachkurs. Wo fragst du danach?",
+        "Du brauchst eine Bescheinigung über deinen Sprachkurs. Was solltest du tun?",
         "Beim Kursbüro nachfragen",
         "Beim Kursbüro nur nach dem nächsten Kurs fragen",
         "Beim Fundbüro nachfragen"
