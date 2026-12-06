@@ -37,8 +37,8 @@ window.A2_GAME_DATA = [
       [
         "Deine Katze soll mit dir einziehen.",
         "Haustiere erlaubt",
-        "Keine Haustiere",
-        "Nur Hunde erlaubt"
+        "Nur Hunde erlaubt",
+        "Keine Haustiere erlaubt"
       ],
       [
         "Du möchtest schon im Februar einziehen.",
@@ -79,20 +79,20 @@ window.A2_GAME_DATA = [
       [
         "Du kannst nur am Samstag zur Besichtigung kommen.",
         "Besichtigung am Samstag",
-        "Nur am Montag",
-        "Nur am Mittwoch"
+        "Besichtigung am Freitag",
+        "Besichtigung am Sonntag"
       ],
       [
         "Du möchtest wissen, ob die Heizkosten in der Miete enthalten sind.",
         "Sind die Heizkosten in der Miete enthalten?",
-        "Wo steht der Kühlschrank?",
-        "Wann fährt der Bus?"
+        "Sind die Stromkosten in der Miete enthalten?",
+        "Wie hoch ist die Kaution?"
       ],
       [
         "Du brauchst einen Platz für dein Fahrrad im Haus.",
         "Fahrradraum vorhanden",
         "Fahrräder nur draußen",
-        "Kein Platz für Fahrräder"
+        "Fahrräder im Hof abstellen"
       ],
       [
         "Du suchst eine günstigere Wohnung als deine bisherige für 900 Euro.",
@@ -111,18 +111,35 @@ window.A2_GAME_DATA = [
       "Mit Balkon means with a balcony, which is exactly what you need. Ohne Balkon means without a balcony, and nur Keller means only a cellar; neither provides a balcony.",
       "Höchstens means at most. Your maximum monthly rent including heating and specified additional costs is 750 euros. 720 euros is within the limit; 790 and 850 euros exceed it by 40 and 100 euros respectively.",
       "Erdgeschoss means ground floor. The offer explicitly says there are no steps. Both other apartments are on upper floors without a lift, so they do not meet your accessibility requirement.",
-      "Haustiere erlaubt means pets are allowed. A cat is a pet. Keine Haustiere and the offer allowing only dogs do not permit your cat to move in.",
+      "Haustiere erlaubt includes cats. Nur Hunde erlaubt excludes cats; keine Haustiere erlaubt prohibits them.",
       "Einziehen means to move into a home. Frei ab 1. Februar means available from 1 February. April and June are later than the month you need.",
       "Zwei getrennte Schlafzimmer means two separate bedrooms. Only the first offer has two; one bedroom or a single living space is not enough.",
       "Unmöbliert means unfurnished, so you can bring your own furniture. The other offers require the existing furniture to stay or forbid your furniture.",
       "Tagsüber means during the day. A quiet side street is the only offer described as quiet. The construction site and workshop are both described as noisy.",
       "Direkt neben means right next to. A bus stop in front of the building meets this condition; a stop three kilometres away or no bus connection does not.",
       "Mindestens means at least. You need 60 square metres or more. 65 is above the minimum, while 48 and 55 are both too small.",
-      "Nur am Samstag means only on Saturday. A viewing on Saturday is the only one that fits your availability. Monday and Wednesday do not.",
-      "Heizkosten means heating costs, and enthalten means included. The correct question asks whether heating costs are included in the rent. The other questions concern the fridge or bus.",
-      "Fahrradraum vorhanden means a bicycle storage room is available. You need a place inside the building; outdoor storage or no bicycle space does not meet that condition.",
+      "Nur am Samstag means only on Saturday. Friday and Sunday do not meet that availability.",
+      "Heizkosten are heating costs, not electricity costs or the rental deposit.",
+      "Ein Fahrradraum is an indoor bicycle storage room. Draußen and im Hof describe outdoor storage.",
       "Günstiger als means cheaper than. Your current rent is 900 euros. Only 820 euros is below that amount; 950 and 990 are higher.",
       "Both conditions must be met: an Aufzug (lift) and Warmmiete under 800 euros. 780 euros with a lift satisfies both; 760 has no lift and 840 is over budget."
+    ],
+    "sceneDescriptions": [
+      "Wohnung mit Balkon",
+      "Wohnungsangebot und Mietkosten",
+      "Stufenloser Wohnungseingang",
+      "Katze in einer Wohnung",
+      "Einzugstermin im Kalender",
+      "Wohnung mit mehreren Schlafzimmern",
+      "Leerer Wohnraum mit Umzugskartons",
+      "Ruhiges Schlafzimmer",
+      "Wohnhaus an einer Bushaltestelle",
+      "Wohnungsgrundriss mit Flächenangabe",
+      "Wohnungsbesichtigung",
+      "Gespräch über Heizkosten",
+      "Fahrradabstellraum",
+      "Vergleich von Mietangeboten",
+      "Aufzug und Wohnungsangebot"
     ]
   },
   {
@@ -145,14 +162,14 @@ window.A2_GAME_DATA = [
       [
         "Lea hat ihren Rucksack im Büro gelassen, und Ben hat ihn dort gefunden. Wo ist der Fundort?",
         "Im Büro",
-        "Im Bus",
-        "Im Garten"
+        "Im Flur",
+        "Im Besprechungsraum"
       ],
       [
         "Der Hausmeister hat den Schlüssel am Fenster gefunden. Wo lag er?",
         "Am Fenster",
         "Unter dem Bett",
-        "In der Garage"
+        "Neben der Tür"
       ],
       [
         "Mia war zuerst beim Bäcker und danach in der Apotheke. Welche Reihenfolge stimmt?",
@@ -169,8 +186,8 @@ window.A2_GAME_DATA = [
       [
         "Anna hat die Nachricht erst nach dem Mittagessen gelesen. Wann?",
         "Nach dem Mittagessen",
-        "Vor dem Mittagessen",
-        "Beim Frühstück"
+        "Während des Mittagessens",
+        "Vor dem Mittagessen"
       ],
       [
         "Der Brief war gestern im Briefkasten, heute liegt er auf dem Tisch. Wo ist er jetzt?",
@@ -181,8 +198,8 @@ window.A2_GAME_DATA = [
       [
         "Tim konnte nicht anrufen, weil sein Handy kaputt war. Warum?",
         "Das Handy war kaputt.",
-        "Er hatte keinen Stift.",
-        "Er war im Kino."
+        "Der Akku war leer.",
+        "Er hatte sein Handy vergessen."
       ],
       [
         "Die Nachbarin hat das Paket für Eva angenommen. Wer hat es angenommen?",
@@ -205,8 +222,8 @@ window.A2_GAME_DATA = [
       [
         "Die Bibliothek war geschlossen, deshalb hat Sara das Buch nicht abgegeben. Warum?",
         "Die Bibliothek war geschlossen.",
-        "Sara hatte kein Buch.",
-        "Das Buch war zu schwer."
+        "Die Bibliothek war zu weit weg.",
+        "Sara hatte das Buch vergessen."
       ],
       [
         "Max hat den Termin auf Donnerstag verschoben, weil er am Mittwoch arbeiten muss. Wann ist der neue Termin?",
@@ -223,8 +240,8 @@ window.A2_GAME_DATA = [
       [
         "Am Morgen war die Tür offen, aber um zwölf Uhr hat der Hausmeister sie geschlossen. Wann wurde sie geschlossen?",
         "Um zwölf Uhr",
-        "Am frühen Morgen",
-        "Am Abend"
+        "Um elf Uhr",
+        "Um ein Uhr"
       ],
       [
         "Erst hat Ali die Fahrkarte gekauft, dann ist er zum Gleis gegangen und schließlich eingestiegen. Welche Reihenfolge stimmt?",
@@ -234,21 +251,38 @@ window.A2_GAME_DATA = [
       ]
     ],
     "explanations": [
-      "Dort means there and refers to im Büro, the office where Lea left the backpack. Ben found it there, not on the bus or in the garden.",
-      "Am Fenster means at or by the window. The sentence explicitly states this location; the bed and garage are not mentioned.",
+      "Dort refers to im Büro, the explicitly stated place where Lea left the backpack.",
+      "Am Fenster means at or by the window. The bed and the door are not the locations named in the sentence.",
       "Zuerst means first, and danach means afterwards. Mia went to the bakery first and the pharmacy second. The other options reverse or omit a stop.",
       "Den blauen refers to den blauen Koffer, the blue suitcase. Paul's own suitcase is red, but aber introduces the contrast: he took the blue one instead.",
-      "Erst nach means not until after. Anna read the message after lunch, not before lunch or at breakfast.",
+      "Erst nach dem Mittagessen means not until after lunch. It is not during or before lunch.",
       "Gestern means yesterday and heute means today. The question asks where the letter is now. Today it is on the table; the mailbox was yesterday's location.",
-      "Weil introduces the reason. Sein Handy war kaputt means his mobile phone was broken. A missing pen or a cinema visit is not given as the reason.",
+      "Kaputt means broken. The text gives no information about a flat battery or a forgotten phone.",
       "Die Nachbarin is the female neighbour and the subject of hat ... angenommen (accepted). She accepted the parcel for Eva; neither Eva nor the driver is named as the person who accepted it.",
       "Durch means through. The sentence says the dog ran out through the open garden door, not through a window or the cellar door.",
       "In den Schrank describes where Jonas put the glasses. Im Schrank describes their location after that action. The question asks where he left them, not whether he later moved them.",
-      "Deshalb means therefore and introduces the consequence. The library was closed, so Sara could not return the book. There is no information about the book being missing or too heavy.",
+      "Geschlossen means closed, which is the reason introduced by deshalb.",
       "Auf Donnerstag verschoben means postponed or rescheduled to Thursday. Wednesday is the reason for the change because Max must work that day, not the new appointment date.",
       "Gehören means to belong to. Der Regenschirm gehört Nina directly identifies Nina as the owner, and her name on it confirms this. Tom and Lea are not mentioned.",
-      "Um zwölf Uhr means at twelve o'clock. The door was open in the morning, but the caretaker closed it at twelve, not early in the morning or in the evening.",
+      "Um zwölf Uhr means at twelve o’clock. Eleven and one are different times.",
       "Erst, dann and schließlich mean first, then and finally. Ali bought the ticket, went to the platform and boarded in that order. Both alternatives change the sequence."
+    ],
+    "sceneDescriptions": [
+      "Rucksack im Büro",
+      "Schlüssel am Fenster",
+      "Einkauf in einer Bäckerei und Apotheke",
+      "Blauer und roter Koffer",
+      "Handynachricht nach einer Mahlzeit",
+      "Brief auf einem Tisch",
+      "Beschädigtes Handy",
+      "Paketübergabe an der Haustür",
+      "Hund an einem Gartentor",
+      "Brille im Schließfach",
+      "Geschlossene Bibliothek",
+      "Änderung eines Termins",
+      "Regenschirm mit Namensschild",
+      "Hausmeister an der Tür und Uhr",
+      "Reisender mit Fahrkarte am Zug"
     ]
   },
   {
@@ -271,8 +305,8 @@ window.A2_GAME_DATA = [
       [
         "Frau Roth bittet dich, die Rechnung per E-Mail zu schicken.",
         "Rechnung senden",
-        "Rechnung wegwerfen",
-        "Rechnung ausdrucken und behalten"
+        "Rechnung ausdrucken",
+        "Rechnung per Post schicken"
       ],
       [
         "Du sollst zuerst die Gäste begrüßen und danach den Raum vorbereiten.",
@@ -283,20 +317,20 @@ window.A2_GAME_DATA = [
       [
         "Der Drucker funktioniert nicht, deshalb sollst du den Techniker informieren.",
         "Techniker informieren",
-        "Drucker weiter benutzen",
-        "Fenster öffnen"
+        "Einen neuen Drucker bestellen",
+        "Den Drucker einfach ausschalten"
       ],
       [
-        "Deine Kollegin möchte wissen, wann du morgen anfangen kannst.",
+        "Deine Kollegin möchte wissen, wann du morgen anfangen kannst. Du hast ab acht Uhr Zeit.",
         "Ich kann um acht Uhr anfangen.",
-        "Der Kaffee ist heiß.",
-        "Ich wohne im dritten Stock."
+        "Ich kann um neun Uhr anfangen.",
+        "Ich kann erst um zehn Uhr anfangen."
       ],
       [
         "Du hast die falsche Datei geschickt und möchtest dich entschuldigen.",
         "Entschuldigung, ich schicke gleich die richtige Datei.",
-        "Herzlichen Glückwunsch!",
-        "Das Essen schmeckt gut."
+        "Entschuldigung, ich schicke die Datei nächste Woche.",
+        "Danke, ich habe die richtige Datei erhalten."
       ],
       [
         "Die Chefin hat die Besprechung auf Freitag verschoben.",
@@ -307,20 +341,20 @@ window.A2_GAME_DATA = [
       [
         "Der Kunde braucht eine Kopie des Vertrags.",
         "Vertrag kopieren",
-        "Vertrag vernichten",
-        "Kunden ignorieren"
+        "Den Vertrag unterschreiben",
+        "Den Vertrag per E-Mail verschicken"
       ],
       [
         "Du bist krank und kannst heute nicht zur Arbeit kommen.",
         "Der Chefin Bescheid sagen",
-        "Ohne Nachricht fehlen",
-        "Einen Urlaub buchen"
+        "Erst nach Feierabend Bescheid sagen",
+        "Ohne Nachricht zu Hause bleiben"
       ],
       [
-        "Dein Kollege fragt höflich nach Hilfe beim Tragen einer Kiste.",
+        "Dein Kollege fragt höflich nach Hilfe beim Tragen einer Kiste. Du möchtest ihm helfen.",
         "Ja, ich helfe dir gern.",
-        "Die Suppe ist kalt.",
-        "Ich habe gestern bezahlt."
+        "Tut mir leid, ich kann dir nicht helfen.",
+        "Kannst du die Kiste allein tragen?"
       ],
       [
         "Die Chefin möchte, dass du die Post vor der Pause abholst.",
@@ -331,14 +365,14 @@ window.A2_GAME_DATA = [
       [
         "Du weißt nicht, wo die neuen Ordner stehen.",
         "Könnten Sie mir sagen, wo die Ordner stehen?",
-        "Wie schmeckt der Kuchen?",
-        "Wie alt ist das Haus?"
+        "Könnten Sie mir sagen, wann die Ordner geliefert werden?",
+        "Könnten Sie mir sagen, wem die Ordner gehören?"
       ],
       [
         "Ein Gast wartet an der Rezeption auf Herrn Klein.",
         "Herrn Klein informieren",
-        "Den Gast nach Hause schicken",
-        "Die Rechnung bezahlen"
+        "Den Gast bitten, morgen wiederzukommen",
+        "Herrn Klein erst nach Feierabend informieren"
       ],
       [
         "Du musst den Arbeitsplatz aufräumen und kannst danach gehen.",
@@ -349,32 +383,49 @@ window.A2_GAME_DATA = [
       [
         "Die Kollegin hat dir geholfen, und du möchtest dich bedanken.",
         "Vielen Dank für deine Hilfe.",
-        "Gute Besserung!",
-        "Frohes neues Jahr!"
+        "Vielen Dank für Ihre Einladung.",
+        "Entschuldigung für die Verspätung."
       ],
       [
         "Du hast morgen einen Arzttermin und möchtest später anfangen.",
         "Könnte ich morgen etwas später anfangen?",
-        "Ich habe eine neue Tasche gekauft.",
-        "Die Tür ist geschlossen."
+        "Könnte ich morgen etwas früher anfangen?",
+        "Könnte ich morgen etwas früher nach Hause gehen?"
       ]
     ],
     "explanations": [
-      "Per E-Mail schicken means to send by email. Frau Roth asks you to send the invoice, not throw it away or print it and keep it.",
+      "Per E-Mail schicken means send by email, not print the invoice or send it by post.",
       "Zuerst means first and danach means afterwards. Greet the guests before preparing the room. Reversing the tasks or going home does not follow the instruction.",
-      "Der Drucker funktioniert nicht means the printer is not working. Deshalb introduces the required action: inform the technician, rather than keep using the broken printer or open a window.",
-      "Wann asks when. Ich kann um acht Uhr anfangen gives a possible starting time and uses the modal verb können correctly. The other replies are unrelated to the question.",
-      "Entschuldigung means sorry. Schicke gleich die richtige Datei promises to send the correct file shortly. Congratulations or a comment about food would not apologise for the mistake.",
+      "Den Techniker informieren means notify the technician. Ordering a replacement or switching off the printer does not fulfil that instruction.",
+      "Um acht Uhr specifies an 08:00 start. Neun Uhr and zehn Uhr mean 09:00 and 10:00.",
+      "Entschuldigung plus gleich die richtige Datei schicken both acknowledges the error and promises an immediate correction.",
       "Auf Freitag verschoben means moved to Friday. Enter Friday in the calendar, not Monday or Wednesday.",
-      "Eine Kopie des Vertrags means a copy of the contract. Vertrag kopieren fulfils the customer's request; destroying the contract or ignoring the customer does not.",
-      "Bescheid sagen means to let someone know. Since you cannot come to work because you are ill, inform your supervisor. Staying away without notice or booking a holiday does not address the situation.",
-      "Beim Tragen einer Kiste means while carrying a box. Ja, ich helfe dir gern offers the requested help. The other statements about soup or payment do not respond to the request.",
+      "Eine Kopie des Vertrags means a copy of the contract. Signing or emailing it is not the requested copying action.",
+      "Bescheid sagen means notify someone. Inform your manager promptly if illness prevents you from attending work.",
+      "Ja, ich helfe dir gern accepts the request for help. The other responses refuse or ask the colleague to carry it alone.",
       "Vor der Pause means before the break. Collect the mail before that time, not after work, and do not leave it uncollected.",
-      "Könnten Sie mir sagen, wo ... stehen? is a polite indirect question asking where the folders are. The questions about cake and the age of the house are unrelated.",
-      "Auf Herrn Klein warten means to wait for Mr Klein. Informing him is the relevant next action; sending the guest away or paying an invoice does not help the guest meet him.",
+      "Wo asks where something is. Wann asks when, and wem asks to whom something belongs.",
+      "Herrn Klein informieren is the appropriate immediate action when his guest is waiting.",
       "Danach means afterwards. You must tidy the workplace before leaving, not leave first or do nothing.",
-      "Vielen Dank für deine Hilfe means thank you very much for your help. Gute Besserung wishes someone a speedy recovery, and Frohes neues Jahr means Happy New Year.",
-      "Könnte ich ...? is a polite way to ask permission. The correct reply asks to start work later tomorrow; the bag and closed door statements do not make that request."
+      "Vielen Dank für deine Hilfe thanks a colleague specifically for her help, rather than for an invitation or apologizing for lateness.",
+      "Später anfangen means start later. Früher anfangen means start earlier, and früher nach Hause gehen means leave earlier."
+    ],
+    "sceneDescriptions": [
+      "Rechnung am Computer",
+      "Gäste an der Rezeption",
+      "Mitarbeiter am Drucker",
+      "Gespräch über Arbeitsbeginn",
+      "E-Mail und Dateianhang",
+      "Kalender für eine Besprechung",
+      "Vertrag am Kopierer",
+      "Kranker Mitarbeiter telefoniert mit seiner Chefin",
+      "Kollegen tragen eine Kiste",
+      "Post im Büro",
+      "Gespräch über Ordner",
+      "Wartender Gast an der Rezeption",
+      "Mitarbeiter räumt den Schreibtisch auf",
+      "Gespräch mit einer Kollegin",
+      "Gespräch über einen Arzttermin"
     ]
   },
   {
@@ -501,6 +552,23 @@ window.A2_GAME_DATA = [
       "Vor das Fenster means to a position in front of the window. Schiebe tells you to move the chair there. The corridor or behind the door would not match the clue.",
       "Im schwarzen Mantel means in the black coat. In einer seiner Taschen means in one of its pockets. The white shirt and blue trousers are not the described garment.",
       "Verschlossene Tür means locked door. Now that you have found the key, use it to open the door. Throwing the key away or closing a window does not complete the task."
+    ],
+    "sceneDescriptions": [
+      "Schlüssel unter einem angehobenen Teppich",
+      "Karte zwischen Büchern",
+      "Geöffnete obere Schublade",
+      "Nachricht hinter einem Spiegel",
+      "Rote Kiste am Regal",
+      "Zettel in einer grünen Tasche",
+      "Taschenlampe und Batterie",
+      "Code auf der Rückseite eines Fotos",
+      "Brief neben einer Uhr",
+      "Karte in einem Schrank",
+      "Zwei unterschiedlich große Bücher",
+      "Karte in einer Holzkiste",
+      "Stuhl vor einem Fenster",
+      "Schlüssel in einer schwarzen Manteltasche",
+      "Schlüssel im Türschloss"
     ]
   },
   {
@@ -521,112 +589,129 @@ window.A2_GAME_DATA = [
     "icon": "✉",
     "items": [
       [
-        "Hallo, ich kann morgen leider nicht kommen. Können wir uns am Freitag treffen?",
+        "Hallo, ich kann morgen leider nicht kommen. Können wir uns am Freitag treffen? Du möchtest zusagen.",
         "Ja, Freitag passt mir gut.",
-        "Gute Nacht, ich habe Hunger.",
-        "Das Fenster ist groß."
+        "Leider passt mir Freitag nicht.",
+        "Können wir uns schon am Donnerstag treffen?"
       ],
       [
-        "Guten Tag, bitte bestätigen Sie Ihren Termin am Montag.",
+        "Guten Tag, bitte bestätigen Sie Ihren Termin am Montag. Du möchtest den Termin bestätigen.",
         "Vielen Dank, ich bestätige den Termin.",
-        "Alles Gute zum Geburtstag!",
-        "Ich mag Kartoffeln."
+        "Vielen Dank, ich möchte den Termin absagen.",
+        "Vielen Dank, ich möchte den Termin verschieben."
       ],
       [
-        "Liebe Mia, ich habe heute Geburtstag und lade dich ein.",
+        "Liebe Mia, ich habe heute Geburtstag und lade dich ein. Du möchtest zusagen.",
         "Danke für die Einladung, ich komme gern.",
-        "Gute Besserung!",
-        "Bitte reparieren Sie die Heizung."
+        "Danke für die Einladung, leider kann ich nicht kommen.",
+        "Alles Gute, ich melde mich nächste Woche."
       ],
       [
-        "Leider ist die Heizung in Ihrer Wohnung noch kaputt.",
+        "Leider ist die Heizung in Ihrer Wohnung noch kaputt. Du möchtest wissen, wann sie repariert werden kann.",
         "Wann kann der Techniker kommen?",
-        "Herzlichen Glückwunsch!",
-        "Ich wünsche dir schöne Ferien."
+        "Wann wurde die Heizung repariert?",
+        "Kann ich die Rechnung für die Reparatur bekommen?"
       ],
       [
-        "Hallo, ich habe deine Bücher noch bei mir.",
+        "Hallo, ich habe deine Bücher noch bei mir. Du brauchst die Bücher morgen.",
         "Könntest du sie mir morgen mitbringen?",
-        "Das Wetter war schön.",
-        "Ich bin gestern geschwommen."
+        "Könntest du sie mir nächste Woche mitbringen?",
+        "Könntest du mir andere Bücher mitbringen?"
       ],
       [
-        "Sehr geehrte Frau Berger, der Kurs beginnt eine Woche später.",
+        "Sehr geehrte Frau Berger, der Kurs beginnt eine Woche später. Du möchtest die neue Information höflich bestätigen.",
         "Danke für die Information.",
-        "Hallo Schatz, guten Appetit!",
-        "Ich esse keine Suppe."
+        "Danke, ich komme zum ursprünglichen Termin.",
+        "Danke, ich warte heute vor dem Kursraum."
       ],
       [
-        "Ich bin krank und bleibe heute zu Hause.",
+        "Ich bin krank und bleibe heute zu Hause. Du möchtest der Person gute Besserung wünschen.",
         "Gute Besserung, erhol dich gut!",
-        "Viel Spaß beim Konzert!",
-        "Frohe Weihnachten!"
+        "Viel Spaß bei der Arbeit!",
+        "Gute Reise und einen schönen Urlaub!"
       ],
       [
-        "Kannst du mir bitte sagen, wie ich mich für den Kurs anmelden kann?",
+        "Kannst du mir bitte sagen, wie ich mich für den Kurs anmelden kann? Die Anmeldung erfolgt online.",
         "Du kannst das Formular auf der Webseite ausfüllen.",
-        "Der Tisch ist aus Holz.",
-        "Ich habe meine Jacke vergessen."
+        "Du kannst das Formular im Kursbüro abholen.",
+        "Du musst zuerst persönlich zur Anmeldung kommen."
       ],
       [
-        "Wir treffen uns um 18 Uhr, aber ich komme zehn Minuten später.",
+        "Wir treffen uns um 18 Uhr, aber ich komme zehn Minuten später. Du möchtest auf die Person warten.",
         "Kein Problem, ich warte auf dich.",
-        "Danke für das Geschenk!",
-        "Die Wohnung hat drei Zimmer."
+        "Dann komme ich schon um 17:50 Uhr.",
+        "Dann treffen wir uns lieber morgen."
       ],
       [
-        "Bitte bringen Sie morgen Ihren Ausweis mit.",
+        "Bitte bringen Sie morgen Ihren Ausweis mit. Du möchtest das bestätigen.",
         "Natürlich, ich bringe ihn mit.",
-        "Der Zug ist blau.",
-        "Ich kaufe Milch."
+        "Natürlich, ich bringe ihn nächste Woche mit.",
+        "Natürlich, ich bringe meine Fahrkarte mit."
       ],
       [
-        "Ich habe die falsche Größe bestellt und möchte die Hose zurückgeben.",
+        "Ich habe die falsche Größe bestellt und möchte die Hose zurückgeben. Frage nach dem Kaufbeleg.",
         "Hast du noch die Rechnung?",
-        "Wann beginnt der Film?",
-        "Wie heißt dein Hund?"
+        "Hast du schon eine neue Hose gekauft?",
+        "Welche Farbe hat die neue Hose?"
       ],
       [
-        "Hallo Sam, danke, dass du mir beim Umzug geholfen hast.",
+        "Hallo Sam, danke, dass du mir beim Umzug geholfen hast. Du möchtest höflich auf den Dank antworten.",
         "Gern geschehen!",
-        "Es tut mir leid, dass du krank bist.",
-        "Wann ist die Praxis geöffnet?"
+        "Vielen Dank für die Einladung!",
+        "Entschuldigung, dass ich nicht helfen konnte."
       ],
       [
-        "Die Lieferung kommt heute nicht, sondern morgen.",
+        "Die Lieferung kommt heute nicht, sondern morgen. Du bist morgen zu Hause.",
         "Danke, morgen bin ich zu Hause.",
-        "Ich gratuliere dir zur Prüfung.",
-        "Wir waren im Schwimmbad."
+        "Danke, heute bin ich zu Hause.",
+        "Danke, bitte liefern Sie erst nächste Woche."
       ],
       [
-        "Ich möchte dich zum Essen einladen. Hast du am Sonntag Zeit?",
+        "Ich möchte dich zum Essen einladen. Hast du am Sonntag Zeit? Du möchtest zusagen.",
         "Ja, am Sonntag habe ich Zeit.",
-        "Bitte schicken Sie den Vertrag.",
-        "Die Schuhe sind zu klein."
+        "Ja, am Samstag habe ich Zeit.",
+        "Leider habe ich am Sonntag keine Zeit."
       ],
       [
-        "Entschuldigen Sie, ich habe Ihre letzte Nachricht erst heute gelesen.",
+        "Entschuldigen Sie, ich habe Ihre letzte Nachricht erst heute gelesen. Du möchtest die Entschuldigung annehmen.",
         "Kein Problem, vielen Dank für Ihre Antwort.",
-        "Gute Reise, mein Freund!",
-        "Ich hätte gern zwei Brötchen."
+        "Vielen Dank, ich habe Ihnen noch nicht geantwortet.",
+        "Bitte entschuldigen Sie meine verspätete Antwort."
       ]
     ],
     "explanations": [
-      "Können wir uns am Freitag treffen? asks to reschedule the meeting to Friday. Freitag passt mir gut means Friday works for me. The other replies do not address the proposed date.",
-      "Bestätigen means to confirm. The correct formal reply confirms the Monday appointment. Birthday wishes or a statement about potatoes do not confirm it.",
-      "Ich lade dich ein means I invite you. Danke für die Einladung, ich komme gern thanks the sender and accepts the invitation. A recovery wish or a heating repair request is unrelated.",
-      "Die Heizung ist kaputt means the heating is broken. Asking when the technician can come is a relevant formal reply. Congratulations and holiday wishes do not address the repair.",
-      "Deine Bücher noch bei mir means the sender still has your books. Könntest du sie mir morgen mitbringen? politely asks them to bring the books tomorrow. Weather and swimming are unrelated.",
-      "Eine Woche später means one week later. Danke für die Information acknowledges the changed course start. The other messages do not acknowledge the update.",
-      "Gute Besserung means get well soon, and erhol dich gut means rest and recover. They suit a sick friend, unlike concert or Christmas wishes.",
-      "Sich anmelden means to register. The correct reply explains how: complete the form on the website. The statements about a table or jacket give no registration instructions.",
-      "Zehn Minuten später means ten minutes later. Ich warte auf dich means I will wait for you, a suitable response to the delay. The other replies are about gifts and housing.",
-      "Ausweis means identity document and mitbringen means bring along. Natürlich, ich bringe ihn mit confirms that you will bring it. Ihn refers to the masculine noun Ausweis.",
-      "Zurückgeben means to return an item. Asking whether the person still has the receipt is relevant because it may help with a return. A film time or a dog's name is unrelated; a receipt is not always legally required.",
-      "Gern geschehen means you are welcome. It is an appropriate reply to thanks for helping with a move. A recovery wish or a question about a medical practice does not respond to the thanks.",
-      "Nicht heute, sondern morgen means not today but tomorrow. The correct reply acknowledges the change and says you will be home tomorrow. The exam and swimming messages are unrelated.",
-      "Die Einladung zum Essen is an invitation to a meal. The sender asks whether you are free on Sunday. The correct response confirms availability; the contract and shoes do not address it.",
-      "Entschuldigen Sie introduces a formal apology. Kein Problem, vielen Dank für Ihre Antwort accepts the apology and thanks the sender. A travel wish or an order for bread is unrelated."
+      "Freitag passt mir gut accepts the proposed Friday meeting. The other replies reject Friday or propose Thursday.",
+      "Bestätigen means confirm. Absagen means cancel and verschieben means postpone.",
+      "Ich komme gern accepts the invitation; the other replies do not confirm attendance.",
+      "Noch kaputt means still broken. Asking when the technician can come addresses the unresolved problem.",
+      "Sie refers to the books already borrowed. Morgen specifies the requested return date.",
+      "Danke für die Information acknowledges the changed course start without insisting on the old schedule.",
+      "Gute Besserung and erhol dich gut are suitable wishes for someone who is sick and resting.",
+      "Auf der Webseite ausfüllen means fill in the form online, which matches the requested method.",
+      "Kein Problem, ich warte auf dich accepts the ten-minute delay at the same meeting. The other responses change the time or date.",
+      "Ihn refers to the masculine noun Ausweis. Morgen means tomorrow, not next week.",
+      "Die Rechnung is the proof of purchase commonly relevant to a return. The other questions do not ask for that document.",
+      "Gern geschehen means you’re welcome, the appropriate response to thanks for help already given.",
+      "Morgen is tomorrow. The correct reply confirms that someone will be at home on that new delivery day.",
+      "Sonntag means Sunday. The first reply names Saturday; the second refuses the invitation.",
+      "Kein Problem acknowledges the other person’s apology; vielen Dank für Ihre Antwort thanks them for their reply. The alternatives describe the responder's own delay."
+    ],
+    "sceneDescriptions": [
+      "Nachricht und Wochenplan",
+      "Terminbestätigung",
+      "Geburtstagseinladung",
+      "Heizung in einer Wohnung",
+      "Bücher zur Rückgabe",
+      "Verschobener Kursstart im Kalender",
+      "Kranke Person zu Hause",
+      "Online-Anmeldung für einen Kurs",
+      "Warten im Café",
+      "Ausweis und persönliche Gegenstände",
+      "Hose für die Rückgabe",
+      "Hilfe beim Umzug",
+      "Nachricht über eine verschobene Lieferung",
+      "Einladung zum Essen",
+      "Entschuldigung per Nachricht"
     ]
   },
   {
@@ -647,70 +732,70 @@ window.A2_GAME_DATA = [
     "icon": "◉",
     "items": [
       [
-        "Du möchtest ein Buch für zwei Wochen ausleihen.",
+        "Du möchtest ein Buch für zwei Wochen ausleihen. Wo kannst du das tun?",
         "Bibliothek",
-        "Bäckerei",
-        "Autowerkstatt"
+        "Buchhandlung",
+        "Schreibwarenladen"
       ],
       [
-        "Dein Fahrrad hat einen kaputten Reifen.",
+        "Dein Fahrrad hat einen kaputten Reifen. Wo kannst du es reparieren lassen?",
         "Fahrradwerkstatt",
-        "Kino",
-        "Schwimmbad"
+        "Autowerkstatt",
+        "Fahrradverleih"
       ],
       [
-        "Du brauchst eine Bescheinigung über deinen Sprachkurs.",
+        "Du brauchst eine Bescheinigung über deinen Sprachkurs. Wo fragst du danach?",
         "Beim Kursbüro nachfragen",
-        "Im Supermarkt fragen",
-        "Im Park warten"
+        "Beim Kursbüro nur nach dem nächsten Kurs fragen",
+        "Beim Fundbüro nachfragen"
       ],
       [
         "Du hast deinen Regenschirm im Bus vergessen.",
         "Beim Fundbüro nachfragen",
-        "Beim Friseur fragen",
-        "Beim Bäcker fragen"
+        "Beim Fahrkartenautomaten nachfragen",
+        "Beim Reisebüro nachfragen"
       ],
       [
-        "Du möchtest am Wochenende mit Freunden grillen, aber es soll regnen.",
+        "Du möchtest am Wochenende mit Freunden grillen, aber es soll regnen. Ihr möchtet euch trotzdem treffen.",
         "Ein Treffen drinnen planen",
-        "Ohne Schutz im Regen essen",
-        "Alle Freunde ignorieren"
+        "Das Treffen wie geplant im Freien lassen",
+        "Das Treffen auf einen unbestimmten Zeitpunkt verschieben"
       ],
       [
         "Du hast online eine Jacke gekauft, die zu klein ist.",
         "Nach einem Umtausch fragen",
-        "Die Jacke sofort wegwerfen",
-        "Noch dieselbe Größe bestellen"
+        "Noch dieselbe Größe bestellen",
+        "Nach einer kleineren Größe fragen"
       ],
       [
         "Du möchtest wissen, ob du im Schwimmbad einen Kurs besuchen kannst.",
         "Nach einem Schwimmkurs fragen",
-        "Eine Fahrkarte kaufen",
-        "Ein Paket abholen"
+        "Nach den Öffnungszeiten des Schwimmbads fragen",
+        "Eine einzelne Eintrittskarte kaufen"
       ],
       [
-        "Deine Waschmaschine funktioniert nicht mehr.",
+        "Deine Waschmaschine funktioniert nicht mehr. Du möchtest sie reparieren lassen.",
         "Einen Reparaturtermin vereinbaren",
-        "Einen Kinofilm buchen",
-        "Einen Briefkasten kaufen"
+        "Eine neue Waschmaschine bestellen",
+        "Nur nach dem Preis einer Waschmaschine fragen"
       ],
       [
         "Du kannst zu einem vereinbarten Termin nicht kommen.",
         "Den Termin rechtzeitig absagen oder verschieben",
-        "Einfach nicht kommen",
-        "Einen neuen Ausweis kaufen"
+        "Erst nach dem Termin Bescheid sagen",
+        "Den Termin bestätigen und nicht kommen"
       ],
       [
         "Du möchtest einem neuen Nachbarn deine Hilfe anbieten.",
         "Kann ich Ihnen beim Tragen helfen?",
-        "Warum sind Sie hier?",
-        "Ich möchte nichts hören."
+        "Können Sie mir beim Tragen helfen?",
+        "Können Sie die Kisten bitte allein tragen?"
       ],
       [
         "Du hast eine Rechnung erhalten, die du nicht verstehst.",
         "Um eine Erklärung bitten",
-        "Die Rechnung ohne Prüfung wegwerfen",
-        "Eine andere Rechnung schreiben"
+        "Um eine neue Rechnung bitten, ohne die alte zu erklären",
+        "Die Rechnung sofort bezahlen, ohne sie zu prüfen"
       ],
       [
         "Du arbeitest tagsüber und möchtest nach der Arbeit einen Deutschkurs besuchen.",
@@ -719,40 +804,57 @@ window.A2_GAME_DATA = [
         "Kurs nur am frühen Morgen"
       ],
       [
-        "Du hast deiner Freundin ein Buch geliehen und brauchst es zurück.",
+        "Du hast deinem Freund ein Buch geliehen und brauchst es zurück.",
         "Könntest du mir das Buch zurückgeben?",
-        "Kannst du mir ein Fahrrad reparieren?",
-        "Wo ist der Bahnhof?"
+        "Könntest du mir ein anderes Buch leihen?",
+        "Könntest du das Buch noch länger behalten?"
       ],
       [
-        "Du möchtest mit zwei Freunden kochen, aber einer isst kein Fleisch.",
+        "Du möchtest mit zwei Freunden ein gemeinsames Gericht kochen, aber einer isst kein Fleisch.",
         "Ein Gericht ohne Fleisch planen",
         "Nur Fleischgerichte vorbereiten",
-        "Den Freund nicht einladen"
+        "Für den Freund nur eine Beilage planen"
       ],
       [
         "Du hast eine Einladung bekommen, kannst aber nicht kommen und möchtest höflich antworten.",
         "Danke für die Einladung, leider kann ich nicht kommen.",
-        "Das ist mir egal.",
-        "Ich habe meine Schuhe geputzt."
+        "Danke für die Einladung, ich komme gern.",
+        "Ich komme, aber erst eine Stunde später."
       ]
     ],
     "explanations": [
-      "Ein Buch ausleihen means to borrow a book. A Bibliothek (library) is the place for borrowing books. A bakery sells baked goods and a car workshop repairs cars.",
-      "Ein kaputter Reifen is a damaged tyre. A Fahrradwerkstatt repairs bicycles and their tyres. A cinema or swimming pool does not provide that repair.",
-      "Eine Bescheinigung is a certificate or written confirmation. The language course office is the relevant place to request a document about your course, not a supermarket or park.",
-      "Vergessen means to forget or leave behind. A Fundbüro is a lost-property office that can help locate an item left on a bus. A hairdresser or bakery is unrelated.",
-      "Aber es soll regnen means but rain is expected. An indoor meeting is the sensible option for keeping everyone dry. Eating in the rain without protection or ignoring friends does not solve the stated problem.",
-      "Zu klein means too small. Umtausch means exchange, so asking for an exchange may help you get a suitable size. Throwing it away or ordering the same size does not solve the fit problem.",
-      "Schwimmbad means swimming pool. A Schwimmkurs is a swimming course. Asking about such a course addresses your question, unlike buying a ticket for transport or collecting a parcel.",
-      "Funktioniert nicht mehr means no longer works. Einen Reparaturtermin vereinbaren means arrange a repair appointment. Booking a film or buying a mailbox will not address the broken washing machine.",
-      "Absagen means to cancel and verschieben means to reschedule. Notify the other party in time if you cannot attend; simply failing to come or buying an ID does not resolve the appointment.",
-      "Hilfe anbieten means to offer help. Kann ich Ihnen beim Tragen helfen? politely offers assistance with carrying things. The other replies do not offer help.",
-      "Eine Erklärung means an explanation. If you do not understand an invoice, ask for clarification rather than discard it or write a different invoice.",
-      "Nach der Arbeit means after work. The evening course is the one explicitly scheduled after your working hours; the morning alternatives conflict with the given daytime schedule.",
-      "Geliehen means lent in this context, and zurückgeben means give back. The polite question asks for your book to be returned, not for a bicycle repair or directions.",
-      "Ein Gericht ohne Fleisch means a dish without meat. It allows all three friends to eat together. Preparing only meat dishes or excluding your friend does not meet that goal.",
-      "Leider kann ich nicht kommen means unfortunately I cannot come. Thanking the sender for the invitation before declining is polite. Das ist mir egal means I do not care, and the shoe comment is unrelated."
+      "In einer Bibliothek kann man Bücher ausleihen. A bookshop sells books, while a stationery shop sells writing supplies.",
+      "A Fahrradwerkstatt repairs bicycles and damaged tyres; a car workshop repairs cars, while a bicycle rental service primarily rents bicycles.",
+      "A language-course certificate is issued or arranged by the course office. Asking only about a new course or at lost property does not request the certificate.",
+      "The Fundbüro is the lost-property office, where objects left on a bus may be reported or collected.",
+      "Ein Treffen drinnen planen keeps the weekend gathering possible despite rain. The other options do not arrange an indoor meeting.",
+      "Umtausch means exchange. A jacket that is already too small should be exchanged for a larger size, not the same or a smaller size.",
+      "Nach einem Schwimmkurs fragen asks about lessons, not simply opening hours or a single admission.",
+      "Einen Reparaturtermin vereinbaren arranges repair of the existing machine rather than buying or pricing a new one.",
+      "Rechtzeitig means in good time. Cancel or reschedule before the appointment instead of notifying someone afterwards or failing to attend.",
+      "Kann ich Ihnen beim Tragen helfen? offers help to the neighbour. Können Sie mir asks the neighbour to help you.",
+      "Um eine Erklärung bitten asks for clarification before taking further action.",
+      "Abendkurs means an evening course after daytime work. A morning class would conflict with the stated schedule.",
+      "Zurückgeben means give back. The correct request asks for the book already lent to a friend, rather than another loan or a longer borrowing period.",
+      "Ein Gericht ohne Fleisch meets the goal of cooking a shared meal that all three friends can eat.",
+      "Leider kann ich nicht kommen politely declines the invitation. The other replies accept it, either on time or later."
+    ],
+    "sceneDescriptions": [
+      "Bücher in einer Bibliothek",
+      "Beschädigter Fahrradschlauch",
+      "Sprachkursbüro",
+      "Regenschirm im Fundbüro",
+      "Freunde treffen sich drinnen bei Regen",
+      "Umtausch einer Jacke",
+      "Information über einen Schwimmkurs",
+      "Reparatur einer Waschmaschine",
+      "Terminvereinbarung",
+      "Nachbarn tragen Umzugskartons",
+      "Gespräch über eine Rechnung",
+      "Sprachkurs am Abend",
+      "Zwei Freunde sprechen über ein Buch",
+      "Drei Freunde kochen Gemüse",
+      "Gespräch über eine Einladung"
     ]
   }
 ];
