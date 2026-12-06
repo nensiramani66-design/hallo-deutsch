@@ -858,3 +858,1146 @@ window.A2_GAME_DATA = [
     ]
   }
 ];
+
+window.A2_GAME_ADDITIONS = {
+  "apartment": [
+    [
+      {
+        "item": [
+          "Du möchtest im Sommer draußen frühstücken. Was ist für dich wichtig?",
+          "Ein Balkon",
+          "Ein Keller ohne Fenster",
+          "Eine Garage"
+        ],
+        "why": "A balcony provides a place to eat outdoors."
+      },
+      {
+        "item": [
+          "Die Wohnung ist im vierten Stock. Du möchtest nicht so viele Treppen steigen. Was brauchst du?",
+          "Einen Aufzug",
+          "Einen Briefkasten",
+          "Eine Klingel"
+        ],
+        "why": "An elevator helps you reach the upper floor."
+      },
+      {
+        "item": [
+          "Du suchst eine Wohnung für dich allein. Welches Angebot reicht aus?",
+          "Ein kleines Einzimmerapartment",
+          "Ein Büro ohne Küche",
+          "Ein Parkplatz"
+        ],
+        "why": "A one-room apartment is suitable for one person."
+      },
+      {
+        "item": [
+          "Du möchtest deine Wäsche in der Wohnung waschen. Was brauchst du?",
+          "Einen Waschmaschinenanschluss",
+          "Einen Fahrradständer",
+          "Einen Balkon ohne Strom"
+        ],
+        "why": "A washing-machine connection is needed to install the machine."
+      },
+      {
+        "item": [
+          "Du kochst jeden Tag. Welcher Raum ist besonders wichtig?",
+          "Eine Küche",
+          "Ein Dachboden",
+          "Ein Treppenhaus"
+        ],
+        "why": "Küche means kitchen, the room for cooking."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Die Wohnung ist möbliert. Was bedeutet das?",
+          "Möbel sind vorhanden.",
+          "Die Wohnung hat keine Fenster.",
+          "Die Miete ist kostenlos."
+        ],
+        "why": "Möbliert means furnished."
+      },
+      {
+        "item": [
+          "Im Mietangebot steht: Haustiere nach Absprache. Was musst du vor dem Einzug tun?",
+          "Mit dem Vermieter über dein Haustier sprechen.",
+          "Das Haustier sofort verkaufen.",
+          "Die Wohnung ohne Rückfrage mieten."
+        ],
+        "why": "Nach Absprache means by prior agreement."
+      },
+      {
+        "item": [
+          "Du möchtest ab April einziehen. Im Inserat steht: frei ab 1. Mai. Passt das?",
+          "Nein, die Wohnung ist erst im Mai frei.",
+          "Ja, sie ist schon im März frei.",
+          "Ja, sie ist im April frei."
+        ],
+        "why": "The apartment is not available until May."
+      },
+      {
+        "item": [
+          "Die Kaltmiete beträgt 590 Euro. Die Nebenkosten sind 160 Euro. Was bedeutet Nebenkosten?",
+          "Zusätzliche Wohnkosten",
+          "Die Kaution",
+          "Der Kaufpreis"
+        ],
+        "why": "Nebenkosten are additional recurring housing costs."
+      },
+      {
+        "item": [
+          "Du willst mit einer Freundin zusammenwohnen. Jede Person braucht ein eigenes Zimmer. Was sucht ihr?",
+          "Eine Wohnung mit zwei getrennten Zimmern zum Schlafen",
+          "Ein gemeinsames Einzelbett",
+          "Ein Zimmer ohne Tür"
+        ],
+        "why": "Separate rooms meet both residents' privacy requirement."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Angebot A: 54 m², 690 € warm. Angebot B: 65 m², 790 € warm. Du hast höchstens 750 € und brauchst mindestens 50 m². Was passt?",
+          "Angebot A",
+          "Angebot B",
+          "Keines der Angebote"
+        ],
+        "why": "Only A meets both the rent and size limits."
+      },
+      {
+        "item": [
+          "Die Wohnung kostet 680 € kalt und 110 € Nebenkosten. Wie viel zahlst du monatlich insgesamt?",
+          "790 €",
+          "570 €",
+          "680 €"
+        ],
+        "why": "680 plus 110 equals 790 euros."
+      },
+      {
+        "item": [
+          "Besichtigung: Dienstag 17 Uhr oder Donnerstag 18 Uhr. Du arbeitest dienstags bis 19 Uhr. Welchen Termin nimmst du?",
+          "Donnerstag um 18 Uhr",
+          "Dienstag um 17 Uhr",
+          "Montag um 18 Uhr"
+        ],
+        "why": "Thursday is the offered appointment outside your work conflict."
+      },
+      {
+        "item": [
+          "Du hast einen Mietvertrag unterschrieben, aber ein Wasserhahn ist kaputt. Wen informierst du zuerst?",
+          "Den Vermieter oder die Hausverwaltung",
+          "Den Busfahrer",
+          "Den Verkäufer im Supermarkt"
+        ],
+        "why": "A landlord or property manager can arrange a repair."
+      },
+      {
+        "item": [
+          "Du ziehst am 1. Juni ein. Der Vermieter kann die Schlüssel erst um 15 Uhr übergeben. Wann solltest du mit dem Umzug beginnen?",
+          "Nach der Schlüsselübergabe",
+          "Um 8 Uhr ohne Schlüssel",
+          "Am 31. Mai in der Wohnung"
+        ],
+        "why": "You need access before bringing belongings into the apartment."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Du interessierst dich für eine Wohnung. Welche Anfrage ist höflich?",
+          "Könnten Sie mir bitte den Grundriss schicken?",
+          "Schick mir sofort den Grundriss!",
+          "Du hast den Grundriss gestern geschickt."
+        ],
+        "why": "Könnten Sie is a polite formal request."
+      },
+      {
+        "item": [
+          "Ergänze: Ich suche eine Wohnung, weil ich näher an meiner Arbeit wohnen ___.",
+          "möchte",
+          "möchten",
+          "möchtest"
+        ],
+        "why": "The subject ich takes möchte, at the end of the weil clause."
+      },
+      {
+        "item": [
+          "Du möchtest wissen, ob die Küche mitvermietet wird. Welche indirekte Frage ist richtig?",
+          "Können Sie mir sagen, ob die Küche mitvermietet wird?",
+          "Können Sie mir sagen, ob wird die Küche mitvermietet?",
+          "Können Sie mir sagen, ob die Küche wird mitvermietet?"
+        ],
+        "why": "In an indirect question with ob the finite verb comes last."
+      },
+      {
+        "item": [
+          "Du hast eine Besichtigung verpasst. Was ist eine passende Nachricht?",
+          "Es tut mir leid, dass ich nicht kommen konnte. Wäre ein neuer Termin möglich?",
+          "Ich komme gestern, danke.",
+          "Sie müssen auf mich warten."
+        ],
+        "why": "The message apologizes and politely requests another appointment."
+      },
+      {
+        "item": [
+          "Die Wohnung gefällt dir, aber sie ist zu teuer. Welche Aussage passt?",
+          "Obwohl mir die Wohnung gefällt, kann ich sie mir nicht leisten.",
+          "Weil mir die Wohnung gefällt, ist sie kostenlos.",
+          "Ich kann sie mir leisten, denn ich habe kein Geld."
+        ],
+        "why": "Obwohl introduces a contrast between liking the apartment and being unable to afford it."
+      }
+    ]
+  ],
+  "mystery": [
+    [
+      {
+        "item": [
+          "Der gelbe Brief liegt neben dem Computer. Wo findest du ihn?",
+          "Neben dem Computer",
+          "Unter dem Bett",
+          "Im Kühlschrank"
+        ],
+        "why": "Neben means next to."
+      },
+      {
+        "item": [
+          "Der Hausmeister trägt eine blaue Jacke. Welche Jacke suchst du?",
+          "Die blaue Jacke",
+          "Die rote Jacke",
+          "Die schwarze Jacke"
+        ],
+        "why": "The clue specifies blue."
+      },
+      {
+        "item": [
+          "Amir hat sein Handy im Café vergessen. Wo soll er suchen?",
+          "Im Café",
+          "Im Bahnhof",
+          "In der Schule"
+        ],
+        "why": "The café is the stated location."
+      },
+      {
+        "item": [
+          "Lena hat zwei Taschen. Sie nimmt die kleine mit. Welche Tasche fehlt jetzt?",
+          "Die kleine Tasche",
+          "Die große Tasche",
+          "Beide Taschen"
+        ],
+        "why": "The small bag was taken."
+      },
+      {
+        "item": [
+          "Auf dem Zettel steht: Raum 12. Wohin musst du gehen?",
+          "Zu Raum 12",
+          "Zu Raum 20",
+          "Zu Raum 2"
+        ],
+        "why": "The note identifies room 12."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Der Schlüssel war gestern auf dem Regal. Heute liegt er in einer Schublade. Wo ist er jetzt?",
+          "In einer Schublade",
+          "Auf dem Regal",
+          "Vor der Tür"
+        ],
+        "why": "Heute refers to the current location."
+      },
+      {
+        "item": [
+          "Emil kam zu spät, weil sein Bus nicht fuhr. Warum war er zu spät?",
+          "Sein Bus ist ausgefallen.",
+          "Er hat den Bus repariert.",
+          "Er wollte früher kommen."
+        ],
+        "why": "The weil clause gives the reason: the bus did not run."
+      },
+      {
+        "item": [
+          "Nora hat den Brief vor dem Frühstück geöffnet. Wann war das?",
+          "Bevor sie gefrühstückt hat.",
+          "Nach dem Abendessen.",
+          "Während des Mittagessens."
+        ],
+        "why": "Vor dem Frühstück means before breakfast."
+      },
+      {
+        "item": [
+          "Die schwarze Tasche gehört nicht Lisa, sondern Felix. Wem gehört sie?",
+          "Felix",
+          "Lisa",
+          "Beiden"
+        ],
+        "why": "Nicht ... sondern corrects the owner to Felix."
+      },
+      {
+        "item": [
+          "Die Lampe war aus, als Paul den Raum betrat. Was weißt du sicher?",
+          "Die Lampe leuchtete nicht.",
+          "Paul hat die Lampe kaputt gemacht.",
+          "Die Lampe war neu."
+        ],
+        "why": "The clue only establishes that the lamp was off."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Eva war um 8 Uhr in der Schule, um 12 Uhr im Café und um 15 Uhr im Park. Wo war sie zwischen Schule und Park?",
+          "Im Café",
+          "Im Park",
+          "Zu Hause"
+        ],
+        "why": "The café lies between the two visits in time."
+      },
+      {
+        "item": [
+          "Der Briefkasten war um 9 Uhr leer. Um 11 Uhr lag ein Brief darin. Was ist sicher?",
+          "Der Brief kam zwischen 9 und 11 Uhr hinein.",
+          "Der Brief kam vor 8 Uhr hinein.",
+          "Der Brief war um 9 Uhr schon darin."
+        ],
+        "why": "The two observations constrain the arrival interval."
+      },
+      {
+        "item": [
+          "Auf dem Ticket steht: Abfahrt 16:10 Uhr, Gleis 4. Die Nachricht sagt: Heute Gleis 7. Wohin gehst du?",
+          "Zu Gleis 7",
+          "Zu Gleis 4",
+          "Zu Gleis 10"
+        ],
+        "why": "The updated message overrides the original platform."
+      },
+      {
+        "item": [
+          "Sam sagt: Ich habe den Koffer nicht im Zug, sondern am Bahnsteig gesehen. Wo war er?",
+          "Am Bahnsteig",
+          "Im Zug",
+          "Im Bus"
+        ],
+        "why": "Sondern introduces the corrected location."
+      },
+      {
+        "item": [
+          "Die Tür ist verschlossen. Der Schlüssel liegt beim Empfang, aber der Empfang schließt um 18 Uhr. Es ist 17:45 Uhr. Was tust du zuerst?",
+          "Den Schlüssel am Empfang holen",
+          "Bis 19 Uhr warten",
+          "Die Tür ohne Schlüssel öffnen"
+        ],
+        "why": "Collect the key before reception closes."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Ergänze: Ich weiß nicht, wo der Ausweis ___.",
+          "liegt",
+          "liegen",
+          "liegst"
+        ],
+        "why": "In an indirect question, the finite verb liegt comes at the end."
+      },
+      {
+        "item": [
+          "Welche Aussage bedeutet: Niemand war im Raum?",
+          "Der Raum war leer.",
+          "Alle waren im Raum.",
+          "Der Raum war voll."
+        ],
+        "why": "Leer means empty."
+      },
+      {
+        "item": [
+          "Ergänze: Als ich ankam, ___ die Tür geschlossen.",
+          "war",
+          "waren",
+          "bist"
+        ],
+        "why": "Die Tür is singular, and war is the past form."
+      },
+      {
+        "item": [
+          "Welche Reihenfolge ist klar? Erst öffnet Mira die Tasche, danach liest sie den Zettel, schließlich ruft sie an.",
+          "Tasche öffnen – Zettel lesen – anrufen",
+          "Anrufen – Zettel lesen – Tasche öffnen",
+          "Zettel lesen – anrufen – Tasche öffnen"
+        ],
+        "why": "Erst, danach and schließlich establish the sequence."
+      },
+      {
+        "item": [
+          "Der Zeuge hat sich geirrt. Welche höfliche Rückfrage passt?",
+          "Sind Sie sicher, dass der Koffer rot war?",
+          "Sie sind sicher, dass der Koffer rot war!",
+          "Wo ist morgen gestern?"
+        ],
+        "why": "The question politely checks the witness's certainty."
+      }
+    ]
+  ],
+  "work": [
+    [
+      {
+        "item": [
+          "Du kommst morgens ins Büro. Was sagst du zu deinen Kollegen?",
+          "Guten Morgen!",
+          "Gute Nacht!",
+          "Auf Wiedersehen!"
+        ],
+        "why": "Guten Morgen is the appropriate morning greeting."
+      },
+      {
+        "item": [
+          "Du brauchst eine Kopie. Welches Gerät benutzt du?",
+          "Den Kopierer",
+          "Den Kühlschrank",
+          "Den Wasserkocher"
+        ],
+        "why": "A copier makes copies."
+      },
+      {
+        "item": [
+          "Du möchtest eine Datei speichern. Was machst du?",
+          "Auf Speichern klicken",
+          "Den Bildschirm ausschalten",
+          "Die Datei löschen"
+        ],
+        "why": "Speichern means save."
+      },
+      {
+        "item": [
+          "Du hast heute um 12 Uhr Mittagspause. Wann kannst du essen?",
+          "Um zwölf Uhr",
+          "Um sechs Uhr morgens",
+          "Um Mitternacht"
+        ],
+        "why": "Mittagspause is the midday break."
+      },
+      {
+        "item": [
+          "Eine Kundin möchte bezahlen. Was braucht sie?",
+          "Die Rechnung",
+          "Den Büroschlüssel",
+          "Den Arbeitsplan"
+        ],
+        "why": "The invoice states the amount to be paid."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Dein Kollege sagt: Die Sitzung fällt aus. Was bedeutet das?",
+          "Die Sitzung findet nicht statt.",
+          "Die Sitzung beginnt früher.",
+          "Die Sitzung dauert länger."
+        ],
+        "why": "Ausfallen means to be cancelled."
+      },
+      {
+        "item": [
+          "Die Chefin bittet dich, den Bericht bis Mittwoch fertigzustellen. Was ist die Frist?",
+          "Mittwoch",
+          "Donnerstag",
+          "Nächsten Montag"
+        ],
+        "why": "Bis Mittwoch establishes Wednesday as the deadline."
+      },
+      {
+        "item": [
+          "Du sollst den Kunden zurückrufen. Was musst du tun?",
+          "Den Kunden noch einmal anrufen",
+          "Dem Kunden einen Brief schreiben",
+          "Den Kunden besuchen"
+        ],
+        "why": "Zurückrufen means call back."
+      },
+      {
+        "item": [
+          "Eine Kollegin übernimmt deine Aufgabe, weil du krank bist. Was macht sie?",
+          "Sie erledigt deine Aufgabe.",
+          "Sie kündigt ihren Job.",
+          "Sie macht deine Aufgabe nicht."
+        ],
+        "why": "Übernehmen means take over."
+      },
+      {
+        "item": [
+          "Die Arbeitszeit beginnt heute ausnahmsweise um neun Uhr. Was bedeutet ausnahmsweise?",
+          "Nur in diesem besonderen Fall",
+          "Immer",
+          "Nie"
+        ],
+        "why": "Ausnahmsweise means as an exception."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Du sollst eine E-Mail an Frau Stein schicken, hast aber ihre Adresse nicht. Was fragst du?",
+          "Könnten Sie mir bitte ihre E-Mail-Adresse geben?",
+          "Wo ist mein Mittagessen?",
+          "Wann fährt der Bus?"
+        ],
+        "why": "You need the recipient's email address."
+      },
+      {
+        "item": [
+          "Die Sitzung beginnt um 10 Uhr, und du bist um 9:50 Uhr im Büro. Was kannst du tun?",
+          "Den Besprechungsraum vorbereiten",
+          "Die Sitzung gestern absagen",
+          "Erst um 11 Uhr kommen"
+        ],
+        "why": "There are ten minutes to prepare before the meeting."
+      },
+      {
+        "item": [
+          "Der Kunde hat die falsche Rechnung bekommen. Was machst du?",
+          "Die Rechnung prüfen und eine korrigierte Version schicken",
+          "Die falsche Rechnung ignorieren",
+          "Den Kunden ohne Erklärung wegschicken"
+        ],
+        "why": "Correcting the billing error is appropriate."
+      },
+      {
+        "item": [
+          "Die Kollegin hat heute Urlaub. Eine Kundin fragt nach ihr. Welche Antwort passt?",
+          "Sie ist heute nicht da. Kann ich Ihnen helfen?",
+          "Sie wartet neben Ihnen.",
+          "Sie arbeitet heute im selben Raum."
+        ],
+        "why": "The colleague is absent; offer help instead."
+      },
+      {
+        "item": [
+          "Du hast zwei Aufgaben: Die Post muss vor 12 Uhr weg, der Bericht erst morgen. Was erledigst du zuerst?",
+          "Die Post",
+          "Den Bericht",
+          "Keine der Aufgaben"
+        ],
+        "why": "The postal task has the earlier deadline."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Ergänze: Könnten Sie mir bitte sagen, wann die Besprechung ___?",
+          "beginnt",
+          "beginnen",
+          "beginnst"
+        ],
+        "why": "The singular subject takes beginnt in the indirect question."
+      },
+      {
+        "item": [
+          "Du hast eine Aufgabe nicht verstanden. Was fragst du höflich?",
+          "Könnten Sie mir das bitte noch einmal erklären?",
+          "Erklär es sofort!",
+          "Ich habe alles verstanden."
+        ],
+        "why": "A polite request is appropriate when clarification is needed."
+      },
+      {
+        "item": [
+          "Ergänze: Ich muss früher gehen, weil ich einen Arzttermin ___.",
+          "habe",
+          "haben",
+          "hast"
+        ],
+        "why": "Habe agrees with ich and comes last after weil."
+      },
+      {
+        "item": [
+          "Du möchtest deine Kollegin um Hilfe bitten. Welche Form ist passend unter Kollegen, die sich duzen?",
+          "Kannst du mir kurz helfen?",
+          "Können Sie mir helfen, Herr Direktor?",
+          "Du hast mir gestern geholfen."
+        ],
+        "why": "Kannst du fits an informal du relationship."
+      },
+      {
+        "item": [
+          "Dein Chef fragt, ob du den Bericht schon geschickt hast. Du hast ihn heute geschickt. Was antwortest du?",
+          "Ja, ich habe ihn heute geschickt.",
+          "Ja, ich bin ihn heute geschickt.",
+          "Ja, ich werde ihn gestern schicken."
+        ],
+        "why": "Schicken forms the perfect tense with haben."
+      }
+    ]
+  ],
+  "escape": [
+    [
+      {
+        "item": [
+          "Die Taschenlampe liegt auf dem Tisch. Wo suchst du?",
+          "Auf dem Tisch",
+          "Unter dem Tisch",
+          "Im Schrank"
+        ],
+        "why": "Auf indicates on the surface."
+      },
+      {
+        "item": [
+          "Das blaue Buch steht neben dem roten Buch. Welches suchst du?",
+          "Das blaue Buch",
+          "Das rote Buch",
+          "Das gelbe Buch"
+        ],
+        "why": "The clue explicitly names the blue book."
+      },
+      {
+        "item": [
+          "Der Zettel steckt in der Jackentasche. Wo ist er?",
+          "In der Jackentasche",
+          "Unter dem Teppich",
+          "Hinter der Uhr"
+        ],
+        "why": "In indicates inside the pocket."
+      },
+      {
+        "item": [
+          "Die Tür ist zu. Was machst du mit der Türklinke, um sie zu öffnen?",
+          "Du drückst sie herunter.",
+          "Du stellst sie ins Regal.",
+          "Du klebst einen Zettel daran."
+        ],
+        "why": "A door handle is pressed down to open an unlocked door."
+      },
+      {
+        "item": [
+          "Die Uhr hängt an der Wand. Wo ist sie?",
+          "An der Wand",
+          "Auf dem Boden",
+          "In der Tasche"
+        ],
+        "why": "An der Wand describes a fixed position."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Du stellst eine Flasche neben das Fenster. Wohin stellst du sie?",
+          "Neben das Fenster",
+          "Unter dem Fenster",
+          "Hinter der Tür"
+        ],
+        "why": "Wohin asks about destination; neben das Fenster is accusative."
+      },
+      {
+        "item": [
+          "Der Schlüssel liegt im kleinen Fach. Was bedeutet im?",
+          "In dem",
+          "In den",
+          "An dem"
+        ],
+        "why": "Im is the contraction of in dem."
+      },
+      {
+        "item": [
+          "Der Hinweis steht auf der Rückseite des Bildes. Was musst du tun?",
+          "Das Bild umdrehen",
+          "Das Bild schließen",
+          "Das Bild wegwerfen"
+        ],
+        "why": "The Rückseite is the back side."
+      },
+      {
+        "item": [
+          "Du findest eine Karte zwischen zwei Kissen. Wo liegt sie?",
+          "Zwischen den Kissen",
+          "Auf beiden Kissen",
+          "Unter dem Bett"
+        ],
+        "why": "Zwischen den Kissen describes the position between them."
+      },
+      {
+        "item": [
+          "Die linke Schublade ist leer, die rechte enthält einen Zettel. Welche öffnest du?",
+          "Die rechte Schublade",
+          "Die linke Schublade",
+          "Beide, weil beide Zettel enthalten"
+        ],
+        "why": "Only the right drawer contains a note."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Auf dem Hinweis steht: Schau zuerst unter den Stuhl, dann hinter den Vorhang. Was machst du zuerst?",
+          "Unter den Stuhl schauen",
+          "Hinter den Vorhang schauen",
+          "Die Tür öffnen"
+        ],
+        "why": "Zuerst identifies the first step."
+      },
+      {
+        "item": [
+          "Du findest eine Zahl auf dem Zettel: 4. Auf der Karte steht 9. Der Hinweis lautet: Zettel vor Karte. Welche Reihenfolge ist richtig?",
+          "49",
+          "94",
+          "44"
+        ],
+        "why": "The note's digit comes before the card's digit."
+      },
+      {
+        "item": [
+          "Die Box lässt sich nur mit dem kleinen Schlüssel öffnen. Du hast einen großen und einen kleinen gefunden. Welchen benutzt du?",
+          "Den kleinen Schlüssel",
+          "Den großen Schlüssel",
+          "Beide gleichzeitig"
+        ],
+        "why": "The clue specifies the small key."
+      },
+      {
+        "item": [
+          "Du sollst die Karte in die blaue Mappe legen. Wo ist sie danach?",
+          "In der blauen Mappe",
+          "Neben der blauen Mappe",
+          "Unter der roten Mappe"
+        ],
+        "why": "After putting it inside, location is in der blauen Mappe."
+      },
+      {
+        "item": [
+          "Das Licht ist aus. Du findest eine Taschenlampe, aber keine Batterie. Im Schrank liegen Batterien. Was machst du zuerst?",
+          "Eine passende Batterie aus dem Schrank holen",
+          "Die Taschenlampe wegwerfen",
+          "Die Karte ohne Licht lesen"
+        ],
+        "why": "The flashlight requires a battery before it can work."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Ergänze: Ich hänge das Bild an ___ Wand.",
+          "die",
+          "der",
+          "den"
+        ],
+        "why": "A destination after an requires accusative feminine die."
+      },
+      {
+        "item": [
+          "Ergänze: Das Bild hängt jetzt an ___ Wand.",
+          "der",
+          "die",
+          "dem"
+        ],
+        "why": "A fixed location after an takes dative feminine der."
+      },
+      {
+        "item": [
+          "Ergänze: Der Zettel liegt zwischen ___ Büchern.",
+          "den",
+          "die",
+          "das"
+        ],
+        "why": "Between two objects at a fixed location requires dative plural den."
+      },
+      {
+        "item": [
+          "Welche Frage passt, wenn du den Ort des Schlüssels wissen möchtest?",
+          "Wo liegt der Schlüssel?",
+          "Wohin liegt der Schlüssel?",
+          "Woher liegt der Schlüssel?"
+        ],
+        "why": "Wo asks about a stationary location."
+      },
+      {
+        "item": [
+          "Welche Frage passt, wenn du wissen möchtest, wohin du die Karte legen sollst?",
+          "Wohin soll ich die Karte legen?",
+          "Woher soll ich die Karte liegen?",
+          "Wo ist die Karte gelegt gestern?"
+        ],
+        "why": "Wohin asks about the destination of a movement."
+      }
+    ]
+  ],
+  "messages": [
+    [
+      {
+        "item": [
+          "Dein Freund schreibt: Danke für das Geschenk! Wie antwortest du?",
+          "Gern geschehen!",
+          "Gute Besserung!",
+          "Herzlichen Glückwunsch zum Termin!"
+        ],
+        "why": "Gern geschehen is a natural reply to thanks."
+      },
+      {
+        "item": [
+          "Deine Schwester schreibt: Ich habe die Prüfung bestanden! Was sagst du?",
+          "Herzlichen Glückwunsch!",
+          "Mein Beileid.",
+          "Gute Nacht."
+        ],
+        "why": "Congratulate someone who passed an exam."
+      },
+      {
+        "item": [
+          "Ein Freund schreibt: Bis morgen! Was passt?",
+          "Bis morgen!",
+          "Guten Appetit!",
+          "Gute Reise nach gestern!"
+        ],
+        "why": "Bis morgen is a natural farewell until tomorrow."
+      },
+      {
+        "item": [
+          "Deine Freundin sagt: Ich bin im Urlaub. Was wünschst du ihr?",
+          "Schönen Urlaub!",
+          "Gute Besserung!",
+          "Viel Erfolg bei der Rechnung!"
+        ],
+        "why": "Schönen Urlaub wishes someone a pleasant holiday."
+      },
+      {
+        "item": [
+          "Dein Freund schreibt: Kommst du heute mit? Du hast Zeit. Was antwortest du?",
+          "Ja, ich komme gern mit.",
+          "Nein, ich kann nicht.",
+          "Ich bin gestern gekommen."
+        ],
+        "why": "The affirmative reply accepts the invitation."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Der Kursleiter schreibt: Der Unterricht beginnt erst um 10 Uhr. Was bedeutet das?",
+          "Der Unterricht beginnt nicht vor 10 Uhr.",
+          "Der Unterricht endet um 10 Uhr.",
+          "Der Unterricht beginnt um 9 Uhr."
+        ],
+        "why": "Erst um 10 means not until ten."
+      },
+      {
+        "item": [
+          "Deine Freundin schreibt: Ich melde mich später. Was bedeutet das?",
+          "Sie wird später Kontakt aufnehmen.",
+          "Sie kommt nie wieder.",
+          "Sie hat sich schon gemeldet."
+        ],
+        "why": "Sich melden means to get in touch."
+      },
+      {
+        "item": [
+          "Eine Kollegin schreibt: Könntest du mir die Datei bis morgen schicken? Was möchte sie?",
+          "Die Datei spätestens morgen erhalten.",
+          "Die Datei morgen löschen.",
+          "Die Datei nächste Woche erhalten."
+        ],
+        "why": "Bis morgen establishes a deadline."
+      },
+      {
+        "item": [
+          "Die Nachricht lautet: Der Termin wurde verschoben. Was bedeutet das?",
+          "Der Termin findet zu einer anderen Zeit statt.",
+          "Der Termin findet immer früher statt.",
+          "Der Termin ist schon vorbei."
+        ],
+        "why": "Verschieben means reschedule."
+      },
+      {
+        "item": [
+          "Dein Nachbar schreibt: Bitte gib mir Bescheid, sobald du da bist. Was sollst du tun?",
+          "Ihn informieren, wenn du angekommen bist.",
+          "Ihn vor deiner Abfahrt vergessen.",
+          "Ihn erst nächste Woche informieren."
+        ],
+        "why": "Bescheid geben means notify; sobald indicates when."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Dein Freund lädt dich für Samstag ein, aber du arbeitest. Du möchtest Sonntag vorschlagen. Was schreibst du?",
+          "Leider arbeite ich Samstag. Passt dir Sonntag?",
+          "Samstag passt mir gut.",
+          "Ich komme gestern."
+        ],
+        "why": "The reply declines Saturday and offers Sunday."
+      },
+      {
+        "item": [
+          "Die Schule bittet dich um eine Antwort bis 18 Uhr. Es ist 17 Uhr. Was machst du?",
+          "Jetzt antworten",
+          "Morgen antworten",
+          "Bis nächste Woche warten"
+        ],
+        "why": "Reply before the deadline."
+      },
+      {
+        "item": [
+          "Du hast eine Nachricht an die falsche Person geschickt. Welche Antwort passt?",
+          "Entschuldigung, die Nachricht war nicht für Sie bestimmt.",
+          "Vielen Dank für Ihre Einladung.",
+          "Bitte bestätigen Sie den Kauf."
+        ],
+        "why": "This apologizes for sending the message to the wrong recipient."
+      },
+      {
+        "item": [
+          "Eine Kundin fragt nach dem Liefertermin. Du weißt nur, dass die Lieferung nächste Woche kommt. Was antwortest du?",
+          "Die Lieferung kommt voraussichtlich nächste Woche.",
+          "Die Lieferung ist schon bei Ihnen.",
+          "Sie haben die Lieferung gestern abgeholt."
+        ],
+        "why": "Voraussichtlich communicates an estimate without inventing a date."
+      },
+      {
+        "item": [
+          "Deine Freundin hat dir beim Lernen geholfen. Du möchtest dich bedanken und ihr Kaffee anbieten.",
+          "Vielen Dank für deine Hilfe! Ich lade dich auf einen Kaffee ein.",
+          "Ich brauche keine Hilfe und möchte nichts anbieten.",
+          "Bitte bezahle meinen Kaffee."
+        ],
+        "why": "The first message includes both thanks and an invitation."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Ergänze: Es tut mir leid, dass ich so spät ___.",
+          "antworte",
+          "antworten",
+          "antwortest"
+        ],
+        "why": "The finite verb antworte is at the end of the dass clause."
+      },
+      {
+        "item": [
+          "Welche Nachricht ist an eine unbekannte Vermieterin passend?",
+          "Guten Tag, könnten Sie mir bitte antworten?",
+          "Hey, du musst mir schreiben!",
+          "Hallo Alter, antworte sofort."
+        ],
+        "why": "Formal Sie and a polite request suit an unfamiliar recipient."
+      },
+      {
+        "item": [
+          "Du möchtest sagen, dass du wegen der Arbeit später kommst. Was ist richtig?",
+          "Ich komme später, weil ich noch arbeiten muss.",
+          "Ich komme später, weil ich muss noch arbeiten.",
+          "Ich komme später, weil muss ich noch arbeiten."
+        ],
+        "why": "In the subordinate clause, the finite modal muss comes last."
+      },
+      {
+        "item": [
+          "Welche indirekte Frage ist richtig?",
+          "Weißt du, wann der Film beginnt?",
+          "Weißt du, wann beginnt der Film?",
+          "Weißt du, wann der Film beginnen du?"
+        ],
+        "why": "The finite verb comes last in an indirect question."
+      },
+      {
+        "item": [
+          "Du möchtest eine Einladung freundlich ablehnen, ohne einen neuen Termin zu versprechen. Was schreibst du?",
+          "Vielen Dank für die Einladung. Leider kann ich nicht kommen.",
+          "Ich komme bestimmt.",
+          "Du kannst mich nicht einladen."
+        ],
+        "why": "The first message thanks and politely declines."
+      }
+    ]
+  ],
+  "life": [
+    [
+      {
+        "item": [
+          "Du brauchst frische Brötchen. Wohin gehst du?",
+          "Zur Bäckerei",
+          "Zur Apotheke",
+          "Zur Polizei"
+        ],
+        "why": "A bakery sells fresh bread rolls."
+      },
+      {
+        "item": [
+          "Du möchtest einen Brief verschicken. Was brauchst du?",
+          "Eine Briefmarke",
+          "Eine Kinokarte",
+          "Eine Speisekarte"
+        ],
+        "why": "A stamp is used to send a letter."
+      },
+      {
+        "item": [
+          "Du bist krank und brauchst ärztliche Hilfe. Wohin gehst du für einen Termin?",
+          "Zur Arztpraxis",
+          "Zum Kino",
+          "Zum Schuhgeschäft"
+        ],
+        "why": "A doctor's practice provides medical appointments."
+      },
+      {
+        "item": [
+          "Du möchtest mit dem Bus fahren. Was kaufst du?",
+          "Eine Fahrkarte",
+          "Eine Rechnung für Strom",
+          "Eine Konzertkarte"
+        ],
+        "why": "Fahrkarte means transport ticket."
+      },
+      {
+        "item": [
+          "Du hast Durst. Was möchtest du kaufen?",
+          "Eine Flasche Wasser",
+          "Ein Paar Schuhe",
+          "Eine Zeitung"
+        ],
+        "why": "Water is suitable when thirsty."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Das Geschäft ist wegen Inventur geschlossen. Was bedeutet das?",
+          "Man kann dort im Moment nicht einkaufen.",
+          "Es ist heute länger geöffnet.",
+          "Alle Waren sind kostenlos."
+        ],
+        "why": "Geschlossen means closed."
+      },
+      {
+        "item": [
+          "Auf dem Schild steht: Bitte hier warten. Was sollst du tun?",
+          "An diesem Ort warten",
+          "Sofort hineingehen",
+          "Das Schild abnehmen"
+        ],
+        "why": "The sign asks you to wait here."
+      },
+      {
+        "item": [
+          "Der Bus fährt nur werktags. An einem Sonntag möchtest du fahren. Was bedeutet das?",
+          "Der Bus fährt an diesem Sonntag nicht.",
+          "Der Bus fährt nur sonntags.",
+          "Der Bus fährt jeden Tag."
+        ],
+        "why": "Werktags excludes Sunday."
+      },
+      {
+        "item": [
+          "Du sollst ein Formular ausfüllen. Was machst du?",
+          "Die gefragten Informationen eintragen",
+          "Das Formular zerreißen",
+          "Das Formular leer abgeben"
+        ],
+        "why": "Ausfüllen means fill in."
+      },
+      {
+        "item": [
+          "Dein Paket liegt zur Abholung bereit. Was bedeutet das?",
+          "Du kannst das Paket abholen.",
+          "Das Paket wurde verloren.",
+          "Du musst das Paket neu bestellen."
+        ],
+        "why": "Zur Abholung bereit means ready for collection."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Du möchtest um 14 Uhr zum Bürgerbüro. Es ist von 8 bis 12 Uhr und von 15 bis 18 Uhr geöffnet. Wann kannst du heute gehen?",
+          "Um 15 Uhr",
+          "Um 14 Uhr",
+          "Um 13 Uhr"
+        ],
+        "why": "The afternoon opening starts at 15:00."
+      },
+      {
+        "item": [
+          "Ein Ticket kostet 3,20 €. Du kaufst zwei. Wie viel zahlst du?",
+          "6,40 €",
+          "3,20 €",
+          "5,40 €"
+        ],
+        "why": "Two tickets cost twice 3.20 euros."
+      },
+      {
+        "item": [
+          "Du hast um 9 Uhr einen Termin. Der Zug kommt um 9:15 Uhr an. Was solltest du tun?",
+          "Einen früheren Zug nehmen oder Bescheid geben",
+          "Ohne Nachricht zu spät kommen",
+          "Den Termin gestern bestätigen"
+        ],
+        "why": "Avoid lateness or notify the appointment holder."
+      },
+      {
+        "item": [
+          "Du kannst nur vegetarisch essen. Auf der Karte stehen Gemüsesuppe, Rindersteak und Hähnchen. Welche Wahl ist am besten, wenn die Suppe ohne Fleischbrühe gekocht ist?",
+          "Gemüsesuppe",
+          "Rindersteak",
+          "Hähnchen"
+        ],
+        "why": "The vegetable soup is suitable under the stated condition."
+      },
+      {
+        "item": [
+          "Die Bibliothek hat heute bis 17 Uhr geöffnet. Du brauchst 20 Minuten dorthin, und es ist 16:50 Uhr. Was ist sinnvoll?",
+          "Morgen wiederkommen",
+          "Um 17:10 Uhr noch hineingehen",
+          "Erst um 18 Uhr losgehen"
+        ],
+        "why": "You would arrive after closing, so another visit is sensible."
+      }
+    ],
+    [
+      {
+        "item": [
+          "Du möchtest im Bürgerbüro fragen, welche Unterlagen du brauchst. Was sagst du?",
+          "Können Sie mir sagen, welche Unterlagen ich brauche?",
+          "Welche Unterlagen brauche ich gestern?",
+          "Du musst mir sofort Unterlagen geben."
+        ],
+        "why": "A polite indirect question requests the necessary documents."
+      },
+      {
+        "item": [
+          "Ergänze: Wenn ich Zeit habe, ___ ich morgen einkaufen.",
+          "gehe",
+          "gehen",
+          "gehst"
+        ],
+        "why": "After a preceding subordinate clause, the finite verb gehe starts the main clause."
+      },
+      {
+        "item": [
+          "Du möchtest eine kaputte Ware zurückgeben. Welche höfliche Frage passt?",
+          "Könnte ich diesen Artikel bitte umtauschen?",
+          "Ich kaufe den Artikel gestern.",
+          "Du musst den Artikel kaputt machen."
+        ],
+        "why": "Umtauschen means exchange; Könnte ich is polite."
+      },
+      {
+        "item": [
+          "Ergänze: Ich interessiere mich ___ einen Deutschkurs.",
+          "für",
+          "mit",
+          "bei"
+        ],
+        "why": "Sich interessieren takes für plus accusative."
+      },
+      {
+        "item": [
+          "Du möchtest sagen, dass du seit Januar in Konstanz wohnst und noch dort bist. Was ist richtig?",
+          "Ich wohne seit Januar in Konstanz.",
+          "Ich wohnte seit Januar, aber nicht mehr dort.",
+          "Ich werde seit Januar dort wohnen."
+        ],
+        "why": "German uses the present tense with seit for an ongoing situation."
+      }
+    ]
+  ]
+};
