@@ -37,7 +37,7 @@ function renderReader(){
  document.getElementById("reader-count").textContent=words.length+" words";
 
 
- backLink.href="a2-reader.html";
+ backLink.href="a2-reader.html";const globalBack=document.querySelector(".hallo-global-back");if(globalBack)globalBack.href=backLink.href;
  const start=pageNumber*10,visible=words.slice(start,start+10);
  wordList.replaceChildren();
  visible.forEach(word=>{
@@ -63,7 +63,7 @@ function makeCell(label,text,locale){
 }
 function speak(text,locale){
  const note=document.getElementById("speech-note");
- if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){note.textContent="Speech playback is not available in this browser.";return}
+ if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){note.textContent="Speech playback is not available in this browser.";window.HalloI18n?.refresh();return}
  speechSynthesis.cancel();
  let spoken=text;if(locale==="de-DE"){const reflexive=/^([^()]+?)\s*\(sich\)/i.exec(text);spoken=reflexive?"sich "+reflexive[1].trim():text.replace(/\s*\([^)]*\)/g,"").split(",")[0].trim()}const utterance=new SpeechSynthesisUtterance(spoken);utterance.lang=locale;
  const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(locale.slice(0,2).toLowerCase()));
