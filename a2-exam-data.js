@@ -280,7 +280,7 @@ window.HALLO_A2_EXAM = {
             "correct": 0
           },
           {
-            "q": "Sie suchen Sportschuhe.",
+            "q": "Sie möchten Ihr Fahrrad reparieren lassen.",
             "options": [
               "3. Stock",
               "UG",
@@ -1844,7 +1844,7 @@ window.HALLO_A2_EXAM = {
     [
       [
         {
-          "audio": "Guten Tag, der Deutschkurs beginnt heute nicht um sechs, sondern um halb sieben.",
+          "audio": "Guten Tag, der Deutsch-Abendkurs beginnt heute nicht um sechs, sondern um halb sieben.",
           "q": "Wann beginnt der Kurs?",
           "options": [
             "18:30 Uhr",
