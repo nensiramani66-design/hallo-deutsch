@@ -1,0 +1,9 @@
+.a1-reader-only .reader-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:stretch}
+.a1-reader-only .reader-cell{min-width:0;min-height:64px;overflow-wrap:anywhere}
+.a1-reader-only .reader-cell-label strong{font-size:1rem;line-height:1.45;overflow-wrap:anywhere;white-space:normal}
+.a1-reader-only .reader-cell-label{min-width:0}
+.a1-reader-only .reader-tools span{margin-left:0}
+.a1-reader-only .reader-words{scroll-margin-top:16px}
+.a1-reader-only .reader-page-button{min-height:44px;touch-action:manipulation}
+.a1-reader-only .reader-card{min-width:0}
+@media(max-width:620px){.a1-reader-only .reader-shell{width:calc(100% - 20px)}.a1-reader-only .reader-card{padding:6px}.a1-reader-only .reader-row{padding:3px;gap:4px}.a1-reader-only .reader-cell{flex-direction:column;align-items:stretch;justify-content:space-between;padding:8px;gap:6px}.a1-reader-only .reader-cell-label strong{font-size:0.9375rem}.a1-reader-only .reader-cell .speak-button{align-self:flex-end;flex:0 0 44px;width:44px;height:44px}.a1-reader-only .reader-cell.english{margin:0}}
