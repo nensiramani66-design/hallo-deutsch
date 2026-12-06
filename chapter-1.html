@@ -5,29 +5,27 @@
 <meta name="description" content="A one-word-at-a-time A1 German vocabulary quiz with four choices per question.">
 <title>A1 Chapter Quiz · Hallo Deutsch</title><link rel="stylesheet" href="vocabulary.css">
   <link rel="stylesheet" href="site-i18n.css?v=1">
-  <script src="site-i18n-guides.js?v=1" defer></script>
-  <script src="site-i18n-practice.js?v=1" defer></script>
-  <script src="site-i18n-common.js?v=1" defer></script>
-  <script src="site-i18n-extra.js?v=1" defer></script>
-  <script src="site-i18n.js?v=1" defer></script>
-</head><body><main class="vocabulary-page"><div class="photo-layer" aria-hidden="true"></div>
+  <link rel="stylesheet" href="a1-quiz-fast.css?v=1">
+  <script src="a1-quiz-ui.js?v=1" defer></script>
+</head><body class="a1-fast-quiz"><main class="vocabulary-page">
 <header class="page-header">
 <a class="back-link" href="a1-vocabulary.html" aria-label="Back to chapters"><span class="back-arrow" aria-hidden="true">←</span><span>Back to chapters</span></a>
 <a class="mini-brand" href="./" aria-label="Hallo Deutsch home"><span class="brand-mark">H</span><span>hallo <strong>deutsch</strong></span></a><span class="level-pill">A1</span>
 </header>
 <div class="page-shell chapter-quiz-shell">
 <section class="page-intro"><p class="eyebrow"><span class="eyebrow-dot"></span><span id="quiz-chapter-kicker">A1 · CHAPTER 1</span></p><h1 id="quiz-chapter-title">Guten Tag!</h1><p>Choose the German word that matches the English meaning.</p></section>
+<div id="quiz-load-error" class="quiz-notice" hidden role="alert"><p>Quiz could not load. Reopen the chapter or refresh the page.</p><a href="a1-vocabulary.html">Back to chapters</a></div><p id="quiz-storage-warning" class="quiz-notice" role="status" hidden></p><noscript><p class="quiz-notice">Please enable JavaScript to open the quiz.</p></noscript>
 <section class="quiz-card single-word-quiz" aria-labelledby="english-word">
-<div class="quiz-topline"><div class="quiz-category"><span class="quiz-spark" aria-hidden="true">✦</span><span>One word at a time</span></div><div class="progress-copy"><span id="question-count">Question 1 of 144</span><span id="correct-count">0 correct</span></div></div>
+<div class="quiz-topline"><div class="quiz-category"><span class="quiz-spark" aria-hidden="true">✦</span><span>One word at a time</span></div><div class="progress-copy"><span id="question-count">Question —</span><span id="correct-count">0 correct</span></div></div>
 <div class="progress-track" role="progressbar" aria-label="Chapter progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
 <div id="question-panel" class="question-block">
-<p class="question-instruction">What is the German word for:</p><h2 id="english-word"></h2>
+<p class="question-instruction">What is the German word for:</p><h2 id="english-word">Loading question…</h2>
 <div class="answer-grid" id="answer-options"></div>
 <div class="feedback" id="answer-feedback" role="status" aria-live="polite" hidden></div>
 </div>
 <div class="completion" id="chapter-complete" hidden><span class="completion-mark" aria-hidden="true">✓</span><h2>Quiz submitted</h2><p id="chapter-result"></p><a class="reader-result-link" id="reader-result-link" href="a1-reader.html">Read all vocabulary for this chapter →</a></div>
-<div class="quiz-bottom"><button class="next-button previous-button" id="previous-button" type="button"><span aria-hidden="true">←</span><span>Previous word</span></button><a id="quiz-number-link" class="number-entry-button" href="quiz-numbers.html?chapter=1">Open quiz number</a><button class="next-button" id="next-button" type="button"><span>Next word</span><span aria-hidden="true">→</span></button></div>
+<div class="quiz-bottom"><button class="next-button previous-button" id="previous-button" type="button" disabled><span aria-hidden="true">←</span><span>Previous word</span></button><a id="quiz-number-link" class="number-entry-button" href="quiz-numbers.html?chapter=1">Open quiz number</a><button class="next-button" id="next-button" type="button" disabled><span>Next word</span><span aria-hidden="true">→</span></button></div>
 </section>
 <a class="quiz-back-link" href="a1-vocabulary.html">← Back to all 12 chapters</a>
 </div></main>
-<script src="a1-data.js"></script><script src="chapter1.js"></script></body></html>
+<script src="a1-data.js" defer></script><script src="chapter1.js?v=fast1" defer></script></body></html>

@@ -1,15 +1,15 @@
-const chapters=window.a1Chapters,params=new URLSearchParams(location.search);
-const chapterNumber=Math.min(12,Math.max(1,Number(params.get("chapter"))||1)),chapter=chapters[chapterNumber],words=chapter.words;
-const stateKey="hallo-deutsch-a1-chapter-"+chapterNumber;
-let state={answers:{},options:{},finishAttempted:false};try{const saved=JSON.parse(localStorage.getItem(stateKey));if(saved&&saved.answers)state={...state,...saved}}catch{}
-const groupSize=10,groupCount=Math.ceil(words.length/groupSize),selectedGroup=params.has("group")?Math.min(groupCount-1,Math.max(0,Number(params.get("group"))||0)):null;
+(()=>{try{
+const ui=window.A1QuizUI,params=new URLSearchParams(location.search);
+const {number:chapterNumber,data:chapter,words,key:stateKey}=ui.chapter(params);
+let state=ui.load(stateKey,words);
+const groupSize=10,groupCount=Math.ceil(words.length/groupSize),selectedGroup=params.has("group")?ui.integer(params.get("group"),0,0,groupCount-1):null;
 const rangeGrid=document.getElementById("range-grid"),questionGrid=document.getElementById("question-grid"),submitArea=document.getElementById("submit-area");
 document.title="Quiz number · "+chapter.title+" · Hallo Deutsch";
 document.getElementById("numbers-kicker").textContent="A1 · CHAPTER "+chapterNumber+" · QUIZ REVIEW";
 document.getElementById("number-card-kicker").textContent="CHAPTER "+chapterNumber+" · "+chapter.title;
 const back=document.getElementById("numbers-back");back.href=selectedGroup===null?"chapter-1.html?chapter="+chapterNumber:"quiz-numbers.html?chapter="+chapterNumber;
-back.addEventListener("click",event=>{if(document.referrer&&new URL(document.referrer).origin===location.origin){event.preventDefault();history.back()}});
-function save(){try{localStorage.setItem(stateKey,JSON.stringify(state))}catch{}}
+document.querySelector(".hallo-global-back").href=back.href;rangeGrid.replaceChildren();
+function save(){ui.save(stateKey,state)}
 function answered(i){return Object.prototype.hasOwnProperty.call(state.answers,i)}
 function addRange(label,index){
  const first=index*groupSize,last=Math.min(words.length,first+groupSize),complete=Array.from({length:last-first},(_,n)=>answered(first+n)).every(Boolean);
@@ -31,7 +31,7 @@ if(selectedGroup===null){
    state.finishAttempted=true;save();
    document.querySelectorAll(".range-choice").forEach((link,g)=>{const start=g*groupSize,end=Math.min(words.length,start+groupSize);const incomplete=Array.from({length:end-start},(_,n)=>!answered(start+n)).some(Boolean);link.classList.toggle("range-incomplete",incomplete);link.classList.toggle("range-complete",!incomplete)});
    document.getElementById("submit-message").textContent=missing.length+" question"+(missing.length===1?"":"s")+" unanswered. The red ranges show where to continue.";
-   confirmation.hidden=false;submitButton.hidden=true;document.getElementById("confirm-submit").focus();return;
+   ui.refresh();confirmation.hidden=false;submitButton.hidden=true;document.getElementById("confirm-submit").focus();return;
   }
   location.href="quiz-results.html?chapter="+chapterNumber;
  });
@@ -51,3 +51,7 @@ if(selectedGroup===null){
   questionGrid.append(link);
  }
 }
+
+ui.refresh();
+window.addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
+}catch(error){console.error("A1 vocabulary review",error);window.A1QuizUI?.error()}})();
