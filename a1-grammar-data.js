@@ -521,7 +521,7 @@ window.HALLO_GRAMMAR = [
       [
         "___ du morgen? (kommen)",
         "Kommst",
-        "Du kommst",
+        "Kommen",
         "Kommt",
         1
       ],
@@ -935,7 +935,7 @@ window.HALLO_GRAMMAR = [
         0
       ],
       [
-        "Er kauft ___ Kaffee.",
+        "Er kauft Tee, aber ___ Kaffee.",
         "keinen",
         "kein",
         "nicht",
@@ -1310,7 +1310,7 @@ window.HALLO_GRAMMAR = [
         1
       ],
       [
-        "Gestern ___ ich müde. (sein)",
+        "Gestern ___ ich müde. (sein, Präteritum)",
         "war",
         "bin",
         "waren",
