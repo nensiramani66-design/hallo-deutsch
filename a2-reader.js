@@ -1,5 +1,5 @@
 const chapters=window.a2Chapters;
-const params=new URLSearchParams(location.search);
+let params=new URLSearchParams(location.search);
 let hasChapter=params.has("chapter");
 let chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1));
 let pageNumber=Math.max(0,Math.trunc(Number(params.get("page")))||0);
@@ -13,7 +13,7 @@ for(const [number,chapter] of Object.entries(chapters)){
  const n=Number(number);
  const card=document.createElement("a");card.className="reader-chapter-choice";card.href="a2-reader.html?chapter="+n;
  const numberBox=document.createElement("span");numberBox.className="reader-chapter-number";numberBox.textContent=String(n).padStart(2,"0");
- const label=document.createElement("strong");label.textContent=chapter.title;
+ const label=document.createElement("strong");label.lang="de";label.translate=false;label.textContent=chapter.title;
  card.append(numberBox,label);picker.append(card);
  const option=document.createElement("option");option.value=number;option.textContent="Chapter "+number+" · "+chapter.title;chapterSelect.append(option);
 }
@@ -65,7 +65,7 @@ function speak(text,locale){
  const note=document.getElementById("speech-note");
  if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){note.textContent="Speech playback is not available in this browser.";return}
  speechSynthesis.cancel();
- const spoken=locale==="de-DE"?text.replace(/\s*\(Singular\)|\s*\(Plural\)/gi,"").replace(/,\s*(?:[-–][^,]*|[A-ZÄÖÜ][a-zäöüß-]+)$/, "").trim():text;
+ let spoken=text;if(locale==="de-DE"){const reflexive=/^([^()]+?)\s*\(sich\)/i.exec(text);spoken=reflexive?"sich "+reflexive[1].trim():text.replace(/\s*\([^)]*\)/g,"").split(",")[0].trim()}
  const utterance=new SpeechSynthesisUtterance(spoken);utterance.lang=locale;
  const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(locale.slice(0,2).toLowerCase()));
  if(voice)utterance.voice=voice;
@@ -77,7 +77,7 @@ chapterSelect.addEventListener("change",()=>{chapterNumber=Number(chapterSelect.
 document.getElementById("reader-previous").addEventListener("click",()=>{pageNumber--;renderReader()});
 document.getElementById("reader-next").addEventListener("click",()=>{pageNumber++;renderReader()});
 window.addEventListener("popstate",()=>{
- const restored=new URLSearchParams(location.search);hasChapter=restored.has("chapter");
+ const restored=new URLSearchParams(location.search);params=restored;hasChapter=restored.has("chapter");
  if(restored.has("chapter")){
   chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(restored.get("chapter")))||1));
   pageNumber=Math.max(0,Math.trunc(Number(restored.get("page")))||0);

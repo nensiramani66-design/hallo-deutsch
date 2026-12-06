@@ -1,7 +1,6 @@
 const chapters=window.a2Chapters,params=new URLSearchParams(location.search);
 const chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1)),chapter=chapters[chapterNumber],words=chapter.words;
-const stateKey="hallo-deutsch-a2-chapter-"+chapterNumber;
-let state={answers:{},options:{},finishAttempted:false};try{const saved=JSON.parse(localStorage.getItem(stateKey));if(saved&&saved.answers)state={...state,...saved}}catch{}
+const state=window.A2QuizState.load(chapterNumber,words);
 const groupSize=10,groupCount=Math.ceil(words.length/groupSize),selectedGroup=params.has("group")?Math.min(groupCount-1,Math.max(0,Math.trunc(Number(params.get("group")))||0)):null;
 const rangeGrid=document.getElementById("range-grid"),questionGrid=document.getElementById("question-grid"),submitArea=document.getElementById("submit-area");
 document.title="Quiz number · "+chapter.title+" · Hallo Deutsch";
@@ -9,7 +8,7 @@ document.getElementById("numbers-kicker").textContent="A2 · CHAPTER "+chapterNu
 document.getElementById("number-card-kicker").textContent="CHAPTER "+chapterNumber+" · "+chapter.title;
 const back=document.getElementById("numbers-back");back.href=selectedGroup===null?"a2-chapter.html?chapter="+chapterNumber:"a2-quiz-numbers.html?chapter="+chapterNumber;
 back.addEventListener("click",event=>{if(document.referrer&&new URL(document.referrer).origin===location.origin){event.preventDefault();history.back()}});
-function save(){try{localStorage.setItem(stateKey,JSON.stringify(state))}catch{}}
+function save(){window.A2QuizState.save(chapterNumber,words,state)}
 function answered(i){return Object.prototype.hasOwnProperty.call(state.answers,i)}
 function addRange(label,index){
  const first=index*groupSize,last=Math.min(words.length,first+groupSize),complete=Array.from({length:last-first},(_,n)=>answered(first+n)).every(Boolean);
