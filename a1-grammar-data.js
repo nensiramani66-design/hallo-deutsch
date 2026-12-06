@@ -938,7 +938,7 @@ window.HALLO_GRAMMAR = [
         "Er kauft Tee, aber ___ Kaffee.",
         "keinen",
         "kein",
-        "nicht",
+        "keine",
         0
       ],
       [
