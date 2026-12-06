@@ -1,4 +1,4 @@
-window.HALLO_A2_EXAM = {
+window.HALLO_A2_EXAM={
   "read": [
     [
       {
@@ -2300,7 +2300,25 @@ window.HALLO_A2_EXAM = {
         "Tag",
         "Uhrzeit",
         "Verkehrsmittel"
-      ]
+      ],
+      "topicPoints": [
+        "Morgen?",
+        "Arbeit oder Studium?",
+        "Abend?",
+        "Wochenende?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Sprachkurs",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "09:00–12:00 Arbeit",
+          "14:00–16:00 Sport",
+          "18:00–20:00 Familienessen"
+        ]
+      }
     },
     {
       "cards": [
@@ -2316,7 +2334,25 @@ window.HALLO_A2_EXAM = {
         "Einkauf",
         "Ort",
         "Zeit"
-      ]
+      ],
+      "topicPoints": [
+        "Samstag?",
+        "Sonntag?",
+        "Mit wem?",
+        "Was hat Ihnen gefallen?"
+      ],
+      "schedule": {
+        "a": [
+          "08:00–10:00 Frühstück",
+          "12:00–14:00 Besuch",
+          "16:00–18:00 Sport"
+        ],
+        "b": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Arbeit",
+          "18:00–20:00 Kino"
+        ]
+      }
     },
     {
       "cards": [
@@ -2332,7 +2368,25 @@ window.HALLO_A2_EXAM = {
         "Treffpunkt",
         "Zeit",
         "Eintritt"
-      ]
+      ],
+      "topicPoints": [
+        "Wo?",
+        "Aufgaben?",
+        "Kollegen?",
+        "Arbeitszeit?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Arbeit",
+          "13:00–15:00 Arzttermin",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "08:00–10:00 Sport",
+          "12:00–14:00 Mittagessen",
+          "16:00–18:00 Einkaufen"
+        ]
+      }
     },
     {
       "cards": [
@@ -2348,7 +2402,25 @@ window.HALLO_A2_EXAM = {
         "Geschenk",
         "Ort",
         "Zeit"
-      ]
+      ],
+      "topicPoints": [
+        "Zimmer?",
+        "Lage?",
+        "Miete?",
+        "Was gefällt Ihnen?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Sprachkurs",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "09:00–12:00 Arbeit",
+          "14:00–16:00 Sport",
+          "18:00–20:00 Familienessen"
+        ]
+      }
     },
     {
       "cards": [
@@ -2364,7 +2436,25 @@ window.HALLO_A2_EXAM = {
         "Material",
         "Tag",
         "Uhrzeit"
-      ]
+      ],
+      "topicPoints": [
+        "Wohin?",
+        "Mit wem?",
+        "Verkehrsmittel?",
+        "Erlebnisse?"
+      ],
+      "schedule": {
+        "a": [
+          "08:00–10:00 Frühstück",
+          "12:00–14:00 Besuch",
+          "16:00–18:00 Sport"
+        ],
+        "b": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Arbeit",
+          "18:00–20:00 Kino"
+        ]
+      }
     },
     {
       "cards": [
@@ -2380,7 +2470,25 @@ window.HALLO_A2_EXAM = {
         "Karten",
         "Treffpunkt",
         "Zeit"
-      ]
+      ],
+      "topicPoints": [
+        "Hobbys?",
+        "Mit wem?",
+        "Wie oft?",
+        "Wo?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Arbeit",
+          "13:00–15:00 Arzttermin",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "08:00–10:00 Sport",
+          "12:00–14:00 Mittagessen",
+          "16:00–18:00 Einkaufen"
+        ]
+      }
     },
     {
       "cards": [
@@ -2396,7 +2504,25 @@ window.HALLO_A2_EXAM = {
         "Ort",
         "Tag",
         "Ausrüstung"
-      ]
+      ],
+      "topicPoints": [
+        "Sport?",
+        "Essen?",
+        "Schlaf?",
+        "Gewohnheiten?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Sprachkurs",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "09:00–12:00 Arbeit",
+          "14:00–16:00 Sport",
+          "18:00–20:00 Familienessen"
+        ]
+      }
     },
     {
       "cards": [
@@ -2412,7 +2538,25 @@ window.HALLO_A2_EXAM = {
         "Uhrzeit",
         "Transport",
         "Aufgaben"
-      ]
+      ],
+      "topicPoints": [
+        "Verkehrsmittel?",
+        "Arbeitsweg?",
+        "Kosten?",
+        "Vorteile?"
+      ],
+      "schedule": {
+        "a": [
+          "08:00–10:00 Frühstück",
+          "12:00–14:00 Besuch",
+          "16:00–18:00 Sport"
+        ],
+        "b": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Arbeit",
+          "18:00–20:00 Kino"
+        ]
+      }
     },
     {
       "cards": [
@@ -2428,7 +2572,25 @@ window.HALLO_A2_EXAM = {
         "Ort",
         "Material",
         "Pausen"
-      ]
+      ],
+      "topicPoints": [
+        "Kurs?",
+        "Zu Hause?",
+        "Materialien?",
+        "Was ist schwierig?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Arbeit",
+          "13:00–15:00 Arzttermin",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "08:00–10:00 Sport",
+          "12:00–14:00 Mittagessen",
+          "16:00–18:00 Einkaufen"
+        ]
+      }
     },
     {
       "cards": [
@@ -2444,7 +2606,319 @@ window.HALLO_A2_EXAM = {
         "Zeit",
         "Essen",
         "Aktivitäten"
-      ]
+      ],
+      "topicPoints": [
+        "Anlass?",
+        "Gäste?",
+        "Essen?",
+        "Aktivitäten?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Sprachkurs",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "09:00–12:00 Arbeit",
+          "14:00–16:00 Sport",
+          "18:00–20:00 Familienessen"
+        ]
+      }
+    }
+  ],
+  "mockWriting": [
+    {
+      "type": "SMS",
+      "prompt": "Du hast das Fahrrad deiner Freundin ausgeliehen und kannst es heute nicht zurückbringen.",
+      "points": [
+        "Entschuldige dich.",
+        "Erkläre den Grund.",
+        "Nenne einen neuen Zeitpunkt."
+      ],
+      "model": "Hallo Lea,\nes tut mir leid, dass ich dein Fahrrad heute nicht zurückbringen kann. Ich muss länger arbeiten. Morgen bringe ich es dir gegen zehn Uhr.\nLiebe Grüße\nKim",
+      "min": 20,
+      "max": 30
+    },
+    {
+      "type": "E-Mail",
+      "prompt": "Sie haben einen Tisch im Restaurant reserviert, möchten aber mehr Gäste mitbringen.",
+      "points": [
+        "Nennen Sie die Reservierung.",
+        "Erklären Sie die Änderung.",
+        "Bitten Sie um eine Bestätigung."
+      ],
+      "model": "Guten Tag,\nich habe für Freitag um 19 Uhr einen Tisch für vier Personen reserviert. Jetzt kommen zwei weitere Gäste mit. Ist ein Tisch für sechs Personen möglich? Bitte bestätigen Sie die Änderung.\nVielen Dank\nKim",
+      "min": 30,
+      "max": 40
+    },
+    {
+      "type": "SMS",
+      "prompt": "Du hast für morgen einen Ausflug mit einem Freund geplant. Du bist krank.",
+      "points": [
+        "Sage ab.",
+        "Erkläre warum.",
+        "Schlage eine Alternative vor."
+      ],
+      "model": "Hallo Ben,\nleider kann ich morgen nicht mitkommen, weil ich Fieber habe. Können wir den Ausflug am nächsten Wochenende machen? Dann bin ich hoffentlich wieder gesund.\nViele Grüße",
+      "min": 20,
+      "max": 30
+    },
+    {
+      "type": "E-Mail",
+      "prompt": "Sie haben einen Mantel im Hotel vergessen. Schreiben Sie an die Rezeption.",
+      "points": [
+        "Beschreiben Sie den Mantel.",
+        "Nennen Sie Zimmer und Abreisetag.",
+        "Fragen Sie nach dem Versand."
+      ],
+      "model": "Guten Tag,\nich habe am Sonntag nach meinem Aufenthalt in Zimmer 24 einen schwarzen Mantel im Hotel vergessen. Können Sie bitte nachsehen und mir den Mantel per Post zuschicken? Ich bezahle gern die Versandkosten.\nFreundliche Grüße\nBen",
+      "min": 30,
+      "max": 40
+    },
+    {
+      "type": "SMS",
+      "prompt": "Du möchtest mit deiner Freundin für eine Prüfung lernen.",
+      "points": [
+        "Schlage einen Tag vor.",
+        "Nenne einen Treffpunkt.",
+        "Bitte sie, etwas mitzubringen."
+      ],
+      "model": "Hallo Mia,\nwollen wir am Mittwoch zusammen lernen? Wir können uns um 16 Uhr in der Bibliothek treffen. Bring bitte dein Deutschbuch mit, dann üben wir gemeinsam.\nLiebe Grüße",
+      "min": 20,
+      "max": 30
+    },
+    {
+      "type": "E-Mail",
+      "prompt": "Sie möchten sich in einem Sportverein anmelden.",
+      "points": [
+        "Nennen Sie die Sportart.",
+        "Fragen Sie nach den Trainingszeiten.",
+        "Fragen Sie nach einer Probestunde."
+      ],
+      "model": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihren Volleyballkurs für Erwachsene. Können Sie mir sagen, an welchen Tagen das Training stattfindet? Ich würde gern zuerst eine kostenlose Probestunde besuchen.\nVielen Dank und freundliche Grüße\nMia",
+      "min": 30,
+      "max": 40
+    },
+    {
+      "type": "SMS",
+      "prompt": "Dein Nachbar hat dir ein Paket angenommen.",
+      "points": [
+        "Bedanke dich.",
+        "Nenne eine Abholzeit.",
+        "Frage, ob die Zeit passt."
+      ],
+      "model": "Hallo Paul,\nvielen Dank, dass du mein Paket angenommen hast! Ich komme heute gegen 18 Uhr von der Arbeit zurück. Kann ich es dann bei dir abholen?\nLiebe Grüße",
+      "min": 20,
+      "max": 30
+    },
+    {
+      "type": "E-Mail",
+      "prompt": "Sie haben eine Fahrkarte gekauft, aber der Zug ist ausgefallen. Schreiben Sie an den Kundenservice.",
+      "points": [
+        "Nennen Sie die Fahrt.",
+        "Beschreiben Sie das Problem.",
+        "Fragen Sie nach der Erstattung."
+      ],
+      "model": "Sehr geehrte Damen und Herren,\nich hatte gestern eine Fahrkarte von Ulm nach Stuttgart für den Zug um 14 Uhr. Leider ist dieser Zug ausgefallen. Wie kann ich das Geld für die Fahrkarte zurückbekommen?\nFreundliche Grüße\nPaul",
+      "min": 30,
+      "max": 40
+    },
+    {
+      "type": "SMS",
+      "prompt": "Du möchtest einen Freund zu einer Ausstellung einladen.",
+      "points": [
+        "Nenne die Ausstellung.",
+        "Schlage eine Uhrzeit vor.",
+        "Frage, ob er Zeit hat."
+      ],
+      "model": "Hallo Amir,\nim Stadtmuseum gibt es eine neue Fotoausstellung. Wollen wir sie am Sonntag um 14 Uhr besuchen? Hast du Zeit? Danach können wir noch Kaffee trinken.\nLiebe Grüße",
+      "min": 20,
+      "max": 30
+    },
+    {
+      "type": "E-Mail",
+      "prompt": "Sie können an einer Schulung Ihrer Firma nicht teilnehmen. Schreiben Sie an die Kursleitung.",
+      "points": [
+        "Nennen Sie die Schulung.",
+        "Erklären Sie den Grund.",
+        "Bitten Sie um einen Ersatztermin."
+      ],
+      "model": "Guten Tag, Frau Wolf,\nleider kann ich an der Computerschulung am Donnerstag nicht teilnehmen, weil ich an diesem Tag einen wichtigen Kundentermin habe. Gibt es im nächsten Monat eine weitere Schulung mit demselben Thema?\nMit freundlichen Grüßen\nAmir",
+      "min": 30,
+      "max": 40
+    }
+  ],
+  "mockSpeaking": [
+    {
+      "cards": [
+        "Geburtsort",
+        "Arbeitszeit",
+        "Lieblingssport",
+        "Haustiere"
+      ],
+      "topic": "Erzählen Sie von Ihrem letzten Urlaub.",
+      "plan": "Sie möchten zusammen ein Geschenk für einen Kollegen kaufen. Finden Sie einen Termin am Samstag.",
+      "details": [
+        "Geschenk",
+        "Geschäft",
+        "Zeit",
+        "Treffpunkt"
+      ],
+      "topicPoints": [
+        "Wohin?",
+        "Mit wem?",
+        "Aktivitäten?",
+        "Wie war es?"
+      ],
+      "schedule": {
+        "a": [
+          "08:00–10:00 Frühstück",
+          "12:00–14:00 Besuch",
+          "16:00–18:00 Sport"
+        ],
+        "b": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Arbeit",
+          "18:00–20:00 Kino"
+        ]
+      }
+    },
+    {
+      "cards": [
+        "Sprachkurs",
+        "Musik",
+        "Geschwister",
+        "Verkehrsmittel"
+      ],
+      "topic": "Erzählen Sie von einem typischen Arbeitstag.",
+      "plan": "Sie möchten gemeinsam einen Film sehen. Finden Sie einen Termin am Sonntag.",
+      "details": [
+        "Film",
+        "Kino",
+        "Zeit",
+        "Karten"
+      ],
+      "topicPoints": [
+        "Arbeitsbeginn?",
+        "Aufgaben?",
+        "Pause?",
+        "Feierabend?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Arbeit",
+          "13:00–15:00 Arzttermin",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "08:00–10:00 Sport",
+          "12:00–14:00 Mittagessen",
+          "16:00–18:00 Einkaufen"
+        ]
+      }
+    },
+    {
+      "cards": [
+        "Lieblingsgericht",
+        "Freunde",
+        "Wohnung",
+        "Ferien"
+      ],
+      "topic": "Erzählen Sie, wie Sie einkaufen.",
+      "plan": "Sie möchten gemeinsam in einem Café frühstücken. Finden Sie einen Termin am Samstag.",
+      "details": [
+        "Café",
+        "Zeit",
+        "Weg",
+        "Kosten"
+      ],
+      "topicPoints": [
+        "Wo?",
+        "Wie oft?",
+        "Was kaufen Sie?",
+        "Mit wem?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Sprachkurs",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "09:00–12:00 Arbeit",
+          "14:00–16:00 Sport",
+          "18:00–20:00 Familienessen"
+        ]
+      }
+    },
+    {
+      "cards": [
+        "Berufswunsch",
+        "Nachbarn",
+        "Computer",
+        "Feste"
+      ],
+      "topic": "Erzählen Sie, was Sie für Ihre Gesundheit tun.",
+      "plan": "Sie möchten zusammen eine Fahrradtour machen. Finden Sie einen Termin am Sonntag.",
+      "details": [
+        "Strecke",
+        "Zeit",
+        "Treffpunkt",
+        "Verpflegung"
+      ],
+      "topicPoints": [
+        "Bewegung?",
+        "Essen?",
+        "Schlaf?",
+        "Entspannung?"
+      ],
+      "schedule": {
+        "a": [
+          "08:00–10:00 Frühstück",
+          "12:00–14:00 Besuch",
+          "16:00–18:00 Sport"
+        ],
+        "b": [
+          "09:00–11:00 Einkaufen",
+          "13:00–15:00 Arbeit",
+          "18:00–20:00 Kino"
+        ]
+      }
+    },
+    {
+      "cards": [
+        "Schulzeit",
+        "Einkaufsort",
+        "Wochenende",
+        "Lesen"
+      ],
+      "topic": "Erzählen Sie von einem besonderen Familienfest.",
+      "plan": "Sie möchten gemeinsam für einen Sprachtest üben. Finden Sie einen Termin am Samstag.",
+      "details": [
+        "Ort",
+        "Zeit",
+        "Material",
+        "Aufgaben"
+      ],
+      "topicPoints": [
+        "Wann?",
+        "Wer war da?",
+        "Essen?",
+        "Was haben Sie gemacht?"
+      ],
+      "schedule": {
+        "a": [
+          "09:00–11:00 Arbeit",
+          "13:00–15:00 Arzttermin",
+          "17:00–19:00 Besuch"
+        ],
+        "b": [
+          "08:00–10:00 Sport",
+          "12:00–14:00 Mittagessen",
+          "16:00–18:00 Einkaufen"
+        ]
+      }
     }
   ]
 };
