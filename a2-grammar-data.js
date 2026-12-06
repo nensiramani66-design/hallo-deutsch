@@ -890,7 +890,7 @@ window.HALLO_A2_GRAMMAR = [
         "Er erklärt, dass er später anrufen ___.",
         "wird",
         "werden",
-        "werde",
+        "wirst",
         0
       ],
       [
@@ -1020,7 +1020,7 @@ window.HALLO_A2_GRAMMAR = [
     ],
     [
       [
-        "Können Sie mir sagen, ___ der Laden geöffnet ist?",
+        "Können Sie mir sagen, ___ der Laden geöffnet ist? (Ja/Nein)",
         "ob",
         "weil",
         "dass",
