@@ -9,3 +9,14 @@
 @media(max-width:620px){.a2-reader-only .reader-shell{width:calc(100% - 20px)}.a2-reader-only .reader-card{padding:6px}.a2-reader-only .reader-row{padding:3px;gap:4px}.a2-reader-only .reader-cell{flex-direction:column;align-items:stretch;justify-content:space-between;padding:8px;gap:6px}.a2-reader-only .reader-cell-label strong{font-size:0.9375rem}.a2-reader-only .reader-cell .speak-button{align-self:flex-end;flex:0 0 44px;width:44px;height:44px}.a2-reader-only .reader-cell.english{margin:0}}
 
 .a2-reader-only{--reader-german-start:#234e70;--reader-german-end:#153b56;--reader-german-border:#163f5d}.a2-reader-only .reader-cell:not(.english){background:linear-gradient(135deg,#234e70,#153b56);border-color:#163f5d}.a2-reader-only [hidden]{display:none!important}.a2-reader-only .reader-pagination{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}.a2-reader-only .reader-cell-label strong{word-break:normal;overflow-wrap:anywhere}.a2-reader-only .reader-page-button{font-size:clamp(.85rem,2.6vw,1rem)}@media(max-width:420px){.a2-reader-only #reader-page-label{order:-1;flex:0 0 100%;text-align:center}}
+
+/* Isolated A2 reader: disable scroll anchoring and smooth-scroll carryover. */
+html.a2-reader-document{scroll-behavior:auto!important;overflow-anchor:none}
+html.a2-reader-document body,.a2-reader-only,.a2-reader-only .reader-card{overflow-anchor:none}
+.a2-reader-only .reader-page-summary{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;outline:none}
+.a2-reader-only .reader-page-summary strong{font-size:1.05rem;color:#173d54}
+.a2-reader-only .reader-page-summary #reader-count{width:auto;margin:0;font-size:.88rem;color:#3e6074}
+.a2-reader-only #reader-page-label{display:flex;flex-direction:column;align-items:center;gap:4px;line-height:1.4;text-align:center}
+.a2-reader-only #reader-page-bottom{font-size:1.05rem;color:#173d54;font-weight:750}
+.a2-reader-only #reader-word-range{font-size:.85rem;color:#627e8e}
+@media(max-width:620px){.a2-reader-only #reader-page-label{order:-1;flex:0 0 100%}.a2-reader-only .reader-pagination{justify-content:space-between}.a2-reader-only .reader-page-summary{padding:10px 12px}}
