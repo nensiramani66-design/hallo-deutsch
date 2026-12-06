@@ -853,7 +853,7 @@ window.A2_VERBS = [
     "past": "freute sich",
     "perfect": "hat sich gefreut",
     "example": "Die Kinder haben sich über den Ausflug gefreut.",
-    "usage": "auf / über + Akk.",
+    "usage": "auf + Akk. (Zukunft); über + Akk. (Anlass/Gegenwart/Vergangenheit)",
     "tags": [
       "regular",
       "reflexive",
@@ -965,7 +965,7 @@ window.A2_VERBS = [
     "id": 38,
     "verb": "ausleihen",
     "meaning": [
-      "borrow",
+      "borrow; lend",
       "etwas für eine begrenzte Zeit nehmen oder geben",
       "उधार लेना",
       "ઉધાર લેવું"
@@ -981,7 +981,7 @@ window.A2_VERBS = [
     "past": "lieh aus",
     "perfect": "hat ausgeliehen",
     "example": "Er hat sich für den Ausflug ein Fahrrad ausgeliehen.",
-    "usage": "Akk.",
+    "usage": "sich (Dat.) etwas ausleihen = borrow; jemandem (Dat.) etwas ausleihen = lend",
     "tags": [
       "strong",
       "separable"
@@ -991,8 +991,8 @@ window.A2_VERBS = [
     "id": 39,
     "verb": "kündigen",
     "meaning": [
-      "terminate",
-      "einen Vertrag beenden",
+      "terminate a contract; resign",
+      "einen Vertrag beenden oder eine Arbeitsstelle aufgeben",
       "अनुबंध समाप्त करना",
       "કરાર સમાપ્ત કરવો"
     ],
@@ -1007,7 +1007,7 @@ window.A2_VERBS = [
     "past": "kündigte",
     "perfect": "hat gekündigt",
     "example": "Sie hat den alten Internetvertrag gekündigt.",
-    "usage": "Akk.",
+    "usage": "einen Vertrag (Akk.) kündigen; ohne Objekt: eine Arbeitsstelle aufgeben",
     "tags": [
       "regular"
     ]
@@ -1082,7 +1082,7 @@ window.A2_VERBS = [
     "past": "antwortete",
     "perfect": "hat geantwortet",
     "example": "Sie antwortet auf die E-Mail.",
-    "usage": "auf + Akk.",
+    "usage": "jemandem (Dat.) antworten; auf + Akk.",
     "tags": [
       "regular",
       "preposition"
@@ -1309,7 +1309,7 @@ window.A2_VERBS = [
     "past": "dankte",
     "perfect": "hat gedankt",
     "example": "Ich danke Ihnen für Ihre Hilfe.",
-    "usage": "für + Akk.",
+    "usage": "jemandem (Dat.) für etwas (Akk.) danken",
     "tags": [
       "regular",
       "preposition"
@@ -2737,7 +2737,7 @@ window.A2_VERBS = [
     "past": "trocknete",
     "perfect": "hat getrocknet",
     "example": "Ich trockne die Wäsche.",
-    "usage": "",
+    "usage": "etwas trocknen: hat getrocknet; etwas trocknet: ist getrocknet (intransitive)",
     "tags": [
       "regular"
     ]
@@ -2887,7 +2887,7 @@ window.A2_VERBS = [
     "past": "fuhr",
     "perfect": "ist gefahren",
     "example": "Wir fahren mit dem Bus.",
-    "usage": "Ohne Akkusativobjekt: ist gefahren; mit Objekt: hat gefahren.",
+    "usage": "Bei Ortswechsel meist sein: Ich bin nach Hause gefahren. Transitiver Gebrauch kann haben verlangen: Ich habe das Auto gefahren.",
     "tags": [
       "strong"
     ]
@@ -3313,7 +3313,7 @@ window.A2_VERBS = [
     "past": "ließ",
     "perfect": "hat gelassen",
     "example": "Ich lasse das Fenster offen.",
-    "usage": "",
+    "usage": "Mit Infinitiv: Ersatzinfinitiv. Ich habe ihn gehen lassen.",
     "tags": [
       "strong"
     ]
@@ -3764,7 +3764,7 @@ window.A2_VERBS = [
     "past": "konnte",
     "perfect": "hat gekonnt",
     "example": "Ich kann morgen kommen.",
-    "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
+    "usage": "Allein: hat gekonnt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe gestern arbeiten können.",
     "tags": [
       "modal"
     ]
@@ -3789,7 +3789,7 @@ window.A2_VERBS = [
     "past": "musste",
     "perfect": "hat gemusst",
     "example": "Wir müssen jetzt gehen.",
-    "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
+    "usage": "Allein: hat gemusst. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe gestern arbeiten müssen.",
     "tags": [
       "modal"
     ]
@@ -3814,7 +3814,7 @@ window.A2_VERBS = [
     "past": "durfte",
     "perfect": "hat gedurft",
     "example": "Darf ich hier parken?",
-    "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
+    "usage": "Allein: hat gedurft. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe dort parken dürfen.",
     "tags": [
       "modal"
     ]
@@ -3839,7 +3839,7 @@ window.A2_VERBS = [
     "past": "sollte",
     "perfect": "hat gesollt",
     "example": "Du sollst den Raum vorbereiten.",
-    "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
+    "usage": "Allein: hat gesollt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Ich habe den Raum vorbereiten sollen.",
     "tags": [
       "modal"
     ]
@@ -3864,7 +3864,7 @@ window.A2_VERBS = [
     "past": "wollte",
     "perfect": "hat gewollt",
     "example": "Wir wollen einen Kurs besuchen.",
-    "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
+    "usage": "Allein: hat gewollt. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Wir haben einen Kurs besuchen wollen.",
     "tags": [
       "modal"
     ]
@@ -3889,7 +3889,7 @@ window.A2_VERBS = [
     "past": "mochte",
     "perfect": "hat gemocht",
     "example": "Ich mag Gemüse.",
-    "usage": "Mit Infinitiv: Ersatzinfinitiv im Perfekt.",
+    "usage": "Allein: hat gemocht. Mit einem weiteren Infinitiv meist Ersatzinfinitiv: Er hat nicht kommen mögen. Allein: Ich habe das Essen gemocht.",
     "tags": [
       "modal"
     ]

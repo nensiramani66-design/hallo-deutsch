@@ -24,9 +24,9 @@ function category(word){
 }
 function getOptions(questionIndex){
  const cached=state.options[questionIndex], target=words[questionIndex];
- if(Array.isArray(cached)&&cached.length===4&&cached.includes(questionIndex)&&cached.every(i=>Number.isInteger(i)&&words[i])&&new Set(cached.map(i=>words[i].german)).size===4&&(state.answers[questionIndex]||cached.every(i=>i===questionIndex||words[i].english.toLocaleLowerCase()!==target.english.toLocaleLowerCase())))return cached.map(i=>words[i]);
+ if(Array.isArray(cached)&&cached.length===4&&cached.includes(questionIndex)&&cached.every(i=>Number.isInteger(i)&&words[i])&&new Set(cached.map(i=>words[i].german)).size===4&&(state.answers[questionIndex]||cached.every(i=>i===questionIndex||!window.A2VocabularyOverlap(words[i],target))))return cached.map(i=>words[i]);
  const q=words[questionIndex],kind=category(q);
- let pool=words.map((word,i)=>({word,i})).filter(x=>x.i!==questionIndex&&x.word.german!==q.german&&x.word.english.toLocaleLowerCase()!==q.english.toLocaleLowerCase());
+ let pool=words.map((word,i)=>({word,i})).filter(x=>x.i!==questionIndex&&x.word.german!==q.german&&!window.A2VocabularyOverlap(x.word,q));
  pool=pool.filter((x,i,a)=>a.findIndex(y=>y.word.german===x.word.german)===i);
  let similar=pool.filter(x=>category(x.word)===kind);
  if(kind==="noun"){const gender=q.german.match(/^(der|die|das)\b/i)?.[1];if(gender){const matched=similar.filter(x=>new RegExp("^"+gender+"\\b","i").test(x.word.german));if(matched.length>=3)similar=matched}}

@@ -296,7 +296,7 @@ window.HALLO_A2_GRAMMAR = [
         1
       ],
       [
-        "Paul wäscht ___ das Gesicht.",
+        "Paul wäscht sein eigenes Gesicht. Ergänze: Paul wäscht ___ das Gesicht.",
         "sich",
         "ihn",
         "ihm",
@@ -1052,10 +1052,10 @@ window.HALLO_A2_GRAMMAR = [
         1
       ],
       [
-        "Er sagt, ___ die Lieferung morgen kommt.",
+        "Er bestätigt: Die Lieferung kommt morgen. Ergänze: Er sagt, ___ die Lieferung morgen kommt.",
         "dass",
         "das",
-        "ob",
+        "weil",
         1
       ],
       [
@@ -1628,7 +1628,7 @@ window.HALLO_A2_GRAMMAR = [
         2
       ],
       [
-        "___ morgen gilt der neue Fahrplan.",
+        "Der neue Fahrplan beginnt morgen. ___ morgen gilt der neue Fahrplan.",
         "Ab",
         "Seit",
         "Vor",
