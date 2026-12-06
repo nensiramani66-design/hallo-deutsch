@@ -160,32 +160,6 @@ window.A2_FULL_PRACTICE={
         "text": "Wohnung und Haus\nA: Möbelbörse: gebrauchte Schränke und Tische\nB: Elektrodienst: Reparatur von Waschmaschinen\nC: Wohnraum Plus: Zweizimmerwohnungen mit Balkon\nD: Umzugsteam: Transport und Möbelaufbau\nE: Gartenservice: Rasen und Hecken\nF: Schlüsseldienst: Hilfe bei verschlossenen Türen\nX: Kein Angebot passt.",
         "questions": [
           {
-            "q": "Ida braucht einen günstigen Esstisch.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 0
-          },
-          {
-            "q": "Murat hat eine kaputte Waschmaschine.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 1
-          },
-          {
             "q": "Eva sucht eine Wohnung mit Balkon.",
             "options": [
               "A",
@@ -197,6 +171,19 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 2
+          },
+          {
+            "q": "Ida braucht einen günstigen Esstisch.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 0
           },
           {
             "q": "Nora zieht um und braucht einen Transporter mit Helfern.",
@@ -223,6 +210,19 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 6
+          },
+          {
+            "q": "Murat hat eine kaputte Waschmaschine.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 1
           }
         ]
       }
@@ -386,19 +386,6 @@ window.A2_FULL_PRACTICE={
         "text": "Kurse\nA: Musiktreff: Klavier für Anfänger\nB: Sportclub: Schwimmen für Erwachsene\nC: Fotowerkstatt: Digitalkameras richtig nutzen\nD: Kreativraum: Töpfern am Samstag\nE: Lernstudio: Nachhilfe in Mathematik\nF: Sprachhaus: Deutsch A2 am Abend\nX: Kein Angebot passt.",
         "questions": [
           {
-            "q": "Lena arbeitet tagsüber und möchte Deutsch lernen.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 5
-          },
-          {
             "q": "Ali möchte Klavier spielen lernen.",
             "options": [
               "A",
@@ -410,19 +397,6 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 0
-          },
-          {
-            "q": "Ben kann noch nicht schwimmen.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 1
           },
           {
             "q": "Sofia möchte ihre Kamera besser benutzen.",
@@ -438,6 +412,19 @@ window.A2_FULL_PRACTICE={
             "correct": 2
           },
           {
+            "q": "Lena arbeitet tagsüber und möchte Deutsch lernen.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 5
+          },
+          {
             "q": "Max sucht einen Kurs zum Autofahren.",
             "options": [
               "A",
@@ -449,6 +436,19 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 6
+          },
+          {
+            "q": "Ben kann noch nicht schwimmen.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 1
           }
         ]
       }
@@ -612,7 +612,7 @@ window.A2_FULL_PRACTICE={
         "text": "Reisen\nA: Radstation: Fahrräder tageweise leihen\nB: Stadttour: Führungen zu Fuß\nC: Campingplatz: Plätze für Zelte\nD: Flughafendienst: Transfer zum Flughafen\nE: Reisebüro: Zugreisen und Fahrkarten\nF: Hotel Eiche: Zimmer mit Frühstück\nX: Kein Angebot passt.",
         "questions": [
           {
-            "q": "Nina braucht eine Bahnfahrkarte.",
+            "q": "Lea möchte ihren Koffer reparieren lassen.",
             "options": [
               "A",
               "B",
@@ -622,20 +622,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 4
-          },
-          {
-            "q": "Omar sucht ein Zimmer mit Frühstück.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 5
+            "correct": 6
           },
           {
             "q": "Kai möchte für zwei Tage ein Rad leihen.",
@@ -651,6 +638,32 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
+            "q": "Omar sucht ein Zimmer mit Frühstück.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 5
+          },
+          {
+            "q": "Nina braucht eine Bahnfahrkarte.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 4
+          },
+          {
             "q": "Mira möchte die Altstadt mit einem Führer besichtigen.",
             "options": [
               "A",
@@ -662,19 +675,6 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 1
-          },
-          {
-            "q": "Lea möchte ihren Koffer reparieren lassen.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 6
           }
         ]
       }
@@ -838,6 +838,19 @@ window.A2_FULL_PRACTICE={
         "text": "Einkaufen\nA: Blumenhaus: Sträuße für Feste\nB: Markt: frisches Gemüse\nC: Elektronik: Kabel und Ladegeräte\nD: Schneiderei: Hosen kürzen\nE: Buchladen: Krimis und Reiseführer\nF: Schuhwerkstatt: Absätze und Sohlen\nX: Kein Angebot passt.",
         "questions": [
           {
+            "q": "Nina möchte Blumen verschenken.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 0
+          },
+          {
             "q": "Samis Hose ist zu lang.",
             "options": [
               "A",
@@ -851,7 +864,7 @@ window.A2_FULL_PRACTICE={
             "correct": 3
           },
           {
-            "q": "Julia sucht einen Reiseführer.",
+            "q": "Anja braucht einen neuen Mietvertrag.",
             "options": [
               "A",
               "B",
@@ -861,7 +874,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 4
+            "correct": 6
           },
           {
             "q": "Peters Schuhsohle ist kaputt.",
@@ -877,7 +890,7 @@ window.A2_FULL_PRACTICE={
             "correct": 5
           },
           {
-            "q": "Nina möchte Blumen verschenken.",
+            "q": "Julia sucht einen Reiseführer.",
             "options": [
               "A",
               "B",
@@ -887,20 +900,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 0
-          },
-          {
-            "q": "Anja braucht einen neuen Mietvertrag.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 6
+            "correct": 4
           }
         ]
       }
@@ -1077,19 +1077,6 @@ window.A2_FULL_PRACTICE={
             "correct": 2
           },
           {
-            "q": "Paul möchte morgens Brot verkaufen.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 3
-          },
-          {
             "q": "Sven sucht ein Praktikum in der IT.",
             "options": [
               "A",
@@ -1103,19 +1090,6 @@ window.A2_FULL_PRACTICE={
             "correct": 4
           },
           {
-            "q": "Eva braucht Hilfe bei ihrer Bewerbung.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 5
-          },
-          {
             "q": "Lea sucht einen Job als Pilotin.",
             "options": [
               "A",
@@ -1127,6 +1101,32 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 6
+          },
+          {
+            "q": "Paul möchte morgens Brot verkaufen.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 3
+          },
+          {
+            "q": "Eva braucht Hilfe bei ihrer Bewerbung.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 5
           }
         ]
       }
@@ -1290,19 +1290,6 @@ window.A2_FULL_PRACTICE={
         "text": "Familie\nA: Lernhilfe: Lesen und Rechnen\nB: Spielhaus: Betreuung nach der Schule\nC: Kinderarzt: Untersuchungen für Kinder\nD: Sporthalle: Turnen für Kinder\nE: Musikschule: Gitarrenkurse für Kinder\nF: Familiencafé: Frühstück mit Spielecke\nX: Kein Angebot passt.",
         "questions": [
           {
-            "q": "Anna arbeitet nachmittags und braucht Betreuung für ihr Schulkind.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 1
-          },
-          {
             "q": "Karims Kind braucht einen Arzttermin.",
             "options": [
               "A",
@@ -1316,7 +1303,7 @@ window.A2_FULL_PRACTICE={
             "correct": 2
           },
           {
-            "q": "Lisa möchte ihr Kind zum Turnen anmelden.",
+            "q": "Nico sucht einen Segelkurs für Kinder.",
             "options": [
               "A",
               "B",
@@ -1326,7 +1313,20 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 3
+            "correct": 6
+          },
+          {
+            "q": "Anna arbeitet nachmittags und braucht Betreuung für ihr Schulkind.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 1
           },
           {
             "q": "Mia möchte Gitarre lernen.",
@@ -1342,7 +1342,7 @@ window.A2_FULL_PRACTICE={
             "correct": 4
           },
           {
-            "q": "Nico sucht einen Segelkurs für Kinder.",
+            "q": "Lisa möchte ihr Kind zum Turnen anmelden.",
             "options": [
               "A",
               "B",
@@ -1352,7 +1352,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 6
+            "correct": 3
           }
         ]
       }
@@ -1516,7 +1516,7 @@ window.A2_FULL_PRACTICE={
         "text": "Gesundheit\nA: Praxis Grün: Zahnarzttermine\nB: Apotheke Stern: Medikamente und Beratung\nC: Physiopraxis: Behandlung nach Verletzungen\nD: Optikhaus: Brillen und Sehtest\nE: Hörstudio: Hörtests\nF: Fitnessraum: Training für Erwachsene\nX: Kein Angebot passt.",
         "questions": [
           {
-            "q": "Leo hat Zahnschmerzen.",
+            "q": "Sina braucht eine neue Brille.",
             "options": [
               "A",
               "B",
@@ -1526,7 +1526,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 0
+            "correct": 3
           },
           {
             "q": "Mara möchte ein Rezept einlösen.",
@@ -1542,32 +1542,6 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Omar braucht Physiotherapie nach einem Unfall.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 2
-          },
-          {
-            "q": "Sina braucht eine neue Brille.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 3
-          },
-          {
             "q": "Ben sucht einen Tierarzt für seine Katze.",
             "options": [
               "A",
@@ -1579,6 +1553,32 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 6
+          },
+          {
+            "q": "Leo hat Zahnschmerzen.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Omar braucht Physiotherapie nach einem Unfall.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 2
           }
         ]
       }
@@ -1742,6 +1742,32 @@ window.A2_FULL_PRACTICE={
         "text": "Freizeit\nA: Theater: Komödien auf der Bühne\nB: Museum: Ausstellung zur Stadtgeschichte\nC: Tanzschule: Salsa für Anfänger\nD: Chor: gemeinsames Singen\nE: Schachclub: Brettspiele am Freitag\nF: Kino: Filme am Abend\nX: Kein Angebot passt.",
         "questions": [
           {
+            "q": "Lea interessiert sich für die Geschichte der Stadt.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Nils möchte einen Tauchkurs machen.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 6
+          },
+          {
             "q": "Aylin möchte abends einen Film sehen.",
             "options": [
               "A",
@@ -1768,19 +1794,6 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Lea interessiert sich für die Geschichte der Stadt.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 1
-          },
-          {
             "q": "Sara möchte Salsa lernen.",
             "options": [
               "A",
@@ -1792,19 +1805,6 @@ window.A2_FULL_PRACTICE={
               "X"
             ],
             "correct": 2
-          },
-          {
-            "q": "Nils möchte einen Tauchkurs machen.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 6
           }
         ]
       }
@@ -1824,7 +1824,7 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Seit wann gibt es es?",
+            "q": "Seit wann gibt es das Fahrradhaus?",
             "options": [
               "Seit Juni",
               "Seit Januar",
@@ -1968,7 +1968,7 @@ window.A2_FULL_PRACTICE={
         "text": "Service\nA: Handyshop: Displayreparatur\nB: Fahrradwerkstatt: Bremsen reparieren\nC: Druckstudio: Fotos drucken\nD: Schreibservice: Formulare erklären\nE: Postladen: Pakete versenden\nF: Reinigung: Mäntel und Anzüge reinigen\nX: Kein Angebot passt.",
         "questions": [
           {
-            "q": "Mina möchte ein Paket verschicken.",
+            "q": "Kira braucht einen Arzttermin.",
             "options": [
               "A",
               "B",
@@ -1978,7 +1978,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 4
+            "correct": 6
           },
           {
             "q": "David möchte seinen Anzug reinigen lassen.",
@@ -1994,19 +1994,6 @@ window.A2_FULL_PRACTICE={
             "correct": 5
           },
           {
-            "q": "Nora hat ein kaputtes Handydisplay.",
-            "options": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "X"
-            ],
-            "correct": 0
-          },
-          {
             "q": "Emil hat defekte Fahrradbremsen.",
             "options": [
               "A",
@@ -2020,7 +2007,7 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Kira braucht einen Arzttermin.",
+            "q": "Nora hat ein kaputtes Handydisplay.",
             "options": [
               "A",
               "B",
@@ -2030,7 +2017,20 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 6
+            "correct": 0
+          },
+          {
+            "q": "Mina möchte ein Paket verschicken.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "X"
+            ],
+            "correct": 4
           }
         ]
       }
@@ -2207,7 +2207,7 @@ window.A2_FULL_PRACTICE={
             "correct": 3
           },
           {
-            "q": "Lea möchte mit ihrer Freundin Kuchen essen.",
+            "q": "Sara sucht einen Raum für eine große Familienfeier.",
             "options": [
               "A",
               "B",
@@ -2217,7 +2217,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 4
+            "correct": 0
           },
           {
             "q": "Amir möchte zu Hause essen, aber nicht kochen.",
@@ -2233,7 +2233,7 @@ window.A2_FULL_PRACTICE={
             "correct": 5
           },
           {
-            "q": "Sara sucht einen Raum für eine große Familienfeier.",
+            "q": "Lea möchte mit ihrer Freundin Kuchen essen.",
             "options": [
               "A",
               "B",
@@ -2243,7 +2243,7 @@ window.A2_FULL_PRACTICE={
               "F",
               "X"
             ],
-            "correct": 0
+            "correct": 4
           },
           {
             "q": "Lukas sucht einen Kurs zum Schwimmen.",
@@ -2465,7 +2465,7 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Seit wann arbeiten Sie im Café? Frau: Seit vier Jahren. Vorher war ich Verkäuferin. Interviewer: Wann arbeiten Sie? Frau: Meistens morgens. Montags habe ich frei. Ich möchte nächstes Jahr einen Backkurs besuchen.",
         "questions": [
           {
-            "q": "Sie arbeitet seit vier Jahren im Café.",
+            "q": "Sie arbeitet meistens morgens.",
             "options": [
               "Ja",
               "Nein"
@@ -2473,15 +2473,7 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Früher war sie Lehrerin.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 1
-          },
-          {
-            "q": "Sie arbeitet meistens morgens.",
+            "q": "Sie arbeitet seit vier Jahren im Café.",
             "options": [
               "Ja",
               "Nein"
@@ -2503,6 +2495,14 @@ window.A2_FULL_PRACTICE={
               "Nein"
             ],
             "correct": 0
+          },
+          {
+            "q": "Früher war sie Lehrerin.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 1
           }
         ]
       }
@@ -2709,28 +2709,12 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Wie kommen Sie zur Arbeit? Mann: Seit Januar mit dem Rad. Früher fuhr ich Auto. Die Fahrt dauert 25 Minuten. Bei Regen nehme ich den Bus. Im Sommer möchte ich eine längere Radtour machen.",
         "questions": [
           {
-            "q": "Er fährt seit Januar Rad.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
-          },
-          {
             "q": "Früher fuhr er mit dem Zug.",
             "options": [
               "Ja",
               "Nein"
             ],
             "correct": 1
-          },
-          {
-            "q": "Die Fahrt dauert 25 Minuten.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
           },
           {
             "q": "Bei Regen geht er zu Fuß.",
@@ -2741,7 +2725,23 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
+            "q": "Er fährt seit Januar Rad.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
             "q": "Er plant eine Radtour.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Die Fahrt dauert 25 Minuten.",
             "options": [
               "Ja",
               "Nein"
@@ -2904,7 +2904,7 @@ window.A2_FULL_PRACTICE={
               "19 Uhr"
             ],
             "correct": 0,
-            "audio": "Frau: Haben Sie noch Karten für acht? Mann: Nur für neun Uhr. Frau: Gut, zwei bitte."
+            "audio": "Frau: Haben Sie noch Karten für heute Abend um acht? Mann: Nur für neun Uhr. Frau: Gut, zwei bitte."
           },
           {
             "q": "Warum fehlte die Frau?",
@@ -2953,7 +2953,15 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Warum lernen Sie Deutsch? Frau: Ich möchte in einer Kita arbeiten. Seit sechs Monaten besuche ich einen Kurs. Wir treffen uns dreimal pro Woche. Meine Schwester lernt nicht mit, aber sie hilft mir zu Hause. Im Herbst mache ich die Prüfung.",
         "questions": [
           {
-            "q": "Sie möchte in einer Kita arbeiten.",
+            "q": "Die Prüfung ist im Herbst geplant.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Der Kurs ist dreimal pro Woche.",
             "options": [
               "Ja",
               "Nein"
@@ -2969,7 +2977,7 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Der Kurs ist dreimal pro Woche.",
+            "q": "Sie möchte in einer Kita arbeiten.",
             "options": [
               "Ja",
               "Nein"
@@ -2983,14 +2991,6 @@ window.A2_FULL_PRACTICE={
               "Nein"
             ],
             "correct": 1
-          },
-          {
-            "q": "Die Prüfung ist im Herbst geplant.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
           }
         ]
       }
@@ -3047,7 +3047,7 @@ window.A2_FULL_PRACTICE={
               "20:30 Uhr"
             ],
             "correct": 0,
-            "audio": "Hallo Leo, wir treffen uns um halb acht vor dem Kino."
+            "audio": "Hallo Leo, wir treffen uns heute Abend um halb acht vor dem Kino."
           }
         ]
       },
@@ -3148,7 +3148,7 @@ window.A2_FULL_PRACTICE={
               "11 Uhr"
             ],
             "correct": 0,
-            "audio": "Mann: Wann hast du Pause? Frau: Um zwölf, aber heute erst um eins."
+            "audio": "Mann: Wann hast du Mittagspause? Frau: Normalerweise um zwölf, aber heute erst um eins."
           },
           {
             "q": "Was soll die Frau mitbringen?",
@@ -3197,7 +3197,31 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Wo wohnen Sie jetzt? Mann: In einem kleinen Dorf. Vorher lebte ich in Berlin. Meine Wohnung hat zwei Zimmer und einen Garten. Ich fahre zum Einkaufen mit dem Bus. Im nächsten Monat kommt meine Mutter zu Besuch.",
         "questions": [
           {
+            "q": "Er kauft immer zu Fuß ein.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 1
+          },
+          {
             "q": "Er wohnt in einem Dorf.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Seine Mutter kommt nächsten Monat.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Die Wohnung hat einen Garten.",
             "options": [
               "Ja",
               "Nein"
@@ -3211,30 +3235,6 @@ window.A2_FULL_PRACTICE={
               "Nein"
             ],
             "correct": 1
-          },
-          {
-            "q": "Die Wohnung hat einen Garten.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
-          },
-          {
-            "q": "Er kauft immer zu Fuß ein.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 1
-          },
-          {
-            "q": "Seine Mutter kommt nächsten Monat.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
           }
         ]
       }
@@ -3274,7 +3274,7 @@ window.A2_FULL_PRACTICE={
             "audio": "Der Film beginnt wegen eines technischen Problems erst um 20 Uhr."
           },
           {
-            "q": "Wie kommt Mia's Freundin?",
+            "q": "Wie kommt die Person zu Mia?",
             "options": [
               "Mit dem Rad",
               "Mit dem Auto",
@@ -3449,14 +3449,6 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Der Unterricht ist montags.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 1
-          },
-          {
             "q": "Ihr Mann spielt Klavier.",
             "options": [
               "Ja",
@@ -3465,7 +3457,15 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Sie machen nie zusammen Musik.",
+            "q": "Sie planen ein Konzert.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Der Unterricht ist montags.",
             "options": [
               "Ja",
               "Nein"
@@ -3473,12 +3473,12 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Sie planen ein Konzert.",
+            "q": "Sie machen nie zusammen Musik.",
             "options": [
               "Ja",
               "Nein"
             ],
-            "correct": 0
+            "correct": 1
           }
         ]
       }
@@ -3685,14 +3685,6 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Wie war Ihr letzter Urlaub? Mann: Ich war mit meiner Schwester in Österreich. Wir sind mit dem Zug gefahren. Es hat zwei Tage geregnet. Deshalb haben wir ein Museum besucht. Im nächsten Jahr möchten wir ans Meer.",
         "questions": [
           {
-            "q": "Er war in Österreich.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
-          },
-          {
             "q": "Er reiste allein.",
             "options": [
               "Ja",
@@ -3701,7 +3693,15 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Sie fuhren mit dem Zug.",
+            "q": "Nächstes Jahr möchten sie ans Meer.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Er war in Österreich.",
             "options": [
               "Ja",
               "Nein"
@@ -3717,7 +3717,7 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Nächstes Jahr möchten sie ans Meer.",
+            "q": "Sie fuhren mit dem Zug.",
             "options": [
               "Ja",
               "Nein"
@@ -3769,7 +3769,7 @@ window.A2_FULL_PRACTICE={
               "20 Uhr"
             ],
             "correct": 0,
-            "audio": "Hallo Eva, der Kuchen ist fertig. Bitte hol ihn bis sechs Uhr ab."
+            "audio": "Hallo Eva, der Kuchen ist fertig. Bitte hol ihn bis sechs Uhr heute Abend ab."
           },
           {
             "q": "Wann fährt die Straßenbahn?",
@@ -3880,7 +3880,7 @@ window.A2_FULL_PRACTICE={
               "20:30 Uhr"
             ],
             "correct": 0,
-            "audio": "Frau: Wann fährt der letzte Bus? Mann: Um halb zehn, danach nur noch Taxen."
+            "audio": "Frau: Wann fährt der letzte Bus heute Abend? Mann: Um halb zehn, danach nur noch Taxen."
           },
           {
             "q": "Welchen Pullover möchte sie?",
@@ -3929,12 +3929,12 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Wie halten Sie sich fit? Frau: Ich gehe zweimal pro Woche schwimmen. Sonntags laufe ich mit einer Freundin. Früher spielte ich Volleyball, aber heute nicht mehr. Ich esse gern Gemüse. Nächsten Monat nehme ich an einem Lauf teil.",
         "questions": [
           {
-            "q": "Sie schwimmt zweimal pro Woche.",
+            "q": "Sie mag kein Gemüse.",
             "options": [
               "Ja",
               "Nein"
             ],
-            "correct": 0
+            "correct": 1
           },
           {
             "q": "Sie läuft sonntags allein.",
@@ -3945,7 +3945,7 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Sie spielte früher Volleyball.",
+            "q": "Sie plant die Teilnahme an einem Lauf.",
             "options": [
               "Ja",
               "Nein"
@@ -3953,15 +3953,15 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Sie mag kein Gemüse.",
+            "q": "Sie schwimmt zweimal pro Woche.",
             "options": [
               "Ja",
               "Nein"
             ],
-            "correct": 1
+            "correct": 0
           },
           {
-            "q": "Sie plant die Teilnahme an einem Lauf.",
+            "q": "Sie spielte früher Volleyball.",
             "options": [
               "Ja",
               "Nein"
@@ -4134,7 +4134,7 @@ window.A2_FULL_PRACTICE={
               "17 Uhr"
             ],
             "correct": 0,
-            "audio": "Frau: Wann kannst du helfen? Mann: Ab drei Uhr, vorher bin ich beim Sport."
+            "audio": "Frau: Wann kannst du heute Nachmittag helfen? Mann: Ab drei Uhr, vorher bin ich beim Sport."
           },
           {
             "q": "Welchen Kurs?",
@@ -4173,6 +4173,22 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Wie organisieren Sie Ihren Alltag? Mann: Ich arbeite vier Tage pro Woche im Büro und freitags zu Hause. Mittags koche ich oft selbst. Nach der Arbeit hole ich meine Tochter ab. Meine Frau arbeitet im Krankenhaus. Samstags machen wir meistens einen Ausflug.",
         "questions": [
           {
+            "q": "Er holt seine Tochter ab.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Samstags machen sie oft einen Ausflug.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
             "q": "Er arbeitet freitags zu Hause.",
             "options": [
               "Ja",
@@ -4189,28 +4205,12 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Er holt seine Tochter ab.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
-          },
-          {
             "q": "Seine Frau arbeitet in einer Bank.",
             "options": [
               "Ja",
               "Nein"
             ],
             "correct": 1
-          },
-          {
-            "q": "Samstags machen sie oft einen Ausflug.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
           }
         ]
       }
@@ -4417,7 +4417,7 @@ window.A2_FULL_PRACTICE={
         "text": "Interviewer: Was gefällt Ihnen an Ihrem Beruf? Frau: Ich arbeite in einer Bibliothek. Besonders gern helfe ich Kindern bei der Büchersuche. Dienstags ist die Bibliothek geschlossen. Früher habe ich in einem Buchladen gearbeitet. Nächstes Jahr möchte ich eine Weiterbildung machen.",
         "questions": [
           {
-            "q": "Sie arbeitet in einer Bibliothek.",
+            "q": "Sie möchte sich weiterbilden.",
             "options": [
               "Ja",
               "Nein"
@@ -4433,14 +4433,6 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Dienstags ist die Bibliothek geschlossen.",
-            "options": [
-              "Ja",
-              "Nein"
-            ],
-            "correct": 0
-          },
-          {
             "q": "Früher arbeitete sie in einer Apotheke.",
             "options": [
               "Ja",
@@ -4449,7 +4441,15 @@ window.A2_FULL_PRACTICE={
             "correct": 1
           },
           {
-            "q": "Sie möchte sich weiterbilden.",
+            "q": "Dienstags ist die Bibliothek geschlossen.",
+            "options": [
+              "Ja",
+              "Nein"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Sie arbeitet in einer Bibliothek.",
             "options": [
               "Ja",
               "Nein"
@@ -4669,7 +4669,7 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Seine Nachbarin hilft freitags.",
+            "q": "Er verkauft alles Gemüse.",
             "options": [
               "Ja",
               "Nein"
@@ -4685,7 +4685,7 @@ window.A2_FULL_PRACTICE={
             "correct": 0
           },
           {
-            "q": "Er verkauft alles Gemüse.",
+            "q": "Seine Nachbarin hilft freitags.",
             "options": [
               "Ja",
               "Nein"
