@@ -1,8 +1,8 @@
 const chapters=window.a2Chapters,params=new URLSearchParams(location.search);
-const chapterNumber=Math.min(12,Math.max(1,Number(params.get("chapter"))||1)),chapter=chapters[chapterNumber],words=chapter.words;
+const chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1)),chapter=chapters[chapterNumber],words=chapter.words;
 const stateKey="hallo-deutsch-a2-chapter-"+chapterNumber;
 let state={answers:{},options:{},finishAttempted:false};try{const saved=JSON.parse(localStorage.getItem(stateKey));if(saved&&saved.answers)state={...state,...saved}}catch{}
-const groupSize=10,groupCount=Math.ceil(words.length/groupSize),selectedGroup=params.has("group")?Math.min(groupCount-1,Math.max(0,Number(params.get("group"))||0)):null;
+const groupSize=10,groupCount=Math.ceil(words.length/groupSize),selectedGroup=params.has("group")?Math.min(groupCount-1,Math.max(0,Math.trunc(Number(params.get("group")))||0)):null;
 const rangeGrid=document.getElementById("range-grid"),questionGrid=document.getElementById("question-grid"),submitArea=document.getElementById("submit-area");
 document.title="Quiz number · "+chapter.title+" · Hallo Deutsch";
 document.getElementById("numbers-kicker").textContent="A2 · CHAPTER "+chapterNumber+" · QUIZ REVIEW";

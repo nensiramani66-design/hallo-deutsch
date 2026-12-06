@@ -1,11 +1,11 @@
 const chapterData=window.a2Chapters;
 const params=new URLSearchParams(location.search);
-const chapterNumber=Math.min(12,Math.max(1,Number(params.get("chapter"))||1));
+const chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1));
 const chapter=chapterData[chapterNumber],words=chapter.words;
 const stateKey="hallo-deutsch-a2-chapter-"+chapterNumber;
 let state={answers:{},options:{},finishAttempted:false};
 try{const saved=JSON.parse(localStorage.getItem(stateKey));if(saved&&saved.answers&&saved.options)state={...state,...saved}}catch{}
-let index=Math.max(0,Math.min(words.length-1,Number(params.get("word"))||0));
+let index=Math.max(0,Math.min(words.length-1,Math.trunc(Number(params.get("word")))||0));
 const answerOptions=document.getElementById("answer-options");
 const feedback=document.getElementById("answer-feedback");
 const nextButton=document.getElementById("next-button");
@@ -25,9 +25,11 @@ function category(word){
  return "other";
 }
 function getOptions(questionIndex){
- if(state.options[questionIndex])return state.options[questionIndex].map(i=>words[i]);
+ const cached=state.options[questionIndex];
+ if(Array.isArray(cached)&&cached.length===4&&cached.includes(questionIndex)&&cached.every(i=>Number.isInteger(i)&&words[i])&&new Set(cached.map(i=>words[i].german)).size===4)return cached.map(i=>words[i]);
  const q=words[questionIndex],kind=category(q);
  let pool=words.map((word,i)=>({word,i})).filter(x=>x.i!==questionIndex&&x.word.german!==q.german&&x.word.english!==q.english);
+ pool=pool.filter((x,i,a)=>a.findIndex(y=>y.word.german===x.word.german)===i);
  let similar=pool.filter(x=>category(x.word)===kind);
  if(kind==="noun"){const gender=q.german.match(/^(der|die|das)\b/i)?.[1];if(gender){const matched=similar.filter(x=>new RegExp("^"+gender+"\\b","i").test(x.word.german));if(matched.length>=3)similar=matched}}
  if(similar.length<3)similar=pool;
@@ -46,12 +48,12 @@ function renderQuestion(){
   const button=document.createElement("button");button.type="button";button.className="answer-option";
   button.innerHTML='<span></span><span class="answer-mark" aria-hidden="true"></span>';
   button.querySelector("span").textContent=item.german;
-  const right=item.german===question.german;
+  const right=item.id===question.id;
   if(prior){
    button.disabled=true;
    if(right){button.classList.add("is-correct");button.querySelector(".answer-mark").textContent="✓"}
-   else if(!prior.correct){button.classList.add("is-wrong");button.querySelector(".answer-mark").textContent="×"}
-   if(item.german===prior.selected&&!prior.correct)button.classList.add("was-selected");
+   else if(!prior.correct&&(item.german===prior.selected||item.previousGerman===prior.selected)){button.classList.add("is-wrong");button.querySelector(".answer-mark").textContent="×"}
+   if((item.german===prior.selected||item.previousGerman===prior.selected)&&!prior.correct)button.classList.add("was-selected");
   } else button.addEventListener("click",()=>choose(item));
   answerOptions.append(button);
  });
@@ -66,7 +68,7 @@ function renderQuestion(){
 }
 function choose(item){
  if(state.answers[index])return;
- state.answers[index]={selected:item.german,correct:item.german===words[index].german};save();renderQuestion();
+ state.answers[index]={selected:item.german,correct:item.id===words[index].id};save();renderQuestion();
 }
 nextButton.addEventListener("click",()=>{if(index<words.length-1&&state.answers[index]){index++;params.set("word",String(index));history.replaceState(null,"",location.pathname+"?"+params.toString());renderQuestion()}});
 previousButton.addEventListener("click",()=>{if(index>0){index--;params.set("word",String(index));history.replaceState(null,"",location.pathname+"?"+params.toString());renderQuestion()}});

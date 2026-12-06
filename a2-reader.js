@@ -1,8 +1,8 @@
 const chapters=window.a2Chapters;
 const params=new URLSearchParams(location.search);
-const hasChapter=params.has("chapter");
-let chapterNumber=Math.min(12,Math.max(1,Number(params.get("chapter"))||1));
-let pageNumber=Math.max(0,Number(params.get("page"))||0);
+let hasChapter=params.has("chapter");
+let chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1));
+let pageNumber=Math.max(0,Math.trunc(Number(params.get("page")))||0);
 const picker=document.getElementById("reader-chapter-picker");
 const readerContent=document.getElementById("reader-content");
 const chapterSelect=document.getElementById("reader-chapter");
@@ -24,7 +24,7 @@ function renderReader(){
   document.getElementById("reader-description").textContent="Choose one of the 12 chapters to open its dictionary.";
   document.getElementById("reader-kicker").textContent="A2 · CHAPTER DICTIONARY";
   document.title="Read A2 vocabularies · Hallo Deutsch";
-  backLink.href="./#a1";
+  backLink.href="index.html#a2";
   return;
  }
  picker.hidden=true;readerContent.hidden=false;
@@ -65,23 +65,24 @@ function speak(text,locale){
  const note=document.getElementById("speech-note");
  if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window)){note.textContent="Speech playback is not available in this browser.";return}
  speechSynthesis.cancel();
- const utterance=new SpeechSynthesisUtterance(text);utterance.lang=locale;
+ const spoken=locale==="de-DE"?text.replace(/\s*\(Singular\)|\s*\(Plural\)/gi,"").replace(/,\s*(?:[-–][^,]*|[A-ZÄÖÜ][a-zäöüß-]+)$/, "").trim():text;
+ const utterance=new SpeechSynthesisUtterance(spoken);utterance.lang=locale;
  const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(locale.slice(0,2).toLowerCase()));
  if(voice)utterance.voice=voice;
  speechSynthesis.speak(utterance);note.textContent="Playing "+(locale==="de-DE"?"German":"English")+" pronunciation.";
 }
 const referrerIsLocal=(()=>{try{return !!document.referrer&&new URL(document.referrer).origin===location.origin}catch{return false}})();
-backLink.addEventListener("click",event=>{if(referrerIsLocal){event.preventDefault();history.back()}});
+backLink.addEventListener("click",event=>{if(referrerIsLocal&&hasChapter&&new URL(document.referrer).pathname.endsWith("/a2-reader.html")){event.preventDefault();history.back()}});
 chapterSelect.addEventListener("change",()=>{chapterNumber=Number(chapterSelect.value);pageNumber=0;params.set("chapter",String(chapterNumber));params.set("page","0");history.pushState(null,"",location.pathname+"?"+params.toString());renderReader()});
 document.getElementById("reader-previous").addEventListener("click",()=>{pageNumber--;renderReader()});
 document.getElementById("reader-next").addEventListener("click",()=>{pageNumber++;renderReader()});
 window.addEventListener("popstate",()=>{
- const restored=new URLSearchParams(location.search);
+ const restored=new URLSearchParams(location.search);hasChapter=restored.has("chapter");
  if(restored.has("chapter")){
-  chapterNumber=Math.min(12,Math.max(1,Number(restored.get("chapter"))||1));
-  pageNumber=Math.max(0,Number(restored.get("page"))||0);
+  chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(restored.get("chapter")))||1));
+  pageNumber=Math.max(0,Math.trunc(Number(restored.get("page")))||0);
   chapterSelect.value=String(chapterNumber);
   renderReader();
- }
+ }else renderReader();
 });
 renderReader();

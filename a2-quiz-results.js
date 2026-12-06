@@ -1,4 +1,4 @@
-const params=new URLSearchParams(location.search),chapterNumber=Math.min(12,Math.max(1,Number(params.get("chapter"))||1));
+const params=new URLSearchParams(location.search),chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1));
 const chapter=window.a2Chapters[chapterNumber],words=chapter.words,key="hallo-deutsch-a2-chapter-"+chapterNumber;
 let state={answers:{}};try{state=JSON.parse(localStorage.getItem(key))||state}catch{}
 const answered=Object.keys(state.answers||{}).length,correct=Object.values(state.answers||{}).filter(answer=>answer.correct).length,complete=answered===words.length;
@@ -6,7 +6,7 @@ const pct=complete?Math.round(correct/words.length*100):0;
 document.title="Quiz result · "+chapter.title+" · Hallo Deutsch";
 document.getElementById("result-kicker").textContent="A2 · CHAPTER "+chapterNumber+" · "+chapter.title.toLocaleUpperCase();
 document.getElementById("result-title").textContent=complete?"Quiz complete":"Quiz submitted";
-document.getElementById("result-count").textContent="Quiz 1 of "+words.length;
+document.getElementById("result-count").textContent=answered+" of "+words.length+" answered";
 document.getElementById("result-correct").textContent=correct+" correct";
 document.getElementById("read-result").href="a2-reader.html?chapter="+chapterNumber;
 document.getElementById("review-result").href="a2-chapter.html?chapter="+chapterNumber;
