@@ -8,3 +8,5 @@
 .record summary>span{min-width:0;overflow-wrap:anywhere;text-align:left;justify-self:start}
 .record summary::after{justify-self:end;text-align:right}
 @media(max-width:520px){.record summary{column-gap:8px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 1rem}.record{padding:10px}}
+
+.a2-essential-banner{grid-column:1/-1;background:#e6f3fa!important;color:#163b56!important;min-height:64px;overflow-wrap:anywhere}.a2-essential-banner strong,.a2-essential-banner span{color:#163b56!important}.category,.record summary{min-width:0;overflow-wrap:anywhere}.toolbar button,.choices button{min-height:44px;touch-action:manipulation}@media(max-width:480px){.toolbar{flex-wrap:wrap}.toolbar input,.toolbar select{min-width:0;max-width:100%}}

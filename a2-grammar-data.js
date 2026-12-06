@@ -386,7 +386,7 @@ window.HALLO_A2_GRAMMAR = [
         1
       ],
       [
-        "Wir sprechen ___ dem Hausmeister.",
+        "Wir sprechen ___ dem Hausmeister über die Reparatur. (Gesprächspartner)",
         "mit",
         "für",
         "auf",
@@ -601,7 +601,7 @@ window.HALLO_A2_GRAMMAR = [
         1
       ],
       [
-        "Ich stelle den Korb neben ___ Schrank.",
+        "Ich stelle den Korb neben ___ Schrank. (Wohin?)",
         "den",
         "dem",
         "des",
@@ -636,7 +636,7 @@ window.HALLO_A2_GRAMMAR = [
         1
       ],
       [
-        "Ich schiebe die Kiste unter ___ Sofa.",
+        "Ich schiebe die Kiste unter ___ Sofa. (Wohin?)",
         "das",
         "dem",
         "der",

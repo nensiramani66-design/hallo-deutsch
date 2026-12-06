@@ -2054,7 +2054,7 @@ window.a2Chapters = {
       },
       {
         "german": "bedanken (sich)",
-        "english": "to thank",
+        "english": "to express thanks (to someone)",
         "id": "a2-4-031"
       },
       {
@@ -3471,7 +3471,7 @@ window.a2Chapters = {
     "words": [
       {
         "german": "Bis dann!",
-        "english": "Until then!",
+        "english": "See you then!",
         "id": "a2-6-001"
       },
       {
@@ -6239,7 +6239,7 @@ window.a2Chapters = {
       },
       {
         "german": "das Konzerthaus, -häuser",
-        "english": "concert hall",
+        "english": "concert venue / concert hall",
         "id": "a2-10-028"
       },
       {
@@ -6836,12 +6836,12 @@ window.a2Chapters = {
       },
       {
         "german": "der Rentner, –",
-        "english": "retiree, pensioner",
+        "english": "pensioner / retiree (male)",
         "id": "a2-11-021"
       },
       {
         "german": "die Rentnerin, -nen",
-        "english": "retiree, pensioner",
+        "english": "pensioner / retiree (female)",
         "id": "a2-11-022"
       },
       {
@@ -7575,7 +7575,7 @@ window.a2Chapters = {
       },
       {
         "german": "eingehen (geht ein, ist eingegangen)",
-        "english": "to focus on, concentrate",
+        "english": "to address / discuss (auf etwas eingehen)",
         "id": "a2-12-079"
       },
       {

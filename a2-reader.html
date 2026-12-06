@@ -11,7 +11,7 @@
   <script src="site-i18n-extra.js?v=1" defer></script>
   <script src="a2-ui-translations.js?v=content-20261206" defer></script>
   <script src="site-i18n.js?v=1" defer></script>
-<style>.a2-reader-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0}.a2-reader-controls input[type=search]{flex:1;min-width:0;padding:10px;border-radius:8px;border:1px solid #9db8c8;font:inherit}.a2-reader-controls label{display:flex;align-items:center;gap:5px}.reader-mark{grid-column:1/-1;justify-self:end;background:transparent;color:#245774;border:1px solid #a6c4d2;border-radius:8px;font-size:20px;min-width:44px;min-height:44px;cursor:pointer}.reader-mark:focus-visible{outline:3px solid #b88d42}</style><style>.reader-example{grid-column:1/-1;padding:8px 12px;border-top:1px solid #c8dce7;min-width:0}.reader-example summary{cursor:pointer;font-weight:600}.reader-example p{margin:6px 0;overflow-wrap:anywhere}</style></head><body><main class="vocabulary-page reader-page a2-page"><div class="photo-layer" aria-hidden="true"></div>
+<link rel="stylesheet" href="a2-reader-simple.css?v=1"></head><body><main class="vocabulary-page reader-page a2-page a2-reader-only"><div class="photo-layer" aria-hidden="true"></div>
 <header class="page-header">
 <a class="back-link" id="reader-back" href="./#a2" aria-label="Back to previous page"><span class="back-arrow" aria-hidden="true">←</span><span>Back</span></a>
 <a class="mini-brand" href="./" aria-label="Hallo Deutsch home"><span class="brand-mark">H</span><span>hallo <strong>deutsch</strong></span></a><span class="level-pill">A2</span>
@@ -20,12 +20,12 @@
 <section class="page-intro"><p class="eyebrow"><span class="eyebrow-dot"></span><span id="reader-kicker">A2 · READ AND LISTEN</span></p><h1 id="reader-title">Read vocabularies for A2</h1><p id="reader-description">Choose a chapter to open its dictionary.</p></section>
 <section id="reader-chapter-picker" class="reader-chapter-picker" aria-label="A2 chapters"></section>
 <div id="reader-content" hidden>
-<div class="reader-tools"><label for="reader-chapter">Chapter</label><select id="reader-chapter" aria-label="Choose chapter"></select><span id="reader-count"></span></div>
-<div class="reader-tools a2-reader-controls"><input type="search" id="reader-search" placeholder="Search German or English"><label><input type="checkbox" id="reader-saved-only"> <span id="reader-saved-label">Saved words only</span></label><select id="reader-speed" aria-label="Pronunciation speed"><option value="normal">Normal speed</option><option value="slow">Slow speed</option></select></div><section class="reader-card" aria-label="A2 vocabulary words"><div id="reader-words" class="reader-words"></div>
+<div class="reader-tools"><span id="reader-count"></span></div>
+<section class="reader-card" aria-label="A2 vocabulary words"><div id="reader-words" class="reader-words"></div>
 <div class="reader-pagination"><button class="reader-page-button" id="reader-previous" type="button">← Previous</button><span id="reader-page-label" aria-live="polite"></span><button class="reader-page-button" id="reader-next" type="button">Next →</button></div>
 </section>
-<a class="reader-quiz-link" id="reader-quiz-link" href="a2-chapter.html?chapter=1">Practise this chapter →</a>
+
 <p class="reader-speech-note" id="speech-note" aria-live="polite">Pronunciation uses your browser’s built-in voice.</p>
 </div>
 </div></main>
-<script src="a2-data.js?v=content-20261206" defer></script><script src="a2-reader.js?v=31" defer></script></body></html>
+<script src="a2-data.js?v=parity1" defer></script><script src="a2-reader-simple.js?v=1" defer></script></body></html>
