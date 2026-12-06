@@ -24,7 +24,7 @@ function category(word){
 }
 function getOptions(questionIndex){
  const cached=state.options[questionIndex], target=words[questionIndex];
- if(Array.isArray(cached)&&cached.length===4&&cached.includes(questionIndex)&&cached.every(i=>Number.isInteger(i)&&words[i])&&new Set(cached.map(i=>words[i].german)).size===4&&cached.every(i=>i===questionIndex||words[i].english.toLocaleLowerCase()!==target.english.toLocaleLowerCase()))return cached.map(i=>words[i]);
+ if(Array.isArray(cached)&&cached.length===4&&cached.includes(questionIndex)&&cached.every(i=>Number.isInteger(i)&&words[i])&&new Set(cached.map(i=>words[i].german)).size===4&&(state.answers[questionIndex]||cached.every(i=>i===questionIndex||words[i].english.toLocaleLowerCase()!==target.english.toLocaleLowerCase())))return cached.map(i=>words[i]);
  const q=words[questionIndex],kind=category(q);
  let pool=words.map((word,i)=>({word,i})).filter(x=>x.i!==questionIndex&&x.word.german!==q.german&&x.word.english.toLocaleLowerCase()!==q.english.toLocaleLowerCase());
  pool=pool.filter((x,i,a)=>a.findIndex(y=>y.word.german===x.word.german)===i);
