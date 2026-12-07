@@ -126,3 +126,45 @@ body[data-game] .action{text-decoration:none}
 
 /* A2 responsive controls: retain native images and question layout. */
 body[data-game] .choices button,body[data-game] .challenge-actions .action,body[data-game] .question-audio{touch-action:manipulation;min-height:44px;min-width:0;white-space:normal;overflow-wrap:anywhere}body[data-game] .panel,body[data-game] .challenge-scene,body[data-game] .extra-context,body[data-game] .extra-writing{min-width:0;max-width:100%;overflow-wrap:anywhere}body[data-game] .extra-writing{box-sizing:border-box;width:100%}body[data-game] .extra-tokens{flex-wrap:wrap}@media(max-width:360px){body[data-game] #app nav.level-grid{gap:8px}body[data-game] .level-card .copy{padding:8px}body[data-game] .level-card h2{overflow-wrap:anywhere;font-size:1rem}}@media(prefers-reduced-motion:reduce){body[data-game] *,body[data-game] *::before,body[data-game] *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* A2 Game 1 (Find a Home): four crisp, deterministic photographic level cards.
+   Reuses repository-hosted apartment scene photographs; no question or level data changed. */
+body[data-game="apartment"][data-page="levels"] #app .level-card {
+  background-color:#20382e;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+  border-top-width:5px;
+  min-height:235px;
+  isolation:isolate;
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="1"] {
+  background-image:linear-gradient(100deg,rgba(11,33,27,.83),rgba(11,33,27,.34)),url("assets/a2/challenges/apartment-hd/apartment-01.webp");
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="2"] {
+  background-image:linear-gradient(100deg,rgba(11,33,27,.83),rgba(11,33,27,.34)),url("assets/a2/challenges/apartment-hd/apartment-05.webp");
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="3"] {
+  background-image:linear-gradient(100deg,rgba(42,27,17,.83),rgba(42,27,17,.33)),url("assets/a2/challenges/apartment-hd/apartment-11.webp");
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="4"] {
+  background-image:linear-gradient(100deg,rgba(34,24,50,.84),rgba(34,24,50,.34)),url("assets/a2/challenges/apartment-hd/apartment-14.webp");
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card .copy {
+  justify-content:flex-start;
+  position:relative;
+  z-index:1;
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card :is(.tag,h2,p,strong) {
+  color:#fff !important;
+  text-shadow:0 1px 5px rgba(0,0,0,.8);
+}
+body[data-game="apartment"][data-page="levels"] #app .level-card strong {
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+@media(max-width:520px) {
+  body[data-game="apartment"][data-page="levels"] #app .level-card {min-height:220px}
+  body[data-game="apartment"][data-page="levels"] #app .level-card .copy {padding:12px}
+}
