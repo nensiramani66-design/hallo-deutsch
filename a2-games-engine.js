@@ -10,9 +10,24 @@
       const img=document.createElement('img');
       img.alt=['Sommerfrühstück auf einem Balkon','Aufzug und Treppenhaus','Einzimmerwohnung für eine Person','Waschmaschine mit Wasseranschluss','Küche zum täglichen Kochen'][index-indices.length]||'';
       img.lang='de';img.decoding='async';img.loading='eager';
-      img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+path+'")')};
-      img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
-      frame.append(img);img.src=path;
+      img.width=1400;img.height=788;
+      // Use the repository's verified static image first. If GitHub Pages has
+      // not served it yet, use the immutable copy in the image-upload commit.
+      const primary=new URL(path,document.baseURI);
+      primary.searchParams.set('v','05783de');
+      const backup='https://raw.githubusercontent.com/nensiramani66-design/hallo-deutsch/05783de852cab316867f7ba47446b3f5cfecfd38/'+path;
+      let usedBackup=false;
+      img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+img.src+'")')};
+      img.onerror=()=>{
+        if(!frame.isConnected)return;
+        if(!usedBackup){usedBackup=true;img.src=backup;return;}
+        document.body.style.removeProperty('--scene-image');
+        const notice=el('p',({en:'Photo could not load. Open the image directly:',de:'Das Foto konnte nicht geladen werden:',hi:'फ़ोटो लोड नहीं हुई:',gu:'ફોટો લોડ થઈ શક્યો નથી:'})[lang],frame);
+        notice.style.lineHeight='1.5';notice.style.padding='12px';
+        const link=el('a',img.alt,notice);link.href=backup;link.target='_blank';link.rel='noopener';
+        img.remove();
+      };
+      frame.append(img);img.src=primary.href;
     }
     return;
   }
