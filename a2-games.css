@@ -140,16 +140,16 @@ body[data-game="apartment"][data-page="levels"] #app .level-card {
   isolation:isolate;
 }
 body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="1"] {
-  background-image:linear-gradient(100deg,rgba(11,33,27,.83),rgba(11,33,27,.34)),url("assets/a2/challenges/apartment-hd/apartment-01.webp");
+  background-image:linear-gradient(100deg,rgba(11,33,27,.83),rgba(11,33,27,.34)),url("assets/a2/levels/find-home-level-1.webp");
 }
 body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="2"] {
-  background-image:linear-gradient(100deg,rgba(11,33,27,.83),rgba(11,33,27,.34)),url("assets/a2/challenges/apartment-hd/apartment-05.webp");
+  background-image:linear-gradient(100deg,rgba(11,33,27,.83),rgba(11,33,27,.34)),url("assets/a2/levels/find-home-level-2.webp");
 }
 body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="3"] {
-  background-image:linear-gradient(100deg,rgba(42,27,17,.83),rgba(42,27,17,.33)),url("assets/a2/challenges/apartment-hd/apartment-11.webp");
+  background-image:linear-gradient(100deg,rgba(42,27,17,.83),rgba(42,27,17,.33)),url("assets/a2/levels/find-home-level-3.webp");
 }
 body[data-game="apartment"][data-page="levels"] #app .level-card[data-level="4"] {
-  background-image:linear-gradient(100deg,rgba(34,24,50,.84),rgba(34,24,50,.34)),url("assets/a2/challenges/apartment-hd/apartment-14.webp");
+  background-image:linear-gradient(100deg,rgba(34,24,50,.84),rgba(34,24,50,.34)),url("assets/a2/levels/find-home-level-4.webp");
 }
 body[data-game="apartment"][data-page="levels"] #app .level-card .copy {
   justify-content:flex-start;
