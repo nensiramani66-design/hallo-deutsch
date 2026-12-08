@@ -10,3 +10,6 @@
 @media(max-width:520px){.record summary{column-gap:8px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 1rem}.record{padding:10px}}
 
 .a2-essential-banner{grid-column:1/-1;background:#e6f3fa!important;color:#163b56!important;min-height:64px;overflow-wrap:anywhere}.a2-essential-banner strong,.a2-essential-banner span{color:#163b56!important}.category,.record summary{min-width:0;overflow-wrap:anywhere}.toolbar button,.choices button{min-height:44px;touch-action:manipulation}@media(max-width:480px){.toolbar{flex-wrap:wrap}.toolbar input,.toolbar select{min-width:0;max-width:100%}}
+
+/* A2 table-first learning flow */
+.verb-table{border:1px solid #c5dce9;border-radius:12px;padding:12px;background:white}.verb-table summary{cursor:pointer;font-weight:750}.table-scroll{overflow:auto;max-width:100%;margin-top:12px}.verb-table table{border-collapse:collapse;min-width:880px;width:100%;font-size:.92rem}.verb-table th,.verb-table td{border-bottom:1px solid #d5e5ee;text-align:left;padding:9px;white-space:nowrap}.verb-table thead th{background:#e8f3fa}.verb-table tbody tr:nth-child(even){background:#f3f8fb}.group-practice{display:block;background:#dceef8;padding:12px;border-radius:10px;font-weight:700;color:#173c54}.verb-review{display:grid;gap:12px;width:100%}.category.practice-card{grid-column:auto;width:100%}
