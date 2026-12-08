@@ -1,0 +1,45 @@
+/* Everyday Messages: fixed photo cards, matching the Find a Home layout. */
+body[data-game="messages"][data-page="levels"] #app .level-card {
+  background-color:#302642;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+  border-top-width:5px;
+  min-height:235px;
+  isolation:isolate;
+}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="1"] {
+  background-image:linear-gradient(100deg,rgba(12,33,53,.86),rgba(12,33,53,.32)),url("assets/a2/levels/messages-level-1.webp");
+}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="2"] {
+  background-image:linear-gradient(100deg,rgba(15,43,29,.86),rgba(15,43,29,.32)),url("assets/a2/levels/messages-level-2.webp");
+}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="3"] {
+  background-image:linear-gradient(100deg,rgba(42,27,17,.83),rgba(42,27,17,.33)),url("assets/a2/levels/messages-level-3.webp");
+}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="4"] {
+  background-image:linear-gradient(100deg,rgba(34,24,50,.84),rgba(34,24,50,.34)),url("assets/a2/levels/messages-level-4.webp");
+}
+body[data-game="messages"][data-page="levels"] #app .level-card .copy {
+  justify-content:flex-start;
+  position:relative;
+  z-index:1;
+}
+body[data-game="messages"][data-page="levels"] #app .level-card :is(.tag,h2,p,strong) {
+  color:#fff !important;
+  text-shadow:0 1px 5px rgba(0,0,0,.8);
+}
+body[data-game="messages"][data-page="levels"] #app .level-card strong {
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+@media(max-width:520px) {
+  body[data-game="messages"][data-page="levels"] #app .level-card {min-height:220px}
+  body[data-game="messages"][data-page="levels"] #app .level-card .copy {padding:12px}
+}
+/* Keep the meaningful part of each wide photograph visible on narrow cards. */
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="1"] {background-position:38% center}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="2"] {background-position:66% center}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="3"] {background-position:54% center}
+body[data-game="messages"][data-page="levels"] #app .level-card[data-level="4"] {background-position:49% center}
+@media(max-width:360px){body[data-game="messages"][data-page="levels"] #app .level-card .copy{padding:10px}}
