@@ -1,0 +1,78 @@
+/* German at Work: charcoal and champagne bronze, fixed photographic level cards. */
+body[data-game="work"][data-page="levels"]{
+  --menu-bg:#20252a;
+  --menu-glow:#857764;
+  --menu-deep:#3e4448;
+  --theme-ink:#34312d;
+  --theme-accent:#947957;
+  --theme-deep:#36383b;
+  --theme-paper:#fcf8f0;
+  --theme-line:#c8bba8;
+  background:radial-gradient(ellipse at 86% 6%,#85776480,transparent 58%),linear-gradient(145deg,#20252a 0%,#3e4448 54%,#25292d 100%);
+}
+body[data-game="work"][data-page="levels"] #app{
+  background:linear-gradient(145deg,#ffffff12,#ffffff06);
+  border-color:#e4d3b340;
+}
+body[data-game="work"][data-page="levels"] #app nav.level-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(10px,2vw,18px);
+}
+body[data-game="work"][data-page="levels"] #app .level-card{
+  background-color:#20252a;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center 62%;
+  min-height:clamp(235px,32vw,310px);
+  border-top-width:5px;
+  overflow:hidden;
+  isolation:isolate;
+}
+body[data-game="work"][data-page="levels"] #app .level-card[data-level="1"]{
+  background-image:linear-gradient(105deg,rgba(12,33,53,.87) 0%,rgba(12,33,53,.62) 45%,rgba(12,33,53,.25) 100%),linear-gradient(0deg,#111820b3,transparent 38%),url("assets/a2/levels/work-level-1.webp");
+  background-position:center 64%;
+}
+body[data-game="work"][data-page="levels"] #app .level-card[data-level="2"]{
+  background-image:linear-gradient(105deg,rgba(15,43,29,.87) 0%,rgba(15,43,29,.62) 45%,rgba(15,43,29,.25) 100%),linear-gradient(0deg,#111820b3,transparent 38%),url("assets/a2/levels/work-level-2.webp");
+  background-position:center 70%;
+}
+body[data-game="work"][data-page="levels"] #app .level-card[data-level="3"]{
+  background-image:linear-gradient(105deg,rgba(42,27,17,.87) 0%,rgba(42,27,17,.62) 45%,rgba(42,27,17,.25) 100%),linear-gradient(0deg,#111820b3,transparent 38%),url("assets/a2/levels/work-level-3.webp");
+  background-position:center 62%;
+}
+body[data-game="work"][data-page="levels"] #app .level-card[data-level="4"]{
+  background-image:linear-gradient(105deg,rgba(34,24,50,.87) 0%,rgba(34,24,50,.62) 45%,rgba(34,24,50,.25) 100%),linear-gradient(0deg,#111820b3,transparent 38%),url("assets/a2/levels/work-level-4.webp");
+  background-position:center 67%;
+}
+body[data-game="work"][data-page="levels"] #app .level-card .copy{
+  min-width:0;
+  position:relative;
+  z-index:1;
+  overflow-wrap:anywhere;
+  justify-content:flex-start;
+}
+body[data-game="work"][data-page="levels"] #app .level-card :is(.tag,h2,p,strong){
+  color:#fff !important;
+  text-shadow:0 1px 5px #000b,0 1px 12px #0008;
+}
+body[data-game="work"][data-page="levels"] #app .level-card strong{
+  margin-top:auto;
+  padding-top:10px;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+@media(max-width:520px){
+  body[data-game="work"][data-page="levels"] #app .level-card{min-height:220px;aspect-ratio:4/5}
+  body[data-game="work"][data-page="levels"] #app .level-card .copy{padding:12px}
+}
+@media(max-width:360px){
+  body[data-game="work"][data-page="levels"] #app .level-card .copy{padding:10px}
+  body[data-game="work"][data-page="levels"] #app nav.level-grid{gap:8px}
+}
+@media(max-width:300px){
+  body[data-game="work"][data-page="levels"] #app nav.level-grid{grid-template-columns:1fr}
+  body[data-game="work"][data-page="levels"] #app .level-card{aspect-ratio:auto;min-height:220px}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-game="work"][data-page="levels"] #app .level-card{transition:none}
+}
