@@ -117,6 +117,26 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Daily Life in Germany Level 1: five additional question-specific photographs.
+  if(game.id==='life'&&level===1&&index>=5&&index<10){
+    const descriptions=[
+  "Kundin kauft frische Brötchen in einer Bäckerei",
+  "Eine Person klebt eine Briefmarke auf einen Briefumschlag",
+  "Patient vereinbart einen Termin an der Rezeption einer Arztpraxis",
+  "Fahrgast bedient einen Fahrkartenautomaten an einer Bushaltestelle",
+  "Kunde wählt eine Flasche Wasser im Supermarkt"
+];
+    const src='assets/a2/challenges/life-level1/life-level1-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
