@@ -37,6 +37,26 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Find a Home Level 3: individual photos for the five additional questions.
+  if(game.id==='apartment'&&level===3&&index>=5&&index<10){
+    const descriptions=[
+  "Zwei Wohnungsangebote: 54 m² für 690 Euro warm und 65 m² für 790 Euro warm",
+  "Mietkosten mit 680 Euro Kaltmiete und 110 Euro Nebenkosten",
+  "Wochenplan: Besichtigung Dienstag 17 Uhr oder Donnerstag 18 Uhr; Arbeit Dienstag bis 19 Uhr",
+  "Mieterin meldet dem Vermieter einen defekten Wasserhahn",
+  "Schlüsselübergabe am 1. Juni um 15 Uhr mit Umzugskartons"
+];
+    const src='assets/a2/challenges/apartment-level3/apartment-level3-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
