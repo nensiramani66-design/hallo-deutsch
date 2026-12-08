@@ -77,6 +77,26 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Everyday Messages Level 2: five additional question-specific photographs.
+  if(game.id==='messages'&&level===2&&index>=5&&index<10){
+    const descriptions=[
+  "Deutschunterricht mit Lehrerin, Lernenden und einer Uhr auf 10 Uhr",
+  "Freundin schaut zu Hause auf ihr Smartphone",
+  "Kollegin bespricht das Senden einer Datei am Laptop",
+  "Kalender mit verschobenem Termin an einer Praxisrezeption",
+  "Reisender schreibt nach seiner Ankunft am Bahnhof eine Nachricht"
+];
+    const src='assets/a2/challenges/messages-level2/messages-level2-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
