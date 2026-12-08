@@ -24,3 +24,4 @@ jobs:
       - run: |
           python3 -m http.server 8765 > /tmp/a2-server.log 2>&1 &
           node tests/a2-browser.cjs
+          node tests/a2-games-all.cjs
