@@ -1699,8 +1699,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Die Schule bittet dich um eine Antwort bis 18 Uhr. Es ist 17 Uhr. Was machst du?",
           "Jetzt antworten",
-          "Morgen antworten",
-          "Bis nächste Woche warten"
+          "Morgen früh antworten",
+          "Um 18:30 Uhr antworten"
         ],
         "why": "Reply before the deadline."
       },
@@ -1708,8 +1708,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du hast eine Nachricht an die falsche Person geschickt. Welche Antwort passt?",
           "Entschuldigung, die Nachricht war nicht für Sie bestimmt.",
-          "Vielen Dank für Ihre Einladung.",
-          "Bitte bestätigen Sie den Kauf."
+          "Entschuldigung, ich habe Ihre Nachricht noch nicht gelesen.",
+          "Entschuldigung, ich habe den Anhang vergessen."
         ],
         "why": "This apologizes for sending the message to the wrong recipient."
       },
@@ -1717,8 +1717,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Eine Kundin fragt nach dem Liefertermin. Du weißt nur, dass die Lieferung nächste Woche kommt. Was antwortest du?",
           "Die Lieferung kommt voraussichtlich nächste Woche.",
-          "Die Lieferung ist schon bei Ihnen.",
-          "Sie haben die Lieferung gestern abgeholt."
+          "Die Lieferung kommt garantiert am Montag.",
+          "Die Lieferung kommt erst in zwei Wochen."
         ],
         "why": "Voraussichtlich communicates an estimate without inventing a date."
       },
@@ -1726,8 +1726,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Deine Freundin hat dir beim Lernen geholfen. Du möchtest dich bedanken und ihr Kaffee anbieten.",
           "Vielen Dank für deine Hilfe! Ich lade dich auf einen Kaffee ein.",
-          "Ich brauche keine Hilfe und möchte nichts anbieten.",
-          "Bitte bezahle meinen Kaffee."
+          "Vielen Dank für deine Hilfe! Wir können uns nächste Woche zum Lernen treffen.",
+          "Ich lade dich auf einen Kaffee ein. Kannst du mir dann beim Lernen helfen?"
         ],
         "why": "The first message includes both thanks and an invitation."
       }
@@ -1890,7 +1890,7 @@ window.A2_GAME_ADDITIONS = {
           "Ein Ticket kostet 3,20 €. Du kaufst zwei. Wie viel zahlst du?",
           "6,40 €",
           "3,20 €",
-          "5,40 €"
+          "6,20 €"
         ],
         "why": "Two tickets cost twice 3.20 euros."
       },
@@ -1898,8 +1898,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du hast um 9 Uhr einen Termin. Der Zug kommt um 9:15 Uhr an. Was solltest du tun?",
           "Einen früheren Zug nehmen oder Bescheid geben",
-          "Erst nach dem Termin Bescheid geben.",
-          "Den Termin bestätigen und denselben Zug nehmen."
+          "Den Termin bestätigen und mit dem geplanten Zug fahren.",
+          "Erst nach der Ankunft um 9:15 Uhr Bescheid geben."
         ],
         "why": "A train arriving at 9:15 is too late for a 9:00 appointment. Take an earlier train or notify the person in advance."
       },
@@ -1916,8 +1916,8 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Die Bibliothek hat heute bis 17 Uhr geöffnet. Du brauchst 20 Minuten dorthin, und es ist 16:50 Uhr. Was ist sinnvoll?",
           "Die Öffnungszeiten für den nächsten Tag prüfen",
-          "Um 17:10 Uhr ankommen und auf Einlass hoffen.",
-          "Erst um 17 Uhr losgehen."
+          "Direkt losgehen und damit rechnen, noch vor 17 Uhr anzukommen.",
+          "Die Bücher heute um 17:10 Uhr im Gebäude ausleihen."
         ],
         "why": "Arrival would be at 17:10, after closing, so check the next opening time."
       }
