@@ -50,8 +50,8 @@ window.A2_GAME_DATA = [
       [
         "Du möchtest deine eigenen Möbel mitbringen.",
         "Unmöbliert",
-        "Alle Möbel müssen bleiben",
-        "Eigene Möbel verboten"
+        "Teilmöbliert, Sofa und Bett bleiben",
+        "Voll möbliert, Möbel bleiben"
       ],
       [
         "Du arbeitest nachts und brauchst tagsüber Ruhe.",
@@ -109,7 +109,7 @@ window.A2_GAME_DATA = [
       "Haustiere erlaubt includes cats. Nur Hunde erlaubt excludes cats; keine Haustiere erlaubt prohibits them.",
       "Einziehen means to move into a home. Frei ab 1. Februar means available from 1 February. April and June are later than the month you need.",
       "Zwei getrennte Schlafzimmer means two separate bedrooms. Choose the offer with two bedrooms; one bedroom or a single living space is not enough.",
-      "Unmöbliert means unfurnished, so you can bring your own furniture. The other offers require the existing furniture to stay or forbid your furniture.",
+      "Unmöbliert means unfurnished: you can bring your own furniture. The other offers require existing furniture to stay.",
       "Tagsüber means during the day. A quiet side street is the only offer described as quiet. The construction site and workshop are both described as noisy.",
       "Direkt neben means right next to. A bus stop in front of the building meets this condition; a stop three kilometres away or no bus connection does not.",
       "Mindestens means at least. You need 60 square metres or more. 65 is above the minimum, while 48 and 55 are both too small.",
@@ -464,8 +464,8 @@ window.A2_GAME_DATA = [
       [
         "Die Lampe funktioniert nicht, weil die Batterie fehlt.",
         "Batterie einsetzen",
-        "Lampe verstecken",
-        "Teppich falten"
+        "Die Lampe an einen anderen Ort stellen",
+        "Die Lampe erneut einschalten"
       ],
       [
         "Der Code steht hinten auf dem Foto.",
@@ -523,7 +523,7 @@ window.A2_GAME_DATA = [
       "Hinter dem Spiegel means behind the mirror. Vor means in front of and unter means underneath, so the other locations do not match.",
       "Auf das Regal means onto the shelf. The accusative das marks the destination of the movement. Under the bed and into the fridge are different destinations.",
       "In der grünen Tasche means inside the green bag. The adjective grünen identifies its colour; the blue bag and red suitcase are different objects.",
-      "Weil die Batterie fehlt means because the battery is missing. Inserting a battery addresses the stated problem; hiding the lamp or folding the carpet does not.",
+      "The missing battery must be inserted before the lamp can work.",
       "Hinten auf dem Foto means on the back of the photo. Rückseite is the back side and Vorderseite is the front. The windowsill is a different location.",
       "Neben die Uhr means to a position beside the clock. The accusative die marks the destination. Under the clock or inside a bag does not follow the instruction.",
       "Gegenüber der Tür means opposite the door. Gegenüber is used with the dative here. The correct cupboard is opposite the door, not a chair beside it or a cupboard behind a window.",
@@ -710,8 +710,8 @@ window.A2_GAME_DATA = [
       [
         "Dein Fahrrad hat einen kaputten Reifen. Wo kannst du es reparieren lassen?",
         "Fahrradwerkstatt",
-        "Autowerkstatt",
-        "Fahrradverleih"
+        "Fahrradverleih ohne Reparaturservice",
+        "Sportgeschäft ohne Werkstatt"
       ],
       [
         "Du brauchst eine Bescheinigung über deinen Sprachkurs. Was solltest du tun?",
@@ -722,8 +722,8 @@ window.A2_GAME_DATA = [
       [
         "Du hast deinen Regenschirm im Bus vergessen.",
         "Beim Fundbüro nachfragen",
-        "Beim Fahrkartenautomaten nachfragen",
-        "Beim Reisebüro nachfragen"
+        "Beim Busunternehmen nur nach dem Fahrplan fragen",
+        "Beim Reisebüro nach der nächsten Fahrt fragen"
       ],
       [
         "Du möchtest am Wochenende mit Freunden grillen, aber es soll regnen. Ihr möchtet euch trotzdem treffen, ohne draußen zu sein.",
@@ -794,9 +794,9 @@ window.A2_GAME_DATA = [
     ],
     "explanations": [
       "In einer Bibliothek kann man Bücher ausleihen. A bookshop sells books, while a stationery shop sells writing supplies.",
-      "A Fahrradwerkstatt repairs bicycles and damaged tyres; a car workshop repairs cars, while a bicycle rental service primarily rents bicycles.",
+      "A Fahrradwerkstatt repairs bicycles; a rental shop or a store without a workshop does not provide the required repair.",
       "A language-course certificate is issued or arranged by the course office. Asking only about a new course or at lost property does not request the certificate.",
-      "The Fundbüro is the lost-property office, where objects left on a bus may be reported or collected.",
+      "The lost-property office (Fundbüro) handles items left on public transport.",
       "Ein Treffen drinnen planen keeps the weekend gathering possible despite rain. The other options do not arrange an indoor meeting.",
       "Umtausch means exchange. A jacket that is already too small should be exchanged for a larger size, not the same or a smaller size.",
       "Nach einem Schwimmkurs fragen asks about lessons, not simply opening hours or a single admission.",
@@ -883,19 +883,19 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Die Wohnung ist möbliert. Was bedeutet das?",
           "Möbel sind vorhanden.",
-          "Die Wohnung hat keine Fenster.",
-          "Die Miete ist kostenlos."
+          "Nur eine Einbauküche ist vorhanden.",
+          "Die Wohnung wird ohne Möbel vermietet."
         ],
-        "why": "Möbliert means furnished."
+        "why": "Möbliert means that furniture is provided; a kitchen alone or no furniture does not mean fully furnished."
       },
       {
         "item": [
           "Im Mietangebot steht: Haustiere nach Absprache. Was musst du vor dem Einzug tun?",
           "Mit dem Vermieter über dein Haustier sprechen.",
-          "Das Haustier sofort verkaufen.",
-          "Die Wohnung ohne Rückfrage mieten."
+          "Erst nach dem Einzug nachfragen.",
+          "Nur die Hausordnung lesen, ohne nachzufragen."
         ],
-        "why": "Nach Absprache means by prior agreement."
+        "why": "Nach Absprache means that you must discuss and agree on permission with the landlord before moving in."
       },
       {
         "item": [
@@ -919,10 +919,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du willst mit einer Freundin zusammenwohnen. Jede Person braucht ein eigenes Zimmer. Was sucht ihr?",
           "Eine Wohnung mit zwei getrennten Schlafzimmern",
-          "Ein gemeinsames Einzelbett",
-          "Ein Zimmer ohne Tür"
+          "Eine Wohnung mit einem Schlafzimmer und einem gemeinsamen Wohnzimmer",
+          "Eine Einzimmerwohnung mit großer Küche"
         ],
-        "why": "Separate rooms meet both residents' privacy requirement."
+        "why": "Two separate bedrooms meet the requirement that each person has their own room."
       }
     ],
     [
@@ -957,10 +957,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du hast einen Mietvertrag unterschrieben, aber ein Wasserhahn ist kaputt. Wen informierst du zuerst?",
           "Den Vermieter oder die Hausverwaltung",
-          "Den Busfahrer",
-          "Den Verkäufer im Supermarkt"
+          "Den vorherigen Mieter",
+          "Den Hausmeister eines anderen Gebäudes"
         ],
-        "why": "A landlord or property manager can arrange a repair."
+        "why": "The landlord or property management is responsible for arranging the repair."
       },
       {
         "item": [
@@ -1310,19 +1310,19 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du sollst eine E-Mail an Frau Stein schicken, hast aber ihre Adresse nicht. Was fragst du?",
           "Könnten Sie mir bitte ihre E-Mail-Adresse geben?",
-          "Wo ist mein Mittagessen?",
-          "Wann fährt der Bus?"
+          "Könnten Sie mir bitte ihre Telefonnummer geben?",
+          "Könnten Sie mir bitte ihre Postanschrift geben?"
         ],
-        "why": "You need the recipient's email address."
+        "why": "You need her email address, not her telephone number or postal address."
       },
       {
         "item": [
           "Die Sitzung beginnt um 10 Uhr, und du bist um 9:50 Uhr im Büro. Was kannst du tun?",
           "Den Besprechungsraum vorbereiten",
-          "Die Sitzung gestern absagen",
-          "Erst um 11 Uhr kommen"
+          "Bis zum Beginn der Sitzung außerhalb des Büros warten.",
+          "Erst nach Beginn den Besprechungsraum vorbereiten."
         ],
-        "why": "There are ten minutes to prepare before the meeting."
+        "why": "You have ten minutes before the meeting and can prepare the room now."
       },
       {
         "item": [
@@ -1335,12 +1335,12 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Die Kollegin hat heute Urlaub. Eine Kundin fragt nach ihr. Welche Antwort passt?",
+          "Die Kollegin hat heute Urlaub. Eine Kundin fragt nach ihr. Welche Antwort bietet der Kundin sofort Hilfe an?",
           "Sie ist heute nicht da. Kann ich Ihnen helfen?",
-          "Sie wartet neben Ihnen.",
-          "Sie arbeitet heute im selben Raum."
+          "Sie ist heute nicht da. Bitte kommen Sie ohne Termin morgen wieder.",
+          "Sie ist heute im Urlaub. Fragen Sie bitte nächste Woche noch einmal."
         ],
-        "why": "The colleague is absent; offer help instead."
+        "why": "The preferred service-oriented reply offers immediate help; the other options send the customer away."
       },
       {
         "item": [
@@ -1433,10 +1433,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Die Tür ist geschlossen, aber nicht abgeschlossen. Was machst du mit der Türklinke, um sie zu öffnen?",
           "Du drückst sie herunter.",
-          "Du stellst sie ins Regal.",
-          "Du klebst einen Zettel daran."
+          "Du ziehst sie nach oben.",
+          "Du lässt sie unverändert."
         ],
-        "why": "A door handle is pressed down to open an unlocked door."
+        "why": "A typical door handle opens by being pressed down."
       },
       {
         "item": [
@@ -1471,10 +1471,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Der Hinweis steht auf der Rückseite des Bildes. Was musst du tun?",
           "Das Bild umdrehen",
-          "Das Bild schließen",
-          "Das Bild wegwerfen"
+          "Das Bild von vorn betrachten.",
+          "Das Bild wieder an die Wand hängen."
         ],
-        "why": "The Rückseite is the back side."
+        "why": "Rückseite means the back; turn the picture over to read the clue."
       },
       {
         "item": [
@@ -1536,10 +1536,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Das Licht ist aus. Du findest eine Taschenlampe, aber keine Batterie. Im Schrank liegen Batterien. Was machst du zuerst?",
           "Eine passende Batterie aus dem Schrank holen",
-          "Die Taschenlampe wegwerfen",
-          "Die Karte ohne Licht lesen"
+          "Zuerst im Dunkeln nach der Karte suchen.",
+          "Die Taschenlampe ohne Batterie einschalten."
         ],
-        "why": "The flashlight requires a battery before it can work."
+        "why": "First get a compatible battery so that the flashlight works."
       }
     ],
     [
@@ -1679,10 +1679,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Dein Nachbar schreibt: Bitte gib mir Bescheid, sobald du da bist. Was sollst du tun?",
           "Ihn informieren, wenn du angekommen bist.",
-          "Ihn vor deiner Abfahrt vergessen.",
-          "Ihn erst nächste Woche informieren."
+          "Ihn informieren, bevor du losfährst.",
+          "Ihn erst am nächsten Tag informieren."
         ],
-        "why": "Bescheid geben means notify; sobald indicates when."
+        "why": "Sobald du da bist means as soon as you have arrived."
       }
     ],
     [
@@ -1690,10 +1690,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Dein Freund lädt dich für Samstag ein, aber du arbeitest. Du möchtest Sonntag vorschlagen. Was schreibst du?",
           "Leider arbeite ich am Samstag. Passt dir Sonntag?",
-          "Samstag passt mir gut.",
-          "Ich komme gestern."
+          "Leider arbeite ich am Sonntag. Passt dir Samstag?",
+          "Am Samstag habe ich nach der Arbeit keine Zeit."
         ],
-        "why": "The reply declines Saturday and offers Sunday."
+        "why": "Only the correct message explains the Saturday conflict and proposes Sunday."
       },
       {
         "item": [
@@ -1833,19 +1833,19 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Das Geschäft ist wegen Inventur geschlossen. Was bedeutet das?",
           "Man kann dort im Moment nicht einkaufen.",
-          "Es ist heute länger geöffnet.",
-          "Alle Waren sind kostenlos."
+          "Man kann heute nur vorbestellte Waren abholen.",
+          "Man kann während der Inventur wie gewohnt einkaufen."
         ],
-        "why": "Geschlossen means closed."
+        "why": "Wegen Inventur geschlossen means the shop is closed for stocktaking; ordinary shopping is not possible."
       },
       {
         "item": [
           "Auf dem Schild steht: Bitte hier warten. Was sollst du tun?",
           "An diesem Ort warten",
-          "Sofort hineingehen",
-          "Das Schild abnehmen"
+          "Vor dem nächsten Schalter warten.",
+          "Sich direkt am Schalter melden."
         ],
-        "why": "The sign asks you to wait here."
+        "why": "Hier means at this specific place, not at another counter."
       },
       {
         "item": [
@@ -1860,10 +1860,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du sollst ein Formular ausfüllen. Was machst du?",
           "Die gefragten Informationen eintragen",
-          "Das Formular zerreißen",
-          "Das Formular leer abgeben"
+          "Das Formular nur unterschreiben.",
+          "Das Formular mitnehmen, ohne es auszufüllen."
         ],
-        "why": "Ausfüllen means fill in."
+        "why": "Ausfüllen means to enter the requested information, not merely sign or take the form."
       },
       {
         "item": [
@@ -1898,10 +1898,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Du hast um 9 Uhr einen Termin. Der Zug kommt um 9:15 Uhr an. Was solltest du tun?",
           "Einen früheren Zug nehmen oder Bescheid geben",
-          "Ohne Nachricht zu spät kommen",
-          "Den Termin gestern bestätigen"
+          "Erst nach dem Termin Bescheid geben.",
+          "Den Termin bestätigen und denselben Zug nehmen."
         ],
-        "why": "Avoid lateness or notify the appointment holder."
+        "why": "A train arriving at 9:15 is too late for a 9:00 appointment. Take an earlier train or notify the person in advance."
       },
       {
         "item": [
@@ -1916,10 +1916,10 @@ window.A2_GAME_ADDITIONS = {
         "item": [
           "Die Bibliothek hat heute bis 17 Uhr geöffnet. Du brauchst 20 Minuten dorthin, und es ist 16:50 Uhr. Was ist sinnvoll?",
           "Die Öffnungszeiten für den nächsten Tag prüfen",
-          "Um 17:10 Uhr noch hineingehen",
-          "Erst um 18 Uhr losgehen"
+          "Um 17:10 Uhr ankommen und auf Einlass hoffen.",
+          "Erst um 17 Uhr losgehen."
         ],
-        "why": "You would arrive after closing. Check the opening hours before planning another visit."
+        "why": "Arrival would be at 17:10, after closing, so check the next opening time."
       }
     ],
     [
