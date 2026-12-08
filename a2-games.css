@@ -168,3 +168,21 @@ body[data-game="apartment"][data-page="levels"] #app .level-card strong {
   body[data-game="apartment"][data-page="levels"] #app .level-card {min-height:220px}
   body[data-game="apartment"][data-page="levels"] #app .level-card .copy {padding:12px}
 }
+
+/* A2 game QA: consistent photo frames, readable neutral clues, and Level 4 review. */
+body[data-game] .challenge-scene:not(.neutral-scene){aspect-ratio:16/9;display:grid;place-items:center;background:var(--theme-wash,#edf5fa)}
+body[data-game] .challenge-scene:not(.neutral-scene) img{width:100%!important;height:100%!important;max-height:100%!important;min-width:0;min-height:0;object-fit:contain!important;object-position:center}
+body[data-game] .challenge-scene.neutral-scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);aspect-ratio:16/9;background:var(--theme-paper,#fff);border:1px solid var(--theme-line,#c9dce8);line-height:1.45;overflow:hidden}
+body[data-game] .neutral-art{position:relative;min-width:0;min-height:0;overflow:hidden;background:var(--theme-wash)}
+body[data-game] .neutral-art svg{display:block;width:100%;height:100%;overflow:hidden}
+body[data-game] .neutral-facts{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:clamp(12px,3vw,26px);color:var(--theme-ink);overflow-wrap:anywhere;min-width:0}
+body[data-game] .neutral-facts strong{font-size:clamp(1rem,2.4vw,1.35rem)}
+body[data-game] .neutral-facts p{margin:0;padding:8px 10px;background:var(--theme-wash);border-radius:8px;font-size:clamp(.9rem,1.8vw,1.1rem)}
+body[data-game] .writing-rubric{display:grid;gap:10px;border:1px solid var(--theme-line);border-radius:10px;padding:12px;min-width:0}
+body[data-game] .writing-rubric label{display:flex;align-items:flex-start;gap:10px;overflow-wrap:anywhere;min-height:44px}
+body[data-game] .writing-rubric input{flex:none;width:20px;height:20px;margin-top:3px;accent-color:var(--theme-accent)}
+body[data-game] .review-row{padding:14px 0;border-top:1px solid var(--theme-line);overflow-wrap:anywhere}
+body[data-game] .review-row p{white-space:pre-wrap}
+body[data-game][data-page="advanced"] .track{margin:10px 0 16px}
+body[data-game][data-page="advanced"] .extra-tokens button{white-space:normal;overflow-wrap:anywhere;min-height:44px}
+@media(max-width:600px){body[data-game] .challenge-scene.neutral-scene{grid-template-columns:1fr;aspect-ratio:auto}body[data-game] .neutral-art{height:clamp(120px,40vw,220px)}body[data-game] .neutral-facts{padding:12px}body[data-game] .neutral-facts p{padding:6px 9px}}
