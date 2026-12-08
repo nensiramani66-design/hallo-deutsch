@@ -157,6 +157,20 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Daily Life in Germany Level 2: five additional question-specific photographs.
+  if(game.id==='life'&&level===2&&index>=5&&index<10){
+    const descriptions=["Geschäft wegen Inventur geschlossen, Personal zählt Waren","Person wartet neben einem Schild Bitte hier warten","Fahrgast prüft sonntags einen Fahrplan für Werktage","Person füllt am Schalter ein Formular aus","Kundin holt ein Paket in der Postfiliale ab"];
+    const src='assets/a2/challenges/life-level2/life-level2-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
