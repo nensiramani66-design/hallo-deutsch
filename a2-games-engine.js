@@ -241,6 +241,20 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Solve the Mystery Level 3: five additional question-specific photographs.
+  if(game.id==='mystery'&&level===3&&index>=5&&index<10){
+    const descriptions=["Frau sitzt im Café; Pfeile verbinden Schule, Café und Park","Briefträger legt einen Brief in einen leeren Briefkasten","Anzeigetafel am Bahnhof zeigt den Wechsel von Gleis 4 zu Gleis 7","Koffer steht neben einer Sitzbank auf dem Bahnsteig","Mitarbeiterin am Empfang übergibt einen Schlüssel; ein Schild zeigt die Schließzeit 18 Uhr"];
+    const src='assets/a2/challenges/mystery-level3/mystery-level3-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
