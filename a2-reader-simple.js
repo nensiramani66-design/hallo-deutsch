@@ -4,7 +4,7 @@ const hasChapter=params.has("chapter");
 const chapterNumber=Math.min(12,Math.max(1,Math.trunc(Number(params.get("chapter")))||1));
 // p is the visible, one-based page number. Legacy page links remain zero-based.
 const requested=params.has("p")?Number(params.get("p"))-1:Number(params.get("page"));
-let pageNumber=Math.max(0,Number.isFinite(requested)?Math.trunc(requested):0);
+const readKey=n=>'hallo-a2-reader-page-v1-'+n;function lastPage(n){try{const p=Number(localStorage.getItem(readKey(n)));return Number.isInteger(p)&&p>=0?p:0}catch(_){return 0}}let pageNumber=Math.max(0,params.has('p')||params.has('page')?(Number.isFinite(requested)?Math.trunc(requested):0):lastPage(chapterNumber));
 const PAGE_SIZE=10;
 const chapter=hasChapter?chapters[chapterNumber]:null;
 const chapterWords=chapter?chapter.words:[];
@@ -19,10 +19,10 @@ const backLink=document.getElementById("reader-back");
 
 if(!hasChapter)for(const [number,chapter] of Object.entries(chapters)){
  const n=Number(number);
- const card=document.createElement("a");card.className="reader-chapter-choice";card.href="a2-reader.html?chapter="+n+"&p=1";
+ const card=document.createElement("a");card.className="reader-chapter-choice";card.href="a2-reader.html?chapter="+n;
  const numberBox=document.createElement("span");numberBox.className="reader-chapter-number";numberBox.textContent=String(n).padStart(2,"0");
  const label=document.createElement("strong");label.lang="de";label.translate=false;label.textContent=chapter.title;
- card.append(numberBox,label);picker.append(card);
+ const meta=document.createElement('small');meta.className='reader-chapter-meta';meta.textContent=chapter.words.length+' · '+(Math.min(lastPage(n),Math.ceil(chapter.words.length/10)-1)+1)+' / '+Math.ceil(chapter.words.length/10);card.append(numberBox,label,meta);picker.append(card);
 
 }
 function renderReader(){
@@ -37,7 +37,7 @@ function renderReader(){
  }
  if(picker.isConnected)picker.remove();readerContent.hidden=false;
  const words=chapterWords;
- pageNumber=Math.min(pageNumber,totalPages-1);
+ pageNumber=Math.min(pageNumber,totalPages-1);try{localStorage.setItem(readKey(chapterNumber),String(pageNumber))}catch(_){}const practice=document.getElementById('reader-practice');practice.href='a2-vocabulary-practice.html?chapter='+chapterNumber;
  document.title=chapter.title+" · A2 Vocabulary · Hallo Deutsch";
  document.getElementById("reader-kicker").textContent="A2 · CHAPTER "+chapterNumber+" · "+chapter.title.toLocaleUpperCase();
  document.getElementById("reader-title").textContent=chapter.title;document.getElementById("reader-title").translate=false;
@@ -81,7 +81,7 @@ function speak(text,locale){
 function updatePageLabels(){
  if(!hasChapter)return;
  const lang=document.documentElement.lang;
- const labels={en:["Page","of","Words"],de:["Seite","von","Wörter"],hi:["पृष्ठ","में से","शब्द"],gu:["પૃષ્ઠ","માંથી","શબ્દો"]}[lang]||["Page","of","Words"];
+ const controls={en:["Practise this chapter","Start at page 1"],de:["Dieses Kapitel üben","Bei Seite 1 beginnen"],hi:["इस अध्याय का अभ्यास","पृष्ठ 1 से शुरू करें"],gu:["આ પ્રકરણનો અભ્યાસ","પૃષ્ઠ 1 થી શરૂ કરો"]}[lang]||["Practise this chapter","Start at page 1"];document.getElementById("reader-practice").textContent=controls[0];document.getElementById("reader-start-over").textContent=controls[1];const labels={en:["Page","of","Words"],de:["Seite","von","Wörter"],hi:["पृष्ठ","में से","शब्द"],gu:["પૃષ્ઠ","માંથી","શબ્દો"]}[lang]||["Page","of","Words"];
  const page=labels[0]+" "+(pageNumber+1)+" / "+totalPages;
  const range=labels[2]+" "+(pageNumber*PAGE_SIZE+1)+"–"+Math.min((pageNumber+1)*PAGE_SIZE,chapterWords.length)+" / "+chapterWords.length;
  document.getElementById("reader-page-top").textContent=page;
@@ -104,6 +104,7 @@ function move(delta){
  resetScroll();
  window.requestAnimationFrame(()=>{resetScroll();window.requestAnimationFrame(()=>{resetScroll();navigating=false})});
 }
+document.getElementById('reader-start-over').addEventListener('click',()=>{if(pageNumber!==0)move(-pageNumber)});
 document.getElementById("reader-previous").addEventListener("click",()=>move(-1));
 document.getElementById("reader-next").addEventListener("click",()=>move(1));
 window.addEventListener("a2-quiz-language",updatePageLabels);
