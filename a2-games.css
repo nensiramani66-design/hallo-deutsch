@@ -186,3 +186,5 @@ body[data-game] .review-row p{white-space:pre-wrap}
 body[data-game][data-page="advanced"] .track{margin:10px 0 16px}
 body[data-game][data-page="advanced"] .extra-tokens button{white-space:normal;overflow-wrap:anywhere;min-height:44px}
 @media(max-width:600px){body[data-game] .challenge-scene.neutral-scene{grid-template-columns:1fr;aspect-ratio:auto}body[data-game] .neutral-art{height:clamp(120px,40vw,220px)}body[data-game] .neutral-facts{padding:12px}body[data-game] .neutral-facts p{padding:6px 9px}}
+
+body[data-game] .level-progress-label{font-size:.84rem;margin:4px 0!important}body[data-game] .level-progress{height:6px;border-radius:20px;overflow:hidden;background:rgba(127,127,127,.23);width:100%;margin-bottom:6px}body[data-game] .level-progress span{display:block;height:100%;background:var(--level-accent,#397ca3)}
