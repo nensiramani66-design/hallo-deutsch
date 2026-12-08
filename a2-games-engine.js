@@ -3,6 +3,7 @@ function showScene(p,index){
   if(game.id==='apartment'&&level===3&&index===7){neutralScene(p,'assets/a2/challenges/apartment-level3/apartment-level3-08.webp',[1400,788],[1020,0,380,250],'Wochenplan',['Dienstag: Arbeit bis 19:00 Uhr','Besichtigung: Dienstag, 17:00 Uhr','Besichtigung: Donnerstag, 18:00 Uhr']);return}
   if(game.id==='messages'&&level===1&&index===0){neutralScene(p,'assets/a2/challenges/messages-hd/messages-01.webp',[1983,793],[460,150,460,265],'Neue Nachricht',['Hallo, ich kann morgen leider nicht kommen. Können wir uns am Freitag treffen?']);return}
   if(game.id==='messages'&&level===1&&index===3){neutralScene(p,'assets/a2/challenges/messages-hd/messages-09.webp',[2006,784],[380,0,610,784],'Neue Nachricht',['Wir treffen uns um 18 Uhr, aber ich komme zehn Minuten später.']);return}
+  if(game.id==='mystery'&&level===3&&index===5){neutralScene(p,'assets/a2/challenges/mystery-level3/mystery-level3-06.webp',[1400,788],[0,220,1400,568],'Evas Tagesnotizen · nicht geordnet',['15:00 Uhr: Park','08:00 Uhr: Schule','12:00 Uhr: Café']);return}
   if(game.id==='mystery'&&level===3&&index===9){neutralScene(p,'assets/a2/challenges/mystery-level3/mystery-level3-10.webp',[1400,788],[980,0,420,788],'Am Empfang',['Aktuelle Uhrzeit: 17:45 Uhr','Empfang schließt: 18:00 Uhr','Der Schlüssel liegt beim Empfang.']);return}
 
   // A2 Find a Home, Level 1: the additional questions also have individual
