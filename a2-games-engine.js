@@ -137,6 +137,26 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Daily Life in Germany Level 3: five additional question-specific photographs.
+  if(game.id==='life'&&level===3&&index>=5&&index<10){
+    const descriptions=[
+  "Bürgerbüro mit Öffnungszeiten 8–12 Uhr und 15–18 Uhr sowie Uhrzeit 14:00",
+  "Zwei Einzelfahrkarten zu je 3,20 Euro",
+  "Reisende am Bahnhof mit Termin um 9 Uhr und Zugankunft um 9:15 Uhr",
+  "Speisekarte mit Gemüsesuppe ohne Fleischbrühe, Rindersteak und Hähnchen",
+  "Bibliothek schließt um 17 Uhr; Smartphone zeigt 16:50 Uhr und 20 Minuten Fahrtzeit"
+];
+    const src='assets/a2/challenges/life-level3/life-level3-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    [img.width,img.height]=[[1400,788],[1400,788],[557,506],[535,506],[549,506]][index-5];
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
