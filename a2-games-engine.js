@@ -97,6 +97,26 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Everyday Messages Level 3: five additional question-specific photographs.
+  if(game.id==='messages'&&level===3&&index>=5&&index<10){
+    const descriptions=[
+  "Arbeitsplan für Samstag und Treffen am Sonntag",
+  "Schülerin liest eine Nachricht mit Antwortfrist bis 18 Uhr",
+  "Frau bemerkt eine versehentlich falsch versandte Nachricht",
+  "Kundin bespricht die voraussichtliche Lieferwoche mit einem Zusteller",
+  "Zwei Lernpartner bedanken sich beim Kaffee"
+];
+    const src='assets/a2/challenges/messages-level3/messages-level3-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
