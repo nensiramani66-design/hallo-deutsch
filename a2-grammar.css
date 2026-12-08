@@ -57,3 +57,5 @@ html:is(:lang(hi),:lang(gu)) .eyebrow{letter-spacing:0}
 
 /* A2 only: readable narrow-screen exercises. */
 .panel,.option{min-width:0;overflow-wrap:anywhere}.option,.btn{touch-action:manipulation;min-height:44px;white-space:normal}.actions{flex-wrap:wrap}@media(max-width:400px){.actions>*{max-width:100%;min-width:0}.option{font-size:.95rem}}
+
+.grammar-illustration{width:96px;max-width:100%;justify-self:end}.grammar-illustration svg{display:block;width:100%;height:auto}.chapter:nth-child(4n+2) .grammar-illustration{filter:hue-rotate(35deg)}.chapter:nth-child(4n+3) .grammar-illustration{filter:hue-rotate(100deg)}.chapter:nth-child(4n+4) .grammar-illustration{filter:hue-rotate(165deg)}#mistake-revision .review{margin-top:12px}#mistake-revision .option{min-height:44px}
