@@ -213,6 +213,20 @@
     frame.append(img);img.src=src;
     return;
   }
+  // Solve the Mystery Level 1: five additional question-specific photographs.
+  if(game.id==='mystery'&&level===1&&index>=5&&index<10){
+    const descriptions=["Gelber Brief neben einem Laptop","Hausmeister in einer blauen Jacke","Handy auf einem Tisch im Café","Frau nimmt die kleinere von zwei Taschen","Zettel mit der Aufschrift Raum 12 vor einer Zimmertür"];
+    const src='assets/a2/challenges/mystery-level1/mystery-level1-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
