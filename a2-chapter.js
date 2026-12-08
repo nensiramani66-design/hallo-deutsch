@@ -68,7 +68,7 @@ function renderQuestion(){
 }
 function choose(item){
  if(state.answers[index])return;
- state.answers[index]={selected:item.german,selectedId:item.id,correct:item.id===words[index].id};save();renderQuestion();
+ state.answers[index]={selected:item.german,selectedId:item.id,correct:item.id===words[index].id};window.A2QuizState.recordMistake(chapterNumber,words[index].id,state.answers[index].correct);save();renderQuestion();
 }
 nextButton.addEventListener("click",()=>{if(index===words.length-1&&state.answers[index]){location.href="a2-quiz-numbers.html?chapter="+chapterNumber;return}if(index<words.length-1&&state.answers[index]){index++;params.set("word",String(index));try{history.replaceState(null,"",location.pathname+"?"+params.toString())}catch(_){}renderQuestion()}});
 previousButton.addEventListener("click",()=>{if(index>0){index--;params.set("word",String(index));try{history.replaceState(null,"",location.pathname+"?"+params.toString())}catch(_){}renderQuestion()}});

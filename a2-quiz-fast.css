@@ -20,3 +20,5 @@ body.a2-fast-quiz .score-ring-wrap,body.a2-fast-quiz .score-ring{max-width:100%}
 @media(hover:none),(prefers-reduced-motion:reduce){body.a2-fast-quiz .chapter-ready,body.a2-fast-quiz .answer-option,body.a2-fast-quiz .progress-track>span{transition:none}body.a2-fast-quiz .chapter-ready:hover,body.a2-fast-quiz .answer-option:hover{transform:none}}
 
 .a2-fast-quiz .quiz-more-practice{display:block;color:white;text-align:center;padding:12px;min-height:44px}.a2-fast-quiz .quiz-more-practice:focus-visible{outline:2px solid white}
+
+.chapter-progress{display:block;color:#2d637e;font-size:.8rem;margin-top:3px}.short-grid button,.short-button{min-height:44px;overflow-wrap:anywhere}.short-right,.short-wrong{padding:10px;border-radius:8px;margin:8px 0}.short-right p,.short-wrong p{margin:4px 0}
