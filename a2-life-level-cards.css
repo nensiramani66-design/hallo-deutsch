@@ -1,0 +1,64 @@
+/* Daily Life in Germany: burgundy/copper menu, fixed photographic cards. */
+body[data-game="life"][data-page="levels"]{
+  --menu-bg:#351e2b;
+  --menu-glow:#a36a62;
+  --menu-deep:#603744;
+  --theme-ink:#492c38;
+  --theme-accent:#945b62;
+  --theme-deep:#5e3442;
+  --theme-paper:#fff7f2;
+  --theme-bg:#e7c7bd;
+  --theme-wash:#f5e1dc;
+  --theme-line:#cfa49d;
+}
+/* Four level cards follow the Game 1 and Game 2 layout. */
+body[data-game="life"][data-page="levels"] #app .level-card {
+  background-color:#351e2b;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+  border-top-width:5px;
+  min-height:235px;
+  isolation:isolate;
+}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="1"] {
+  background-image:linear-gradient(100deg,rgba(12,33,53,.86),rgba(12,33,53,.32)),url("assets/a2/levels/life-level-1.webp");
+}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="2"] {
+  background-image:linear-gradient(100deg,rgba(15,43,29,.86),rgba(15,43,29,.32)),url("assets/a2/levels/life-level-2.webp");
+}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="3"] {
+  background-image:linear-gradient(100deg,rgba(42,27,17,.83),rgba(42,27,17,.33)),url("assets/a2/levels/life-level-3.webp");
+}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="4"] {
+  background-image:linear-gradient(100deg,rgba(34,24,50,.84),rgba(34,24,50,.34)),url("assets/a2/levels/life-level-4.webp");
+}
+body[data-game="life"][data-page="levels"] #app .level-card .copy {
+  justify-content:flex-start;
+  position:relative;
+  z-index:1;
+}
+body[data-game="life"][data-page="levels"] #app .level-card :is(.tag,h2,p,strong) {
+  color:#fff !important;
+  text-shadow:0 1px 5px rgba(0,0,0,.8);
+}
+body[data-game="life"][data-page="levels"] #app .level-card strong {
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+@media(max-width:520px) {
+  body[data-game="life"][data-page="levels"] #app .level-card {min-height:220px}
+  body[data-game="life"][data-page="levels"] #app .level-card .copy {padding:12px}
+}
+/* Keep the meaningful part of each wide photograph visible on narrow cards. */
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="1"] {background-position:53% center}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="2"] {background-position:58% center}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="3"] {background-position:52% center}
+body[data-game="life"][data-page="levels"] #app .level-card[data-level="4"] {background-position:70% center}
+@media(max-width:360px){body[data-game="life"][data-page="levels"] #app .level-card .copy{padding:10px}}
+
+/* On very narrow screens preserve the two-column layout and allow long translations to wrap. */
+body[data-game="life"][data-page="levels"] #app .level-card {overflow:hidden}
+body[data-game="life"][data-page="levels"] #app .level-card .copy {overflow-wrap:anywhere}
+body[data-game="life"][data-page="levels"] #app .level-card :is(.tag,h2,p,strong) {text-shadow:0 1px 5px #000,0 1px 12px #0009}
+@media(max-width:300px){body[data-game="life"][data-page="levels"] #app nav.level-grid{grid-template-columns:1fr}}
