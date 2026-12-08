@@ -199,6 +199,20 @@
     frame.append(img);img.src=src;
     return;
   }
+  // German at Work Level 3: question-specific photographs for Q6–Q10.
+  if(game.id==='work'&&level===3&&index>=5&&index<10){
+    const descriptions=["Mitarbeiter fragt eine Kollegin nach Kontaktdaten","Mitarbeiter bereitet Unterlagen für eine Besprechung vor; die Uhr zeigt etwa 9:50 Uhr","Zwei Mitarbeiter prüfen gemeinsam ein Dokument","Mitarbeiterin am Empfang spricht mit einer Kundin","Mitarbeiter sortiert Briefe vor Mittag; ein Bericht liegt daneben"];
+    const src='assets/a2/challenges/work-level3/work-level3-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
