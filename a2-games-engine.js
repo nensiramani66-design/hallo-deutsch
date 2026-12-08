@@ -185,15 +185,15 @@
     frame.append(img);img.src=src;
     return;
   }
-  // German at Work Level 2: question-specific photographs for Q6–Q10.
-  if(game.id==='work'&&level===2&&index>=5&&index<10){
-    const descriptions=["Kollegen sehen eine abgesagte Besprechung im Kalender","Mitarbeiterin prüft die Berichtsfrist am Mittwoch","Mitarbeiterin telefoniert mit einem Kunden","Kollegin bearbeitet Unterlagen am Arbeitsplatz einer erkrankten Person","Mitarbeiter liest den Hinweis auf den ausnahmsweisen Arbeitsbeginn um 9 Uhr"];
-    const src='assets/a2/challenges/work-level2/work-level2-'+String(index+1).padStart(2,'0')+'.webp';
-    const frame=el('figure','',p,'challenge-scene');
+  // German at Work Level 2: ten individually mapped, consistent 16:9 frames.
+  if(game.id==='work'&&level===2&&index>=0&&index<10){
+    const files=['work-hd/work-03.webp','work-level2/work-level2-02-neutral.svg','work-hd/work-06.webp','work-hd/work-09.webp','work-hd/work-14.webp','work-level2/work-level2-06.webp','work-level2/work-level2-07.webp','work-level2/work-level2-08.webp','work-level2/work-level2-09.webp','work-level2/work-level2-10.webp'];
+    const descriptions=["Mitarbeiterin steht neben einem defekten Drucker und einem Techniker","Mitarbeiterin bearbeitet eine E-Mail mit Dateianhang am Laptop","Chefin zeigt ihren Kollegen einen Besprechungskalender","Zwei Kollegen tragen gemeinsam eine Kiste","Mitarbeiterin bedankt sich bei einer Kollegin","Kollegen sehen eine abgesagte Besprechung im Kalender","Mitarbeiterin prüft die Berichtsfrist am Mittwoch","Mitarbeiterin telefoniert am Schreibtisch","Kollegin bearbeitet Unterlagen neben dem leeren Arbeitsplatz einer erkrankten Person","Mitarbeiter liest einen Hinweis zum Arbeitsbeginn um 9 Uhr"];
+    const src='assets/a2/challenges/'+files[index];
+    const frame=el('figure','',p,'challenge-scene work-level2-scene');
     const img=document.createElement('img');
-    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.alt=descriptions[index];img.lang='de';img.decoding='async';img.loading='eager';
     img.width=1400;img.height=788;
-    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
     img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
     img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
     frame.append(img);img.src=src;

@@ -76,3 +76,13 @@ body[data-game="work"][data-page="levels"] #app .level-card strong{
 @media(prefers-reduced-motion:reduce){
   body[data-game="work"][data-page="levels"] #app .level-card{transition:none}
 }
+
+/* Level 2 only: preserve every photograph, with no crop or stretching. */
+body[data-game="work"][data-page="play"] .work-level2-scene{
+  width:100%;max-width:100%;aspect-ratio:16 / 9;
+  background:#242b33;overflow:hidden;
+}
+body[data-game="work"][data-page="play"] .work-level2-scene img{
+  display:block;width:100%;height:100%;max-width:100%;max-height:none;
+  object-fit:contain;object-position:center;filter:none;
+}
