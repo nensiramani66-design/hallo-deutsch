@@ -171,6 +171,20 @@
     frame.append(img);img.src=src;
     return;
   }
+  // German at Work Level 1: question-specific photographs for Q6–Q10.
+  if(game.id==='work'&&level===1&&index>=5&&index<10){
+    const descriptions=["Mitarbeiterin begrüßt morgens ihre Kollegen im Büro","Mitarbeiterin benutzt einen Kopierer","Mitarbeiterin speichert eine Datei am Computer","Mittagspause im Büro um 12 Uhr","Mitarbeiterin überreicht einer Kundin die Rechnung"];
+    const src='assets/a2/challenges/work-level1/work-level1-'+String(index+1).padStart(2,'0')+'.webp';
+    const frame=el('figure','',p,'challenge-scene');
+    const img=document.createElement('img');
+    img.alt=descriptions[index-5];img.lang='de';img.decoding='async';img.loading='eager';
+    img.width=1400;img.height=788;
+    img.style.cssText='display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none';
+    img.onload=()=>{if(frame.isConnected)document.body.style.setProperty('--scene-image','url("'+src+'")')};
+    img.onerror=()=>{if(frame.isConnected){frame.remove();document.body.style.removeProperty('--scene-image')}};
+    frame.append(img);img.src=src;
+    return;
+  }
   if(index>=indices.length)return;
   const originalIndex=indices[index];
  const frame=el('figure','',p,'challenge-scene');
