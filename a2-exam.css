@@ -98,3 +98,5 @@ html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice:focus-visib
   .a2-exam-page .reading-pilot .reading-pilot-questions{padding-inline:8px}
   .a2-exam-page .reading-pilot.is-pinned .reading-pilot-hint{margin-inline:-8px;padding-inline:8px}
 }
+
+.a2-exam-page .a2-writing-prompt{background:#fffaf0;border:1px solid #d5c9ab;border-radius:12px;padding:12px;margin:0 0 12px;line-height:1.5}.a2-exam-page .a2-writing-prompt.writing-prompt-sticky{position:sticky;top:8px;z-index:2;box-shadow:0 4px 12px #17354812}.a2-exam-page .a2-writing-prompt h3{margin-top:0}.a2-exam-page .a2-speaking-partner{border:1px solid #ccd8cd;border-radius:12px;margin-top:12px;padding:12px}.a2-exam-page .a2-speaking-partner summary{font-weight:700;cursor:pointer}.a2-exam-page .a2-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.a2-exam-page .a2-result-tile{background:#f5f8fa;border:1px solid #c9d8e2;border-radius:12px;padding:12px;overflow-wrap:anywhere}.a2-exam-page .a2-result-tile strong{font-size:1.5rem}@media(max-width:360px){.a2-exam-page .a2-result-grid{grid-template-columns:1fr}}

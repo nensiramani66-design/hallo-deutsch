@@ -9,7 +9,7 @@ function recordReview(id,correct){const m=reviewMap(),prior=m[id]?.step||0,step=
 function dueWords(){const m=reviewMap();return words.filter(w=>m[w.id]&&m[w.id].due<=Date.now())}
 function headword(s){const reflexive=/^([^()]+?)\s*\(sich\)/i.exec(s);return (reflexive?'sich '+reflexive[1]:s.split(/[,(]/)[0]).trim()}
 const typedNorm=s=>String(s).normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('de');
-function matches(q,a,dir){if(a===undefined||a===null)return false;if(dir!=='typed')return matches(q,a,state.direction);const equivalents=words.filter(w=>normalize(w.english)===normalize(q.prompt));return equivalents.some(w=>[w.german,headword(w.german)].some(v=>typedNorm(v)===typedNorm(a)))}
+function matches(q,a,dir){if(a===undefined||a===null)return false;if(dir!=='typed')return a===q.answer;const equivalents=words.filter(w=>normalize(w.english)===normalize(q.prompt));return equivalents.some(w=>[w.german,headword(w.german)].some(v=>typedNorm(v)===typedNorm(a)))}
 function answer(q,x){state.answers[state.index]=x;const ok=matches(q,x,state.direction);window.A2QuizState.recordMistake(chapter,q.id,ok);recordReview(q.id,ok);save();draw()}
 const t=i=>labels[lang][i],el=(tag,txt,parent,cls)=>{const a=document.createElement(tag);if(txt!==null)a.textContent=txt;if(cls)a.className=cls;parent.append(a);return a},btn=(txt,parent,fn)=>{const b=el('button',txt,parent,'short-button');b.type='button';b.onclick=fn;return b},shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a},normalize=s=>s.trim().toLocaleLowerCase();
 function save(){try{if(state)localStorage.setItem(key,JSON.stringify(state));else localStorage.removeItem(key)}catch(_){}}
