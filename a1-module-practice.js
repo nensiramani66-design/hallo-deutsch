@@ -68,6 +68,7 @@
   heroButton.addEventListener('click', begin);
   const content = $('#exam-content');
   let readingQuestions = [];
+  const readingPanels=[];
   if (key === 'lesen') renderLesen(content);
   if (key === 'schreiben') renderSchreiben(content);
   if (key === 'sprechen') {
@@ -103,6 +104,7 @@
     const clock = one('span',{class:'session-timer',id:'clock',role:'timer','aria-live':'off','aria-label':'Time remaining'},'');
     bar.append(copy,clock);
     content.prepend(bar);
+    if(key==='lesen') readingPanels.forEach(p=>p.sync());
     deadline=Date.now()+timeRemaining*1000;
     updateClock();
     ticker = setInterval(() => {timeRemaining=Math.max(0,Math.ceil((deadline-Date.now())/1000)); updateClock(); if(timeRemaining===0){stopClock(); if(key==='lesen'){submitLesen(true);}else {const msg=one('p',{class:'notice'},'Practice time is over. You may still review your work.'); content.prepend(msg);}}},1000);
@@ -151,10 +153,71 @@
     data.sites.forEach(([need,aName,aDesc,bName,bDesc,correct])=>{number++;readingQuestions.push(addQuestion(second,number,need,[[aName,aDesc],[bName,bDesc]],`a · ${aName}: ${aDesc}\nb · ${bName}: ${bDesc}`,correct,'sites'));});
     const third=section(3,'Teil 3 · Hinweise und Schilder','Lesen Sie jeden Hinweis. Entscheiden Sie: Richtig oder Falsch.');
     data.signs.forEach(([where,notice,claim,correct])=>{number++;appendSource(third,notice,where);readingQuestions.push(addQuestion(third,number,claim,['Richtig','Falsch'],`${where}\n${notice}`,correct?0:1));});
+    [first,second,third].forEach((card,i)=>setupReadingPanel(card,readingQuestions.slice(i*5,i*5+5)));
     const actions=$('#bottom-actions');const progress=one('span',{class:'progress',id:'answer-progress'},'0 of 15 answered');
     const button=one('button',{class:'primary',id:'finish-reading'},'Finish exam · Show my result →');button.addEventListener('click',()=>submitLesen(false));
     actions.append(progress,button);
   }
+
+  // A1 has multiple reading sources per part. Keep the relevant complete
+  // source above the scroll region and retain the original layout as fallback.
+  function setupReadingPanel(card,records){
+    const original=[...card.children].filter(n=>n.classList.contains('text-source')||n.classList.contains('question'));
+    const layout=one('div',{class:'a1-reading-scroll'});
+    const fixed=one('div',{class:'a1-reading-passage'});
+    const heading=one('strong',{class:'a1-reading-heading'});
+    fixed.append(heading);
+    const sources=records.map(record=>{
+      const source=one('div',{class:'a1-reading-source',lang:'de'});
+      if(record.renderMode==='sites'){
+        record.choices.forEach(([name,description],i)=>{const offer=one('div',{class:'a1-reading-offer'});offer.append(one('strong',{},(i===0?'A · ':'B · ')+name),one('p',{},description));source.append(offer)});
+      }else{
+        const split=record.context.indexOf('\n');
+        source.append(one('strong',{},record.context.slice(0,split)),one('p',{},record.context.slice(split+1)));
+      }
+      source.hidden=true;fixed.append(source);return source;
+    });
+    const questions=one('div',{class:'a1-reading-questions',role:'region','aria-label':'Scroll the questions below',tabindex:'0'});
+    const hint=one('p',{class:'a1-reading-hint'},'Scroll the questions below');
+    questions.append(hint,...original);layout.append(fixed,questions);card.append(layout);
+    const items=[...questions.querySelectorAll('.question')];
+    let active=0,frame=0,lastWidth=0,lastHeight=0;
+    function show(i){
+      if(i<0||i>=sources.length)return;
+      active=i;heading.textContent='Reading passage · Question '+records[i].number;
+      sources.forEach((source,j)=>source.hidden=j!==i);
+      layout.dataset.activeQuestion=String(records[i].number);
+    }
+    function onScroll(){
+      if(!layout.classList.contains('is-pinned'))return;
+      const top=questions.getBoundingClientRect().top+hint.getBoundingClientRect().height+12;
+      let i=0;items.forEach((item,j)=>{if(item.getBoundingClientRect().top<=top)i=j});
+      if(i!==active)show(i);
+    }
+    function sync(){
+      if(content.hidden||!layout.isConnected||submitted)return;
+      const vw=window.innerWidth,vh=Math.floor(window.visualViewport?.height||window.innerHeight);
+      if(vw===lastWidth&&vh===lastHeight)return;
+      lastWidth=vw;lastHeight=vh;
+      layout.classList.add('is-pinned');fixed.style.minHeight='0px';
+      let max=0;
+      sources.forEach((_,i)=>{const prior=active;show(i);max=Math.max(max,Math.ceil(fixed.getBoundingClientRect().height));active=prior});
+      show(active);
+      const wide=window.matchMedia('(min-width:900px)').matches;
+      const room=wide?vh-32:vh-max-40;
+      const fits=room>=148&&(!wide||max<=vh-32);
+      layout.classList.toggle('is-pinned',fits);
+      if(fits){fixed.style.minHeight=max+'px';layout.style.setProperty('--reading-question-height',Math.max(148,room)+'px');questions.tabIndex=0;}
+      else {fixed.style.minHeight='';questions.tabIndex=-1;}
+      // Preserve the currently associated passage when the viewport changes.
+      if(fits&&active>0){questions.scrollTop+=items[active].getBoundingClientRect().top-questions.getBoundingClientRect().top-hint.getBoundingClientRect().height-4;}
+    }
+    questions.addEventListener('scroll',()=>{if(frame)return;frame=requestAnimationFrame(()=>{frame=0;onScroll()})},{passive:true});
+    questions.addEventListener('focusin',event=>{if(!layout.classList.contains('is-pinned'))return;const item=event.target.closest('.question');const i=items.indexOf(item);if(i>=0&&i!==active){questions.scrollTop+=item.getBoundingClientRect().top-questions.getBoundingClientRect().top-hint.getBoundingClientRect().height-4;show(i)}});
+    window.addEventListener('resize',sync);window.visualViewport?.addEventListener('resize',sync);
+    readingPanels.push({sync});show(0);
+  }
+
   function updateProgress(){const count=Object.keys(examAnswers).length;const progress=$('#answer-progress');if(progress)progress.textContent=`${count} of 15 answered`;const subtitle=$('#session-subtitle');if(subtitle)subtitle.textContent=`${count} of 15 answers selected`;}
   function submitLesen(timedOut){
     if(submitted)return;

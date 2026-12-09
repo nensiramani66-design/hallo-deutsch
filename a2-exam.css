@@ -50,7 +50,7 @@ html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice :is(.choice
 html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice .choice-top{align-items:center;flex-wrap:wrap}
 html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice:focus-visible{outline:3px solid #fff;outline-offset:-5px;box-shadow:0 0 0 3px var(--module-dark,#184537)}
 
-/* Full-passage reading pilot: only markup generated for Lesen set 1, part 1.
+/* Full-passage reading layout: standalone A2 Lesen, all sets and parts.
    The text is never a scroll container, and falls back to normal flow if it
    cannot fit alongside a usable question viewport. */
 .a2-exam-page .reading-pilot{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0;scroll-margin-top:8px;align-items:start}
@@ -67,7 +67,7 @@ html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice:focus-visib
 @media(min-width:900px){.a2-exam-page .reading-pilot.is-pinned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.a2-exam-page .reading-pilot.is-pinned .reading-card{font-size:1.05rem;line-height:1.65}}
 @media(max-width:480px){.a2-exam-page .part-card:has(.reading-pilot){padding:12px}.a2-exam-page .reading-pilot-passage{padding:10px}.a2-exam-page .reading-pilot.is-pinned .reading-pilot-questions{padding-inline:8px}.a2-exam-page .reading-pilot-toolbar{gap:4px}.a2-exam-page .reading-pilot-questions .question{padding:12px 0}}
 
-/* Lesen preparation 1, part 1: clearly mark the entire question scroll area.
+/* Lesen: clearly mark the entire question scroll area.
    Keep the reading passage and scroll dimensions unchanged. */
 .a2-exam-page .reading-pilot .reading-pilot-questions{
   border:2px solid #397754;

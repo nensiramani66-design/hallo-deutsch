@@ -1,0 +1,18 @@
+/* Reading layout only. Original question markup, choices and scoring are retained. */
+.a1-reading-scroll{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start;min-width:0}
+.a1-reading-passage,.a1-reading-hint{display:none}
+.a1-reading-scroll.is-pinned .a1-reading-passage{display:block;min-width:0;padding:12px;border:1px solid #d5c9ab;border-radius:12px;background:#fffdf6;color:#244d35;overflow:visible}
+.a1-reading-heading{display:block;font-size:.88rem;margin-bottom:8px;color:#28533b}
+.a1-reading-source{font-family:Georgia,serif;font-size:clamp(.875rem,3.8vw,1.05rem);line-height:1.5;overflow-wrap:break-word;white-space:pre-wrap}
+.a1-reading-source p{margin:4px 0 0}.a1-reading-offer+.a1-reading-offer{border-top:1px solid #d5c9ab;padding-top:8px;margin-top:8px}
+.a1-reading-scroll [hidden]{display:none!important}
+.a1-reading-questions{min-width:0;min-height:0}
+.a1-reading-scroll.is-pinned .a1-reading-questions{height:var(--reading-question-height,220px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#397754 #e9f4e9;border:2px solid #397754;border-radius:14px;background:#e9f4e9;box-shadow:0 0 0 3px #39775420;padding:0 12px 8px;scroll-snap-type:y proximity;scroll-padding-top:42px}
+.a1-reading-scroll.is-pinned .a1-reading-hint{display:block;position:sticky;top:0;z-index:1;margin:0 -12px;padding:9px 12px;background:#28533b;color:#fff;font-size:.78rem;font-weight:650;line-height:1.5}
+.a1-reading-scroll.is-pinned .a1-reading-questions>.text-source{display:none}
+.a1-reading-scroll.is-pinned .a1-reading-questions>.question{min-height:calc(var(--reading-question-height,220px) - 48px);scroll-snap-align:start}
+.a1-reading-scroll.is-pinned .a1-reading-questions .option{background:#fff;border-color:#a9c5ae}
+.a1-reading-scroll.is-pinned .a1-reading-questions .option:has(input:checked){background:#d5ead9;border-color:#397754}
+.a1-reading-scroll.is-pinned .a1-reading-questions:focus-visible{outline:2px solid #397754;outline-offset:2px}
+@media(min-width:900px){.a1-reading-scroll.is-pinned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.a1-reading-scroll.is-pinned .a1-reading-source{font-size:1.05rem;line-height:1.65}}
+@media(max-width:480px){.part-card:has(.a1-reading-scroll){padding:12px}.a1-reading-scroll.is-pinned .a1-reading-passage{padding:10px}.a1-reading-scroll.is-pinned .a1-reading-questions{padding-inline:8px}.a1-reading-scroll.is-pinned .a1-reading-hint{margin-inline:-8px;padding-inline:8px}.a1-reading-scroll.is-pinned .question{padding:12px 0}}

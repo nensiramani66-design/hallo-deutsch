@@ -90,8 +90,8 @@ function question(q,p,key,s,num,matching=false){const field=el('div',null,p,'que
 function progress(s){let count=s.parts?s.parts.reduce((n,p)=>n+p.questions.length,0):s.kind==='writing'?s.items.length:3;return {count,answered:s.kind==='speaking'?Object.values(s.completed).filter(Boolean).length:Object.values(s.answers).filter(v=>typeof v==='number'||String(v).trim()).length}}
 function updateProgress(){saveSession();const s=current(),p=progress(s),a=document.getElementById('answer-progress');if(a)a.textContent=p.answered+' / '+p.count+' '+t(s.kind==='speaking'?'completed':'answered');const bar=document.getElementById('progress-fill');if(bar)bar.style.width=(p.answered/p.count*100)+'%'}
 
-/* Pilot: A2 Lesen, preparation 1, part 1 only. No exam data or scoring changes. */
-function isReadingPilot(s){return !!session&&!session.mock&&session.index===0&&s.kind==='read'&&s.part===0}
+/* Standalone A2 Lesen: all ten sets, all four parts. No exam data or scoring changes. */
+function isReadingPilot(s){return !!session&&!session.mock&&s.kind==='read'&&!!s.parts?.[s.part]?.text}
 let readingPilotCleanup=null;
 const readingPilotLabels={en:['Reading passage','Scroll the questions below'],de:['Lesetext','Scrolle durch die Fragen'],hi:['पठन पाठ','नीचे प्रश्न स्क्रॉल करें'],gu:['વાંચનનો ફકરો','નીચે પ્રશ્નો સ્ક્રોલ કરો']};
 function readingPilot(panel,part){
