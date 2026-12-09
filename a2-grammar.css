@@ -58,12 +58,12 @@ html:is(:lang(hi),:lang(gu)) .eyebrow{letter-spacing:0}
 /* A2 only: readable narrow-screen exercises. */
 .panel,.option{min-width:0;overflow-wrap:anywhere}.option,.btn{touch-action:manipulation;min-height:44px;white-space:normal}.actions{flex-wrap:wrap}@media(max-width:400px){.actions>*{max-width:100%;min-width:0}.option{font-size:.95rem}}
 
-.grammar-illustration{width:96px;max-width:100%;justify-self:end}.grammar-illustration svg{display:block;width:100%;height:auto}.chapter:nth-child(4n+2) .grammar-illustration{filter:hue-rotate(35deg)}.chapter:nth-child(4n+3) .grammar-illustration{filter:hue-rotate(100deg)}.chapter:nth-child(4n+4) .grammar-illustration{filter:hue-rotate(165deg)}#mistake-revision .review{margin-top:12px}#mistake-revision .option{min-height:44px}
+.grammar-illustration{width:96px;max-width:100%;justify-self:end}.grammar-illustration svg{display:block;width:100%;height:auto}#mistake-revision .review{margin-top:12px}#mistake-revision .option{min-height:44px}
 
 /* A2 grammar learning journey */
 :root{--ink:#193548;--muted:#415b6c;--green:#204d70;--bg:#f4f8fc}
 body{background:radial-gradient(ellipse at 80% 0%,#dcebf7 0,transparent 35rem),#f4f8fc}
-.dashboard-hero{background:linear-gradient(130deg,#dcecfb,#f4fbfc 62%,#dbeee9);border-radius:24px;padding:clamp(20px,4vw,36px);box-shadow:0 12px 30px #254b6810}
+.dashboard-hero{background:linear-gradient(130deg,#dcecfb,#f4f9ff 62%,#dbe8f5);border-radius:24px;padding:clamp(20px,4vw,36px);box-shadow:0 12px 30px #254b6810}
 .grammar-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:640px;margin:6px 0}
 .grammar-stats>div{background:#ffffffa8;border:1px solid #fff;border-radius:13px;padding:10px;display:grid;gap:2px;align-content:start}
 .grammar-stats strong{font-size:clamp(1.15rem,3vw,1.7rem);line-height:1.2;color:#204d70}.grammar-stats span{font-size:.77rem;line-height:1.35;color:#415b6c}
@@ -92,3 +92,11 @@ body{background:radial-gradient(ellipse at 80% 0%,#dcebf7 0,transparent 35rem),#
 @media(max-width:720px){.chapter-dashboard .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.chapter-dashboard .chapter,.chapter-dashboard .chapter:hover{padding:12px;min-height:280px;border-radius:16px;gap:8px}.chapter-dashboard .chapter h3{font-size:.98rem}.chapter-dashboard .chapter .grammar-illustration{width:90px}.mission-description{font-size:.82rem}.chapter-dashboard .chapter .foot{font-size:.8rem}.chapter-dashboard .chapter .num{width:34px;height:34px}.chapter-dashboard .chapter-top .sub{font-size:.72rem}}
 @media(max-width:359px){.chapter-dashboard .grid{grid-template-columns:minmax(0,1fr)}.chapter-dashboard .chapter,.chapter-dashboard .chapter:hover{min-height:0}.grammar-stats{gap:4px}.grammar-stats>div{padding:7px}.mission-nav a{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){.chapter-dashboard .chapter:hover,.chapter-dashboard .chapter:active{transform:none}}
+
+/* Monochrome ocean-blue progression: 16 strictly darkening card shades. */
+.chapter-dashboard .chapter,.chapter-dashboard .chapter:hover,.mission-hero{background:linear-gradient(var(--angle),hsl(207 48% var(--l)),hsl(207 48% var(--end)));border-color:var(--card-border);color:var(--card-ink)}
+.chapter-dashboard .chapter h3,.chapter-dashboard .chapter-top .sub,.chapter-dashboard .chapter-copy .sub,.chapter-dashboard .mission-description,.chapter-dashboard .mission-name,.chapter-dashboard .chapter-status,.chapter-dashboard .grammar-illustration{color:var(--card-ink)}
+.chapter-dashboard .chapter .num,.chapter-dashboard .chapter .foot{background:var(--card-button);color:var(--card-button-ink)}
+.chapter-dashboard .chapter .num{background:#eaf5ff;color:#173e59}
+.chapter-dashboard .grammar-illustration svg>circle,.mission-hero .grammar-illustration svg>circle{fill:var(--card-art-bg);opacity:.2}
+.mission-hero .eyebrow,.mission-hero h1,.mission-hero p,.mission-hero .lesson-mission strong,.mission-hero .grammar-illustration{color:var(--card-ink)}
