@@ -48,7 +48,7 @@ window.A2_GAME_DATA = [
         "Nur ein Wohnraum"
       ],
       [
-        "Du möchtest deine eigenen Möbel mitbringen.",
+        "Du möchtest alle eigenen Möbel mitbringen und keine vorhandenen Möbel übernehmen.",
         "Unmöbliert",
         "Teilmöbliert, Sofa und Bett bleiben",
         "Voll möbliert, Möbel bleiben"
@@ -852,7 +852,7 @@ window.A2_GAME_ADDITIONS = {
       },
       {
         "item": [
-          "Du suchst eine Wohnung für dich allein. Welches Angebot reicht aus?",
+          "Du suchst eine kleine Wohnung zum Wohnen und Kochen für dich allein. Welches Angebot reicht aus?",
           "Ein kleines Einzimmerapartment",
           "Ein Büro ohne Küche",
           "Ein Parkplatz"
