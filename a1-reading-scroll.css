@@ -7,10 +7,10 @@
 .a1-reading-source p{margin:4px 0 0}.a1-reading-offer+.a1-reading-offer{border-top:1px solid #d5c9ab;padding-top:8px;margin-top:8px}
 .a1-reading-scroll [hidden]{display:none!important}
 .a1-reading-questions{min-width:0;min-height:0}
-.a1-reading-scroll.is-pinned .a1-reading-questions{height:var(--reading-question-height,220px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#397754 #e9f4e9;border:2px solid #397754;border-radius:14px;background:#e9f4e9;box-shadow:0 0 0 3px #39775420;padding:0 12px 8px;scroll-snap-type:y proximity;scroll-padding-top:42px}
+.a1-reading-scroll.is-pinned .a1-reading-questions{max-height:var(--reading-question-height,220px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#397754 #e9f4e9;border:2px solid #397754;border-radius:14px;background:#e9f4e9;box-shadow:0 0 0 3px #39775420;padding:0 12px 8px;scroll-padding-top:42px}
 .a1-reading-scroll.is-pinned .a1-reading-hint{display:block;position:sticky;top:0;z-index:1;margin:0 -12px;padding:9px 12px;background:#28533b;color:#fff;font-size:.78rem;font-weight:650;line-height:1.5}
 .a1-reading-scroll.is-pinned .a1-reading-questions>.text-source{display:none}
-.a1-reading-scroll.is-pinned .a1-reading-questions>.question{min-height:calc(var(--reading-question-height,220px) - 48px);scroll-snap-align:start}
+.a1-reading-scroll.is-pinned .a1-reading-questions>.question{min-height:0;height:auto;margin:0;padding:12px 0}
 .a1-reading-scroll.is-pinned .a1-reading-questions .option{background:#fff;border-color:#a9c5ae}
 .a1-reading-scroll.is-pinned .a1-reading-questions .option:has(input:checked){background:#d5ead9;border-color:#397754}
 .a1-reading-scroll.is-pinned .a1-reading-questions:focus-visible{outline:2px solid #397754;outline-offset:2px}

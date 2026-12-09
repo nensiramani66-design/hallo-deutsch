@@ -192,6 +192,9 @@
       if(!layout.classList.contains('is-pinned'))return;
       const top=questions.getBoundingClientRect().top+hint.getBoundingClientRect().height+12;
       let i=0;items.forEach((item,j)=>{if(item.getBoundingClientRect().top<=top)i=j});
+      // Compact questions can share a viewport. At the end, the final source
+      // must still be reachable even when its question cannot align at the top.
+      if(questions.scrollTop>0&&questions.scrollHeight-questions.clientHeight-questions.scrollTop<=2)i=items.length-1;
       if(i!==active)show(i);
     }
     function sync(){
@@ -207,13 +210,14 @@
       const room=wide?vh-32:vh-max-40;
       const fits=room>=148&&(!wide||max<=vh-32);
       layout.classList.toggle('is-pinned',fits);
-      if(fits){fixed.style.minHeight=max+'px';layout.style.setProperty('--reading-question-height',Math.max(148,room)+'px');questions.tabIndex=0;}
+      if(fits){fixed.style.minHeight=max+'px';layout.style.setProperty('--reading-question-height',Math.min(wide?440:360,Math.max(148,room))+'px');questions.tabIndex=0;}
       else {fixed.style.minHeight='';questions.tabIndex=-1;}
       // Preserve the currently associated passage when the viewport changes.
       if(fits&&active>0){questions.scrollTop+=items[active].getBoundingClientRect().top-questions.getBoundingClientRect().top-hint.getBoundingClientRect().height-4;}
     }
     questions.addEventListener('scroll',()=>{if(frame)return;frame=requestAnimationFrame(()=>{frame=0;onScroll()})},{passive:true});
-    questions.addEventListener('focusin',event=>{if(!layout.classList.contains('is-pinned'))return;const item=event.target.closest('.question');const i=items.indexOf(item);if(i>=0&&i!==active){questions.scrollTop+=item.getBoundingClientRect().top-questions.getBoundingClientRect().top-hint.getBoundingClientRect().height-4;show(i)}});
+    questions.addEventListener('focusin',event=>{if(!layout.classList.contains('is-pinned'))return;const item=event.target.closest('.question');const i=items.indexOf(item);if(i>=0){const top=questions.getBoundingClientRect().top+hint.getBoundingClientRect().height;const box=item.getBoundingClientRect();if(box.top<top||box.bottom>questions.getBoundingClientRect().bottom)questions.scrollTop+=box.top-top-4;show(i)}});
+    questions.addEventListener('change',event=>{if(!layout.classList.contains('is-pinned'))return;const i=items.indexOf(event.target.closest('.question'));if(i>=0)show(i)});
     window.addEventListener('resize',sync);window.visualViewport?.addEventListener('resize',sync);
     readingPanels.push({sync});show(0);
   }
