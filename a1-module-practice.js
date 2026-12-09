@@ -69,6 +69,7 @@
   const content = $('#exam-content');
   let readingQuestions = [];
   const readingPanels=[];
+  let writingPanel=null;
   if (key === 'lesen') renderLesen(content);
   if (key === 'schreiben') renderSchreiben(content);
   if (key === 'sprechen') {
@@ -105,6 +106,7 @@
     bar.append(copy,clock);
     content.prepend(bar);
     if(key==='lesen') readingPanels.forEach(p=>p.sync());
+    if(key==='schreiben') writingPanel?.sync();
     deadline=Date.now()+timeRemaining*1000;
     updateClock();
     ticker = setInterval(() => {timeRemaining=Math.max(0,Math.ceil((deadline-Date.now())/1000)); updateClock(); if(timeRemaining===0){stopClock(); if(key==='lesen'){submitLesen(true);}else {const msg=one('p',{class:'notice'},'Practice time is over. You may still review your work.'); content.prepend(msg);}}},1000);
@@ -256,17 +258,54 @@
     panel.scrollIntoView({behavior:'smooth',block:'start'});
   }
 
+
+  // A1 Schreiben Teil 1 only. Move the original nodes, not copies, so
+  // input IDs, values, review, timer and keyboard navigation remain intact.
+  function setupWritingScroll(card,situation,sheet){
+    const layout=one('div',{class:'a1-writing-scroll'});
+    const panel=one('div',{class:'a1-writing-fields',role:'region','aria-label':'Scroll the form fields below',tabindex:'0'});
+    const hint=one('p',{class:'a1-writing-hint'},'Scroll the form fields below');
+    panel.append(hint,sheet);layout.append(situation,panel);card.append(layout);
+    let frame=0,lastWidth=0,lastHeight=0,lastSourceHeight=0;
+    function sync(){
+      if(content.hidden||!layout.isConnected||submitted)return;
+      const vw=window.innerWidth,vh=Math.floor(window.visualViewport?.height||window.innerHeight);
+      const measured=Math.ceil(situation.getBoundingClientRect().height);
+      if(vw===lastWidth&&vh===lastHeight&&measured===lastSourceHeight)return;
+      const before=layout.classList.contains('is-pinned'),wide=window.matchMedia('(min-width:900px)').matches;
+      layout.classList.add('is-pinned');
+      const sourceHeight=Math.ceil(situation.getBoundingClientRect().height);
+      const room=wide?vh-32:vh-sourceHeight-36;
+      const fits=room>=180&&(!wide||sourceHeight<=vh-32);
+      layout.classList.toggle('is-pinned',fits);
+      layout.style.setProperty('--writing-fields-height',Math.min(wide?520:360,Math.max(180,room))+'px');
+      panel.tabIndex=fits?0:-1;
+      lastWidth=vw;lastHeight=vh;lastSourceHeight=Math.ceil(situation.getBoundingClientRect().height);
+      // The software keyboard can reduce the visual viewport dramatically.
+      // Let the whole page scroll instead of clipping the passage or inputs.
+      const focused=document.activeElement;
+      if(before!==fits&&panel.contains(focused)&&focused.matches('input')){
+        requestAnimationFrame(()=>{if(document.activeElement!==focused)return;const r=focused.getBoundingClientRect(),v=window.visualViewport;const top=v?.offsetTop||0,bottom=top+(v?.height||window.innerHeight);if(r.top<top||r.bottom>bottom)focused.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'})});
+      }
+    }
+    function schedule(){if(frame)return;frame=requestAnimationFrame(()=>{frame=0;sync()})}
+    window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule);
+    const observer=typeof ResizeObserver==='function'?new ResizeObserver(schedule):null;observer?.observe(situation);
+    panel.addEventListener('focusin',event=>{if(!layout.classList.contains('is-pinned')||!event.target.matches('input'))return;const r=event.target.getBoundingClientRect(),p=panel.getBoundingClientRect();const top=p.top+hint.getBoundingClientRect().height+8;if(r.top<top)panel.scrollTop+=r.top-top;else if(r.bottom>p.bottom-8)panel.scrollTop+=r.bottom-p.bottom+8;});
+    return {sync};
+  }
+
   function renderSchreiben(){
     const first=section(1,'Teil 1 · Ein Formular ausfüllen','Lesen Sie die Situation. Tragen Sie die fünf fehlenden Informationen in das Formular ein.');
     first.append(one('span',{class:'task-points'},'5 points · 5 missing entries'));
-    appendSource(first,data.scenario,'Situation:');
+    const situation=appendSource(first,data.scenario,'Situation:');
     const sheet=one('div',{class:'mock-form'});sheet.append(one('span',{class:'mock-form-label'},'ANMELDUNG / FORMULAR'));
     const title=one('h3',{},data.form);sheet.append(title);
     const grid=one('div',{class:'form-grid'});
     data.fields.forEach(([label],i)=>{
       const field=one('label',{class:'field'});field.append(one('span',{},`${i+1}. ${label}`));
       field.append(one('input',{type:'text',autocomplete:'off',name:`form${i}`,placeholder:'Hier eintragen',id:`form${i}`}));grid.append(field);
-    });sheet.append(grid);first.append(sheet);
+    });sheet.append(grid);writingPanel=setupWritingScroll(first,situation,sheet);
     const second=section(2,'Teil 2 · Eine kurze Nachricht schreiben','Schreiben Sie circa 30 Wörter. Beantworten Sie alle drei Punkte. Beginnen Sie mit einer Anrede und enden Sie mit einem Gruß.');
     second.append(one('span',{class:'task-points'},'10 points · 3 content points + greeting and closing'));
     appendSource(second,data.task,'Schreibaufgabe:');

@@ -16,3 +16,22 @@
 .a1-reading-scroll.is-pinned .a1-reading-questions:focus-visible{outline:2px solid #397754;outline-offset:2px}
 @media(min-width:900px){.a1-reading-scroll.is-pinned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.a1-reading-scroll.is-pinned .a1-reading-source{font-size:1.05rem;line-height:1.65}}
 @media(max-width:480px){.part-card:has(.a1-reading-scroll){padding:12px}.a1-reading-scroll.is-pinned .a1-reading-passage{padding:10px}.a1-reading-scroll.is-pinned .a1-reading-questions{padding-inline:8px}.a1-reading-scroll.is-pinned .a1-reading-hint{margin-inline:-8px;padding-inline:8px}.a1-reading-scroll.is-pinned .question{padding:12px 0}}
+
+/* A1 Schreiben Teil 1: the complete situation stays above the independently
+   scrolling form. Scoped to this wrapper; no changes to Lesen or Teil 2. */
+html[data-exam-module="schreiben"] .a1-writing-scroll{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start;min-width:0;margin-top:12px}
+html[data-exam-module="schreiben"] .a1-writing-scroll>.text-source{margin:0;min-width:0;max-height:none;height:auto;overflow:visible}
+html[data-exam-module="schreiben"] .a1-writing-scroll .source-copy{max-height:none;overflow:visible;overflow-wrap:break-word}
+html[data-exam-module="schreiben"] .a1-writing-fields{min-width:0;min-height:0}
+html[data-exam-module="schreiben"] .a1-writing-hint{display:none}
+html[data-exam-module="schreiben"] .a1-writing-fields>.mock-form{margin:0}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .a1-writing-fields{max-height:var(--writing-fields-height,320px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#976328 #f8ebd4;border:2px solid #976328;border-radius:14px;background:#faf0df;box-shadow:0 0 0 3px #97632820;scroll-padding-top:42px}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .a1-writing-hint{display:block;position:sticky;top:0;z-index:2;margin:0;padding:9px 12px;background:#79501f;color:#fff;font-size:.78rem;font-weight:700;line-height:1.5}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .mock-form{border:0;border-radius:0;background:transparent;padding:12px;box-shadow:none}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .mock-form h3{margin:10px 0 12px}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .form-grid{gap:10px}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .mock-form .field{min-height:0;height:auto;margin:0;padding:10px;background:#fffdf9;border-color:#e1cba9}
+html[data-exam-module="schreiben"] .a1-writing-scroll .field input{font-size:max(16px,1rem)}
+html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .a1-writing-fields:focus-visible{outline:2px solid #976328;outline-offset:2px}
+@media(min-width:900px){html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}}
+@media(max-width:480px){html[data-exam-module="schreiben"] .part-card:has(.a1-writing-scroll){padding:12px}html[data-exam-module="schreiben"] .a1-writing-scroll>.text-source{padding:12px}html[data-exam-module="schreiben"] .a1-writing-scroll .source-heading{margin-bottom:6px}html[data-exam-module="schreiben"] .a1-writing-scroll .source-copy{line-height:1.55}html[data-exam-module="schreiben"] .a1-writing-scroll.is-pinned .mock-form{padding:10px}}
