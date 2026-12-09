@@ -56,9 +56,7 @@ html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice:focus-visib
 .a2-exam-page .reading-pilot{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0;scroll-margin-top:8px;align-items:start}
 .a2-exam-page .reading-pilot-passage{min-width:0;background:#fffdf6;border:1px solid #d5c9ab;border-radius:12px;padding:12px;align-self:start;overflow:visible}
 .a2-exam-page .reading-pilot-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#28533b;font-size:.88rem;margin-bottom:8px}
-.a2-exam-page .reading-pilot-toggle{min-height:44px;padding:6px 10px;border-color:#aac5b4;background:#edf5ed;color:#244d35;font-size:.78rem;font-weight:700}
 .a2-exam-page .reading-pilot .reading-card{max-height:none;height:auto;overflow:visible;display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;font-family:Georgia,serif;font-size:clamp(.875rem,3.8vw,1.05rem);line-height:1.5;white-space:pre-wrap;overflow-wrap:break-word}
-.a2-exam-page .reading-pilot-status{font-size:.8rem;margin:10px 0 0;color:#415b4a}
 .a2-exam-page .reading-pilot-questions{min-width:0;min-height:0}
 .a2-exam-page .reading-pilot.is-pinned .reading-pilot-questions{max-height:var(--reading-question-height,220px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#7da88b #eef5ed;border:1px solid #c5d8c6;border-radius:12px;padding:0 12px 8px;background:#fff}
 .a2-exam-page .reading-pilot-hint{margin:0;padding:8px 0;font-size:.78rem;font-weight:650;color:#315b43;border-bottom:1px solid #dce8dd}

@@ -92,32 +92,27 @@ function updateProgress(){saveSession();const s=current(),p=progress(s),a=docume
 
 /* Pilot: A2 Lesen, preparation 1, part 1 only. No exam data or scoring changes. */
 function isReadingPilot(s){return !!session&&!session.mock&&session.index===0&&s.kind==='read'&&s.part===0}
-let readingPilotCleanup=null,readingPilotPinned=true;
-const readingPilotLabels={en:['Reading passage','Scroll the questions below','Unpin passage','Pin passage','The screen is too short to pin the full passage. Normal scrolling is available.'],de:['Lesetext','Scrolle durch die Fragen','Text lösen','Text anheften','Der Bildschirm ist zu klein für den gesamten angehefteten Text. Normales Scrollen ist möglich.'],hi:['पठन पाठ','नीचे प्रश्न स्क्रॉल करें','पाठ अनपिन करें','पाठ पिन करें','पूरे पाठ को पिन करने के लिए स्क्रीन छोटी है। सामान्य स्क्रॉलिंग उपलब्ध है।'],gu:['વાંચનનો ફકરો','નીચે પ્રશ્નો સ્ક્રોલ કરો','ફકરો અનપિન કરો','ફકરો પિન કરો','આખો ફકરો પિન કરવા સ્ક્રીન નાની છે. સામાન્ય સ્ક્રોલિંગ ઉપલબ્ધ છે.']};
+let readingPilotCleanup=null;
+const readingPilotLabels={en:['Reading passage','Scroll the questions below'],de:['Lesetext','Scrolle durch die Fragen'],hi:['पठन पाठ','नीचे प्रश्न स्क्रॉल करें'],gu:['વાંચનનો ફકરો','નીચે પ્રશ્નો સ્ક્રોલ કરો']};
 function readingPilot(panel,part){
  const l=readingPilotLabels[lang]||readingPilotLabels.en,work=el('div',null,panel,'reading-pilot');
  const fixed=el('div',null,work,'reading-pilot-passage');
  const tools=el('div',null,fixed,'reading-pilot-toolbar');el('strong',l[0],tools);
- const toggle=btn('',tools,()=>{readingPilotPinned=!readingPilotPinned;sync();if(work.classList.contains('is-pinned'))work.scrollIntoView({block:'start',behavior:'instant'})},'reading-pilot-toggle');
  const passage=g('p',part.text,fixed,'text reading-card reading-'+part.format);
  const questions=el('div',null,work,'reading-pilot-questions');questions.setAttribute('role','region');questions.setAttribute('aria-label',l[1]);questions.tabIndex=0;
  const hint=el('p',l[1],questions,'reading-pilot-hint');
- const status=el('p','',fixed,'reading-pilot-status');status.setAttribute('role','status');status.hidden=true;
  function sync(){
   if(!work.isConnected)return;
   // Measure the full, naturally sized passage. Never constrain its own height.
   const wide=window.matchMedia('(min-width:900px)').matches;
   const viewport=Math.floor(window.visualViewport?.height||window.innerHeight);
-  work.classList.toggle('is-pinned',readingPilotPinned);
-  status.hidden=true;toggle.textContent=readingPilotPinned?l[2]:l[3];toggle.setAttribute('aria-pressed',String(readingPilotPinned));
+  work.classList.add('is-pinned');
   const passageHeight=Math.ceil(fixed.getBoundingClientRect().height);
   const available=wide?viewport-24:viewport-passageHeight-36;
   const fits=wide?passageHeight<=viewport-24:available>=148;
-  const active=readingPilotPinned&&fits;
+  const active=fits;
   work.classList.toggle('is-pinned',active);
   work.style.setProperty('--reading-question-height',Math.max(148,available)+'px');
-  toggle.textContent=active?l[2]:l[3];toggle.setAttribute('aria-pressed',String(active));toggle.disabled=readingPilotPinned&&!fits;
-  status.hidden=!(readingPilotPinned&&!fits);status.textContent=status.hidden?'':l[4];
   hint.hidden=!active;questions.tabIndex=active?0:-1;
  }
  window.addEventListener('resize',sync);window.visualViewport?.addEventListener('resize',sync);
