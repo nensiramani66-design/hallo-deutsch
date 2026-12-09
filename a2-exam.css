@@ -68,3 +68,35 @@ html body.a2-exam-page[data-view="selector"] .exam-grid .exam-choice:focus-visib
 .a2-exam-page .reading-pilot [hidden]{display:none!important}
 @media(min-width:900px){.a2-exam-page .reading-pilot.is-pinned{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.a2-exam-page .reading-pilot.is-pinned .reading-card{font-size:1.05rem;line-height:1.65}}
 @media(max-width:480px){.a2-exam-page .part-card:has(.reading-pilot){padding:12px}.a2-exam-page .reading-pilot-passage{padding:10px}.a2-exam-page .reading-pilot.is-pinned .reading-pilot-questions{padding-inline:8px}.a2-exam-page .reading-pilot-toolbar{gap:4px}.a2-exam-page .reading-pilot-questions .question{padding:12px 0}}
+
+/* Lesen preparation 1, part 1: clearly mark the entire question scroll area.
+   Keep the reading passage and scroll dimensions unchanged. */
+.a2-exam-page .reading-pilot .reading-pilot-questions{
+  border:2px solid #397754;
+  border-radius:14px;
+  background:#e9f4e9;
+  box-shadow:0 0 0 3px rgba(57,119,84,.12);
+  padding:0 12px 8px;
+}
+.a2-exam-page .reading-pilot .reading-pilot-questions .option{
+  background:#fff;
+  border-color:#a9c5ae;
+}
+.a2-exam-page .reading-pilot .reading-pilot-questions .option:has(input:checked){
+  background:#d5ead9;
+  border-color:#397754;
+}
+.a2-exam-page .reading-pilot.is-pinned .reading-pilot-hint{
+  position:sticky;
+  top:0;
+  z-index:1;
+  margin:0 -12px;
+  padding:9px 12px;
+  background:#28533b;
+  color:#fff;
+  border-bottom:1px solid #397754;
+}
+@media(max-width:480px){
+  .a2-exam-page .reading-pilot .reading-pilot-questions{padding-inline:8px}
+  .a2-exam-page .reading-pilot.is-pinned .reading-pilot-hint{margin-inline:-8px;padding-inline:8px}
+}
