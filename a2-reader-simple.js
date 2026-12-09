@@ -52,6 +52,7 @@ function renderReader(){
   const row=document.createElement("article");row.className="reader-row";
   row.append(makeCell("German",word.german,"de-DE"));
   row.append(makeCell("English",word.english,"en-US"));
+  if(word.contextExample){const eg=document.createElement('p');eg.className='a2-context-example';eg.lang='de';eg.translate=false;eg.textContent=word.contextExample;row.append(eg);}
   wordList.append(row);
  });
  updatePageLabels();
