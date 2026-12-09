@@ -100,3 +100,12 @@ body{background:radial-gradient(ellipse at 80% 0%,#dcebf7 0,transparent 35rem),#
 .chapter-dashboard .chapter .num{background:#eaf5ff;color:#173e59}
 .chapter-dashboard .grammar-illustration svg>circle,.mission-hero .grammar-illustration svg>circle{fill:var(--card-art-bg);opacity:.2}
 .mission-hero .eyebrow,.mission-hero h1,.mission-hero p,.mission-hero .lesson-mission strong,.mission-hero .grammar-illustration{color:var(--card-ink)}
+
+/* Compact chapter overview: grammar keywords replace decorative artwork.
+   Keep the existing ocean-blue gradient, with a readable inset on every shade. */
+.chapter-dashboard .chapter,.chapter-dashboard .chapter:hover{min-height:0;gap:10px;justify-content:flex-start}
+.chapter-dashboard .chapter-body{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;flex:1}
+.chapter-dashboard .chapter .grammar-cue{display:block;align-self:flex-end;margin-top:auto;max-width:100%;min-width:min(86px,100%);padding:9px 10px;border:1px solid #7299b7;border-radius:10px;background:#eaf5ff;color:#173e59;font-size:.86rem;font-weight:750;line-height:1.35;text-align:center;overflow-wrap:normal;word-break:normal;white-space:normal;box-shadow:0 2px 4px #173e5910}
+.chapter-dashboard .chapter .chapter-status{margin-top:0}
+@media(min-width:1051px){.chapter-dashboard .chapter .grammar-cue{font-size:.92rem;padding:10px 12px}}
+@media(max-width:720px){.chapter-dashboard .chapter,.chapter-dashboard .chapter:hover{gap:8px;min-height:0}.chapter-dashboard .chapter-body{gap:10px}.chapter-dashboard .chapter .grammar-cue{font-size:.82rem;padding:8px;min-width:min(78px,100%)}}
