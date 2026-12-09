@@ -1776,3 +1776,672 @@ window.HALLO_A2_GRAMMAR = [
     ]
   ]
 ];
+
+window.HALLO_A2_GRAMMAR.push(...[
+  [
+    "Infinitiv mit zu",
+    "Infinitive with zu",
+    "Infinitiv mit zu",
+    "zu के साथ Infinitiv",
+    "zu સાથે Infinitiv",
+    [
+      [
+        "Nach bestimmten Verben",
+        "After verbs such as versuchen, vergessen and hoffen, use zu with the infinitive when the understood subject is the same.",
+        "Nach Verben wie versuchen, vergessen und hoffen steht bei gleichem gedachtem Subjekt der Infinitiv mit zu.",
+        "versuchen, vergessen और hoffen के बाद समान कर्ता होने पर zu वाला Infinitiv आता है।",
+        "versuchen, vergessen અને hoffen પછી એક જ કર્તા હોય ત્યારે zu સાથે Infinitiv આવે છે.",
+        "Ich versuche, Deutsch zu lernen.",
+        "Ich versuche, Deutsch lernen.",
+        "Ich versuche, Deutsch zu lernen."
+      ],
+      [
+        "Trennbare Verben",
+        "Put zu between the separable prefix and the verb stem.",
+        "Bei trennbaren Verben steht zu zwischen Vorsilbe und Verbstamm.",
+        "अलग होने वाली क्रियाओं में zu उपसर्ग और मूल क्रिया के बीच आता है।",
+        "વિભાજ્ય ક્રિયાપદમાં zu ઉપસર્ગ અને મૂળ ક્રિયા વચ્ચે આવે છે.",
+        "Ich habe vor, früh aufzustehen.",
+        "Ich habe vor, früh zu aufstehen.",
+        "Ich habe vor, früh aufzustehen."
+      ],
+      [
+        "Modalverben",
+        "After modal verbs use a bare infinitive, without zu.",
+        "Nach Modalverben steht der Infinitiv ohne zu.",
+        "मोडल क्रिया के बाद Infinitiv बिना zu आता है।",
+        "મોડલ ક્રિયા પછી Infinitiv zu વગર આવે છે.",
+        "Ich muss heute arbeiten.",
+        "Ich muss heute zu arbeiten.",
+        "Ich muss heute arbeiten."
+      ]
+    ],
+    [
+      [
+        "Ich versuche, Deutsch ___.",
+        "zu lernen",
+        "lernen",
+        "lerne",
+        0
+      ],
+      [
+        "Sie hofft, bald eine Wohnung ___.",
+        "zu finden",
+        "findet",
+        "gefunden",
+        0
+      ],
+      [
+        "Er hat vergessen, die Tür ___.",
+        "zu schließen",
+        "schließt",
+        "geschlossen",
+        0
+      ],
+      [
+        "Ich habe vor, morgen früh ___.",
+        "aufzustehen",
+        "zu aufstehen",
+        "aufsteht",
+        1
+      ],
+      [
+        "Sie versucht, ihre Freundin ___.",
+        "anzurufen",
+        "zu anrufen",
+        "anruft",
+        1
+      ],
+      [
+        "Wir haben vergessen, das Licht ___.",
+        "auszumachen",
+        "zu ausmachen",
+        "ausmacht",
+        1
+      ],
+      [
+        "Ich kann heute nicht ___.",
+        "kommen",
+        "zu kommen",
+        "komme",
+        2
+      ],
+      [
+        "Du musst jetzt ___.",
+        "gehen",
+        "zu gehen",
+        "gehst",
+        2
+      ],
+      [
+        "Wir wollen morgen ___.",
+        "schwimmen",
+        "zu schwimmen",
+        "schwimmt",
+        2
+      ],
+      [
+        "Er hofft, pünktlich ___.",
+        "anzukommen",
+        "zu ankommen",
+        "ankommt",
+        1
+      ]
+    ]
+  ],
+  [
+    "Temporale Nebensätze",
+    "Time clauses",
+    "Temporale Nebensätze",
+    "समय वाले उपवाक्य",
+    "સમય દર્શાવતા ઉપવાક્ય",
+    [
+      [
+        "Einmal in der Vergangenheit",
+        "Use als for a single event or period in the past.",
+        "Für ein einmaliges Ereignis oder einen Zeitraum in der Vergangenheit benutzt man als.",
+        "अतीत की एक बार की घटना या अवधि के लिए als का प्रयोग करें।",
+        "ભૂતકાળની એક વખતની ઘટના અથવા સમયગાળા માટે als વાપરો.",
+        "Als ich klein war, wohnte ich in Bonn.",
+        "Wenn ich 2010 zum ersten Mal in Bonn war, regnete es.",
+        "Als ich 2010 zum ersten Mal in Bonn war, regnete es."
+      ],
+      [
+        "Wiederholung und Zukunft",
+        "Use wenn for repeated events and future conditions.",
+        "Für wiederholte Ereignisse und zukünftige Bedingungen benutzt man wenn.",
+        "बार-बार होने वाली घटनाओं और भविष्य की शर्त के लिए wenn प्रयोग करें।",
+        "વારંવાર થતી ઘટના અને ભવિષ્યની શરત માટે wenn વાપરો.",
+        "Immer wenn es regnete, blieb ich zu Hause.",
+        "Immer als es regnete, blieb ich zu Hause.",
+        "Immer wenn es regnete, blieb ich zu Hause."
+      ],
+      [
+        "Satzstellung",
+        "The finite verb goes to the end of the subordinate clause; if that clause comes first, the main verb follows the comma.",
+        "Das finite Verb steht am Ende des Nebensatzes; danach folgt bei vorangestelltem Nebensatz das Hauptsatzverb.",
+        "उपवाक्य में क्रिया अंत में आती है; पहले उपवाक्य हो तो मुख्य वाक्य की क्रिया अल्पविराम के बाद आती है।",
+        "ઉપવાક્યમાં ક્રિયા અંતે આવે છે; ઉપવાક્ય પહેલાં હોય તો મુખ્ય ક્રિયા અલ્પવિરામ પછી આવે છે.",
+        "Als ich ankam, war es dunkel.",
+        "Als ich kam an, es war dunkel.",
+        "Als ich ankam, war es dunkel."
+      ]
+    ],
+    [
+      [
+        "___ ich 2015 nach Bonn zog, kannte ich niemanden.",
+        "Als",
+        "Wenn",
+        "Ob",
+        0
+      ],
+      [
+        "___ ich gestern ankam, war es schon dunkel.",
+        "Als",
+        "Wenn",
+        "Dass",
+        0
+      ],
+      [
+        "___ ich als Kind in Berlin lebte, ging ich dort zur Schule.",
+        "Als",
+        "Ob",
+        "Dass",
+        0
+      ],
+      [
+        "Immer ___ ich frei habe, gehe ich spazieren.",
+        "wenn",
+        "als",
+        "ob",
+        1
+      ],
+      [
+        "___ du morgen Zeit hast, ruf mich an.",
+        "Wenn",
+        "Als",
+        "Dass",
+        1
+      ],
+      [
+        "Jedes Mal, ___ er uns besuchte, brachte er Kuchen mit.",
+        "wenn",
+        "als",
+        "ob",
+        1
+      ],
+      [
+        "Als ich nach Hause ___, war es spät.",
+        "kam",
+        "ich kam",
+        "gekommen",
+        2
+      ],
+      [
+        "Wenn es regnet, ___ ich zu Hause.",
+        "bleibe",
+        "ich bleibe",
+        "bleiben",
+        2
+      ],
+      [
+        "Als ich klein ___, spielte ich viel draußen.",
+        "war",
+        "bin",
+        "gewesen",
+        2
+      ],
+      [
+        "Wenn der Bus kommt, ___ wir ein.",
+        "steigen",
+        "wir steigen",
+        "gestiegen",
+        2
+      ]
+    ]
+  ],
+  [
+    "Relativsätze",
+    "Basic relative clauses",
+    "Relativsätze",
+    "संबंधवाचक उपवाक्य",
+    "સંબંધવાચક ઉપવાક્ય",
+    [
+      [
+        "Nominativ",
+        "The relative pronoun agrees in gender and number with its noun. Use nominative when it is the subject of the relative clause.",
+        "Das Relativpronomen richtet sich nach Genus und Numerus des Bezugswortes. Als Subjekt steht es im Nominativ.",
+        "संबंधवाचक सर्वनाम संज्ञा के लिंग और वचन से मेल खाता है; कर्ता होने पर Nominativ आता है।",
+        "સંબંધવાચક સર્વનામ સંજ્ઞાના લિંગ અને વચન મુજબ આવે છે; કર્તા હોય ત્યારે Nominativ આવે છે.",
+        "Das ist die Frau, die hier arbeitet.",
+        "Das ist die Frau, der hier arbeitet.",
+        "Das ist die Frau, die hier arbeitet."
+      ],
+      [
+        "Akkusativ",
+        "Use den, die, das, die when the relative pronoun is the direct object.",
+        "Als direktes Objekt stehen den, die, das, die im Akkusativ.",
+        "सीधे कर्म के लिए den, die, das, die प्रयोग करें।",
+        "સીધા કર્મ માટે den, die, das, die વાપરો.",
+        "Das ist der Film, den ich mag.",
+        "Das ist der Film, der ich mag.",
+        "Das ist der Film, den ich mag."
+      ],
+      [
+        "Verb am Ende",
+        "Separate a relative clause with commas and put its finite verb at the end.",
+        "Relativsätze werden durch Kommas abgetrennt; das finite Verb steht am Ende.",
+        "संबंधवाचक उपवाक्य को अल्पविराम से अलग करें; क्रिया अंत में आती है।",
+        "સંબંધવાચક ઉપવાક્યને અલ્પવિરામથી અલગ કરો; ક્રિયા અંતે આવે છે.",
+        "Ich kenne das Kind, das dort spielt.",
+        "Ich kenne das Kind, das spielt dort.",
+        "Ich kenne das Kind, das dort spielt."
+      ]
+    ],
+    [
+      [
+        "Das ist der Mann, ___ hier arbeitet.",
+        "der",
+        "den",
+        "das",
+        0
+      ],
+      [
+        "Ich kenne die Frau, ___ dort wohnt.",
+        "die",
+        "der",
+        "das",
+        0
+      ],
+      [
+        "Das ist das Kind, ___ dort spielt.",
+        "das",
+        "den",
+        "die",
+        0
+      ],
+      [
+        "Das sind die Leute, ___ hier wohnen.",
+        "die",
+        "das",
+        "der",
+        0
+      ],
+      [
+        "Das ist der Film, ___ ich sehe.",
+        "den",
+        "der",
+        "das",
+        1
+      ],
+      [
+        "Hier ist die Tasche, ___ ich gekauft habe.",
+        "die",
+        "den",
+        "der",
+        1
+      ],
+      [
+        "Das ist das Buch, ___ ich lese.",
+        "das",
+        "den",
+        "der",
+        1
+      ],
+      [
+        "Ich kenne den Mann, der hier ___.",
+        "arbeitet",
+        "arbeiten",
+        "gearbeitet",
+        2
+      ],
+      [
+        "Das ist die Frau, die morgen ___.",
+        "kommt",
+        "kommen",
+        "gekommen",
+        2
+      ],
+      [
+        "Hier ist der Bus, der gleich ___.",
+        "abfährt",
+        "fährt ab",
+        "abfahren",
+        2
+      ]
+    ]
+  ],
+  [
+    "Konzessive Nebensätze",
+    "Contrast clauses",
+    "Konzessive Nebensätze",
+    "विरोध दर्शाने वाले उपवाक्य",
+    "વિરોધ દર્શાવતા ઉપવાક્ય",
+    [
+      [
+        "Obwohl",
+        "Use obwohl to introduce a fact that contrasts with the result in the main clause.",
+        "Obwohl leitet einen Nebensatz ein, dessen Inhalt im Gegensatz zum Hauptsatz steht.",
+        "obwohl ऐसा तथ्य बताता है जो मुख्य वाक्य के परिणाम के विपरीत है।",
+        "obwohl મુખ્ય વાક્યના પરિણામથી વિરુદ્ધ હકીકત દર્શાવે છે.",
+        "Obwohl es regnet, gehe ich spazieren.",
+        "Obwohl es regnet, ich gehe spazieren.",
+        "Obwohl es regnet, gehe ich spazieren."
+      ],
+      [
+        "Verb am Ende",
+        "In an obwohl clause the finite verb stands at the end.",
+        "Im obwohl-Nebensatz steht das finite Verb am Ende.",
+        "obwohl वाले उपवाक्य में क्रिया अंत में आती है।",
+        "obwohl વાળા ઉપવાક્યમાં ક્રિયા અંતે આવે છે.",
+        "Ich gehe hinaus, obwohl es kalt ist.",
+        "Ich gehe hinaus, obwohl es ist kalt.",
+        "Ich gehe hinaus, obwohl es kalt ist."
+      ],
+      [
+        "Trotzdem",
+        "Trotzdem connects main clauses and is followed by the finite verb when it stands first.",
+        "Trotzdem verbindet Hauptsätze; an erster Stelle folgt das finite Verb.",
+        "trotzdem मुख्य वाक्यों को जोड़ता है; शुरुआत में इसके बाद क्रिया आती है।",
+        "trotzdem મુખ્ય વાક્યોને જોડે છે; શરૂઆતમાં તેના પછી ક્રિયા આવે છે.",
+        "Es regnet. Trotzdem gehe ich hinaus.",
+        "Es regnet. Trotzdem ich gehe hinaus.",
+        "Es regnet. Trotzdem gehe ich hinaus."
+      ]
+    ],
+    [
+      [
+        "___ es regnet, gehen wir spazieren. (Gegensatz)",
+        "Obwohl",
+        "Weil",
+        "Damit",
+        0
+      ],
+      [
+        "___ sie müde ist, arbeitet sie weiter. (Gegensatz)",
+        "Obwohl",
+        "Weil",
+        "Ob",
+        0
+      ],
+      [
+        "Er fährt Rad, ___ es kalt ist. (Gegensatz)",
+        "obwohl",
+        "weil",
+        "damit",
+        0
+      ],
+      [
+        "Ich komme, obwohl ich wenig Zeit ___.",
+        "habe",
+        "haben",
+        "gehabt",
+        1
+      ],
+      [
+        "Wir gehen raus, obwohl es ___.",
+        "schneit",
+        "schneien",
+        "geschneit",
+        1
+      ],
+      [
+        "Sie lernt, obwohl sie müde ___.",
+        "ist",
+        "sein",
+        "gewesen",
+        1
+      ],
+      [
+        "Es ist teuer. Trotzdem ___ ich es.",
+        "kaufe",
+        "ich kaufe",
+        "kaufen",
+        2
+      ],
+      [
+        "Er ist müde. Trotzdem ___ er mit.",
+        "kommt",
+        "er kommt",
+        "kommen",
+        2
+      ],
+      [
+        "Es regnet. Trotzdem ___ wir Fußball.",
+        "spielen",
+        "wir spielen",
+        "gespielt",
+        2
+      ],
+      [
+        "Obwohl es spät ist, ___ wir noch.",
+        "lernen",
+        "wir lernen",
+        "gelernt",
+        0
+      ]
+    ]
+  ],
+  [
+    "Indefinitpronomen",
+    "Indefinite pronouns",
+    "Indefinitpronomen",
+    "अनिश्चित सर्वनाम",
+    "અનિશ્ચિત સર્વનામ",
+    [
+      [
+        "Personen",
+        "Jemand means somebody; niemand means nobody.",
+        "Jemand bezeichnet eine unbestimmte Person; niemand bedeutet keine Person.",
+        "jemand का अर्थ कोई व्यक्ति और niemand का अर्थ कोई भी नहीं है।",
+        "jemand એટલે કોઈ વ્યક્તિ અને niemand એટલે કોઈ પણ વ્યક્તિ નહીં.",
+        "Jemand klingelt an der Tür.",
+        "Etwas klingelt an der Tür. (Eine Person)",
+        "Jemand klingelt an der Tür."
+      ],
+      [
+        "Sachen",
+        "Etwas means something; nichts means nothing.",
+        "Etwas bedeutet eine unbestimmte Sache; nichts bedeutet keine Sache.",
+        "etwas का अर्थ कुछ और nichts का अर्थ कुछ भी नहीं है।",
+        "etwas એટલે કંઈક અને nichts એટલે કંઈ પણ નહીં.",
+        "Ich möchte etwas essen.",
+        "Ich möchte jemand essen. (Eine Sache)",
+        "Ich möchte etwas essen."
+      ],
+      [
+        "Kasus",
+        "Jemand and niemand can take -en in the accusative and -em in the dative. Uninflected forms also occur.",
+        "Jemand und niemand können im Akkusativ -en und im Dativ -em haben. Auch endungslose Formen kommen vor.",
+        "jemand और niemand के Akkusativ में -en और Dativ में -em लग सकते हैं; बिना प्रत्यय के रूप भी मिलते हैं।",
+        "jemand અને niemand સાથે Akkusativ માં -en અને Dativ માં -em આવી શકે છે; અંત વગરના રૂપ પણ મળે છે.",
+        "Ich habe jemanden gesehen.",
+        "Ich habe jemandem gesehen.",
+        "Ich habe jemanden gesehen."
+      ]
+    ],
+    [
+      [
+        "___ hat angerufen, aber ich kenne die Person nicht.",
+        "Jemand",
+        "Etwas",
+        "Nichts",
+        0
+      ],
+      [
+        "___ ist da. Das Haus ist leer.",
+        "Niemand",
+        "Etwas",
+        "Jemand",
+        0
+      ],
+      [
+        "Ich suche ___, der mir hilft.",
+        "jemanden",
+        "etwas",
+        "nichts",
+        0
+      ],
+      [
+        "Ich möchte ___ trinken.",
+        "etwas",
+        "jemanden",
+        "niemanden",
+        1
+      ],
+      [
+        "Der Kühlschrank ist leer. Es gibt ___.",
+        "nichts",
+        "niemanden",
+        "jemanden",
+        1
+      ],
+      [
+        "Hast du ___ Interessantes gelesen?",
+        "etwas",
+        "jemanden",
+        "niemanden",
+        1
+      ],
+      [
+        "Ich habe ___ auf der Straße gesehen. (Person)",
+        "jemanden",
+        "jemandem",
+        "etwas",
+        2
+      ],
+      [
+        "Sie hilft ___. (Person im Dativ)",
+        "jemandem",
+        "jemanden",
+        "etwas",
+        2
+      ],
+      [
+        "Er kennt hier ___. (Keine Person)",
+        "niemanden",
+        "niemandem",
+        "nichts",
+        2
+      ],
+      [
+        "Wir haben ___ davon erzählt. (Person im Dativ)",
+        "jemandem",
+        "jemanden",
+        "etwas",
+        2
+      ]
+    ]
+  ],
+  [
+    "Pronominaladverbien",
+    "Prepositional adverbs",
+    "Pronominaladverbien",
+    "पूर्वसर्गीय क्रियाविशेषण",
+    "પૂર્વસર્ગીય ક્રિયાવિશેષણ",
+    [
+      [
+        "Fragen nach Sachen",
+        "For things or situations, form questions with wo + preposition; add r before a vowel.",
+        "Bei Sachen oder Situationen fragt man mit wo + Präposition; vor einem Vokal steht zusätzlich r.",
+        "वस्तु या स्थिति के प्रश्न में wo + पूर्वसर्ग; स्वर से पहले r जोड़ें।",
+        "વસ્તુ અથવા સ્થિતિ માટે wo + પૂર્વસર્ગ વાપરો; સ્વર પહેલાં r ઉમેરો.",
+        "Worauf wartest du?",
+        "Woauf wartest du?",
+        "Worauf wartest du?"
+      ],
+      [
+        "Antworten",
+        "Use da + preposition for things or situations already mentioned; add r before a vowel.",
+        "Für bereits genannte Sachen oder Situationen benutzt man da + Präposition; vor einem Vokal steht r.",
+        "पहले बताई गई वस्तु या स्थिति के लिए da + पूर्वसर्ग; स्वर से पहले r जोड़ें।",
+        "અગાઉ ઉલ્લેખિત વસ્તુ અથવા સ્થિતિ માટે da + પૂર્વસર્ગ; સ્વર પહેલાં r ઉમેરો.",
+        "Ich warte darauf.",
+        "Ich warte daauf.",
+        "Ich warte darauf."
+      ],
+      [
+        "Personen",
+        "For people, use the preposition with wen or wem in questions and a personal pronoun in answers.",
+        "Bei Personen fragt man mit Präposition + wen oder wem und antwortet mit Personalpronomen.",
+        "व्यक्तियों के लिए पूर्वसर्ग + wen या wem से प्रश्न करें और व्यक्तिगत सर्वनाम से उत्तर दें।",
+        "વ્યક્તિ માટે પૂર્વસર્ગ + wen અથવા wem થી પ્રશ્ન કરો અને વ્યક્તિગત સર્વનામથી જવાબ આપો.",
+        "Auf wen wartest du? Auf meine Schwester.",
+        "Worauf wartest du? Auf meine Schwester.",
+        "Auf wen wartest du? Auf meine Schwester."
+      ]
+    ],
+    [
+      [
+        "___ wartest du? Auf den Bus.",
+        "Worauf",
+        "Woauf",
+        "Womit",
+        0
+      ],
+      [
+        "___ denkst du? An die Prüfung.",
+        "Woran",
+        "Woan",
+        "Wofür",
+        0
+      ],
+      [
+        "___ fährst du? Mit dem Fahrrad.",
+        "Womit",
+        "Worauf",
+        "Woran",
+        0
+      ],
+      [
+        "Ich freue mich auf die Reise. Ich freue mich ___.",
+        "darauf",
+        "daauf",
+        "damit",
+        1
+      ],
+      [
+        "Ich denke an den Urlaub. Ich denke ___.",
+        "daran",
+        "daan",
+        "davon",
+        1
+      ],
+      [
+        "Ich fahre mit dem Rad. Ich fahre ___.",
+        "damit",
+        "darauf",
+        "daran",
+        1
+      ],
+      [
+        "___ wartest du? Auf meinen Bruder.",
+        "Auf wen",
+        "Auf wem",
+        "Mit wem",
+        2
+      ],
+      [
+        "___ sprichst du? Mit meiner Kollegin.",
+        "Mit wem",
+        "Mit wen",
+        "Auf wen",
+        2
+      ],
+      [
+        "Ich warte auf Anna. Ich warte auf ___.",
+        "sie",
+        "ihr",
+        "ihnen",
+        2
+      ],
+      [
+        "___ interessierst du dich? Für Musik.",
+        "Wofür",
+        "Womit",
+        "Worauf",
+        0
+      ]
+    ]
+  ]
+]);

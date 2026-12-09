@@ -109,3 +109,5 @@ body{background:radial-gradient(ellipse at 80% 0%,#dcebf7 0,transparent 35rem),#
 .chapter-dashboard .chapter .chapter-status{margin-top:0}
 @media(min-width:1051px){.chapter-dashboard .chapter .grammar-cue{font-size:.92rem;padding:10px 12px}}
 @media(max-width:720px){.chapter-dashboard .chapter,.chapter-dashboard .chapter:hover{gap:8px;min-height:0}.chapter-dashboard .chapter-body{gap:10px}.chapter-dashboard .chapter .grammar-cue{font-size:.82rem;padding:8px;min-width:min(78px,100%)}}
+
+.grammar-speak{margin-inline-start:.5rem;min-height:44px;min-width:44px;padding:6px 10px;vertical-align:middle}
