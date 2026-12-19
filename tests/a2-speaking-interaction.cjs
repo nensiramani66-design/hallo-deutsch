@@ -48,8 +48,10 @@ const engine=window.A2Speaking,D=window.HALLO_A2_EXAM;
  root.find('a2-speak-stop').onclick();assert.equal(recorder.state,'inactive');assert.ok(!ctrl.isBusy());assert.ok(!input.readOnly);assert.ok(!submit.disabled);assert.ok(root.tags('audio').length);
  input.value=input.value.replace('Wo Sie wohnen','Wo wohnen Sie');input.oninput();submit.onclick();
  assert.equal(stage.completed[0],true);assert.ok(!review.hidden);assert.ok(review.textContent.includes('Example A2 answer'));assert.ok(review.textContent.includes('Wo wohnen Sie?'));assert.equal(review.find('a2-speak-example').open,false);assert.equal(review.find('a2-speak-example').tags('summary')[0].textContent,'See example answer →');
+ const oldDisclosure=review.find('a2-speak-example');oldDisclosure.open=true;oldDisclosure.ontoggle();
  input.value+=' Noch eine Frage?';input.oninput();assert.ok(!stage.completed[0]);assert.ok(review.hidden);
- submit.onclick();assert.ok(stage.completed[0]);
+ oldDisclosure.ontoggle(); // deferred browser event from a detached disclosure
+ submit.onclick();assert.ok(stage.completed[0]);assert.equal(review.find('a2-speak-example').open,false);
  const timedRoot=new Element('ROOT');ctrl.mount(timedRoot,stage,1,{timed:true});const timedInput=timedRoot.find('a2-speak-transcript');timedInput.value='Ich stehe morgens um sieben Uhr auf.';timedInput.oninput();timedRoot.find('a2-speak-submit-button').onclick();assert.ok(stage.completed[1]);assert.ok(timedRoot.find('a2-speak-review').hidden);
  stage.transcripts[2]='Wollen wir am Samstag um 16 Uhr mit dem Bus zum See fahren?';
  ctrl.finalize(stage,false);assert.equal(Object.values(stage.completed).filter(Boolean).length,3);assert.equal(stage.speakingFrozen,true);

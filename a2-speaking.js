@@ -561,12 +561,13 @@
     }
     function reviewPanel(parent,stage,part,{results=false,timed=false}={}){
       const node=make('section',null,parent,'a2-speak-review');
-      let exampleOpen=false;
+      let exampleOpen=false,shownText=null;
       const render=()=>{
         node.replaceChildren();ensure(stage);
         const txt=stage.submittedTexts[part]||'',review=stage.speakingReviews[part],pending=recordState(stage,part),task=getTask(stage.item,part);
-        if(!results&&(timed||!stage.completed[part]||!review)){node.hidden=true;exampleOpen=false;return}
+        if(!results&&(timed||!stage.completed[part]||!review)){node.hidden=true;exampleOpen=false;shownText=null;return}
         node.hidden=false;
+        if(shownText!==txt){exampleOpen=false;shownText=txt}
         const r=review||localReview(txt,task),title=make('div',null,node,'a2-speak-review-heading');
         make('h3',tr('review'),title);make('span',tr(r.source==='ai'?'ai':'local'),title,'a2-speak-mode');
         const verdicts={
@@ -616,7 +617,8 @@
         // Original example is deliberately concealed until the learner opens
         // this accessible disclosure; it is never an invented learner correction.
         const example=make('details',null,actions,'a2-speak-example');example.open=exampleOpen;
-        example.ontoggle=()=>{exampleOpen=example.open};
+        // Ignore deferred toggle events from disclosures removed by editing or resubmitting.
+        example.ontoggle=()=>{if(example.isConnected&&!node.hidden&&((results)||stage.completed[part]))exampleOpen=example.open};
         make('summary',tr('seeExample'),example);
         const model=make('div',null,example,'a2-speak-model');
         make('h4',tr('model'),model);german('p',task.model,model,'a2-speak-text');make('p',tr('modelNote'),model,'a2-speak-muted');
