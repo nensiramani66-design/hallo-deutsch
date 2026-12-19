@@ -31,17 +31,37 @@ for(const set of (width===1440?Array.from({length:10},(_,i)=>i+1):[1])){
   await page.locator('.workspace-hero button.primary').click();
   assert.equal(await page.locator('.part-nav button').count(),3);
   assert.equal(await page.locator('.a2-speak-mic').count(),1);
+  if(set===1){
+    // Simulate a pending microphone permission request without accessing a
+    // real device. A student cannot leave the recording part mid-capture.
+    await page.evaluate(()=>{navigator.mediaDevices.getUserMedia=()=>new Promise(()=>{})});
+    await page.locator('.a2-speak-controls .a2-speak-small').click();
+    assert.ok(await page.locator('.a2-speak-stop').isEnabled());
+    await page.locator('.part-nav button').nth(1).click();
+    assert.equal(await page.locator('#a2-speaking-transcript-0').count(),1);
+    await page.locator('#lang').selectOption('de');
+    assert.equal(await page.locator('#lang').inputValue(),'en');
+    await page.locator('.a2-speak-stop').click();
+    assert.ok(await page.locator('.a2-speak-stop').isDisabled());
+  }
   for(let part=0;part<3;part++){
     await page.locator('.part-nav button').nth(part).click();
     const input=page.locator('.a2-speak-transcript'),review=page.locator('.a2-speak-review');
     assert.equal(await review.isVisible(),false);
     assert.equal(await page.locator('.a2-speak-example').count(),0);
     const task=await page.evaluate(([i,p])=>window.A2Speaking.getTask(window.HALLO_A2_EXAM.speaking[i-1],p),[set,part]);
-    if(part===0){
-      const wrong=set===1?'hallo was machen so seien sie für Fragen super dann Wohnort Beruf Familie Vollzeit ist fest der nicht was was':task.criteria.map(c=>c.label).join(' ');
+    {
+      const wrong=part===0&&set===1?'hallo was machen so seien sie für Fragen super dann Wohnort Beruf Familie Vollzeit ist fest der nicht was was':task.criteria.map(c=>c.label).join(' ');
       await input.fill(wrong);await page.locator('.a2-speak-submit-button').click();
       assert.match(await review.locator('.a2-speak-outcome').innerText(),/Task not demonstrated/);
       assert.equal(await review.locator('.a2-speak-task-row.verified').count(),0);
+      if(part>0){
+        const points=review.locator('.a2-speak-point-review');
+        assert.equal(await points.evaluate(el=>el.open),false);
+        await points.locator('summary').click();
+        assert.equal(await points.locator('.a2-speak-task-row').count(),4);
+        assert.equal(await points.locator('.a2-speak-task-row.verified').count(),0);
+      }
       assert.equal(await review.locator('.a2-speak-model').isVisible(),false);
       await review.locator('.a2-speak-example summary').click();assert.ok(await review.locator('.a2-speak-model').isVisible());
       assert.equal(await review.locator('.a2-speak-model .a2-speak-text').innerText(),task.model);
@@ -49,6 +69,7 @@ for(const set of (width===1440?Array.from({length:10},(_,i)=>i+1):[1])){
     await input.fill(task.model);assert.equal(await review.isVisible(),false);
     await page.locator('.a2-speak-submit-button').click();
     assert.match(await review.locator('.a2-speak-outcome').innerText(),/Recognized valid practice answer/);
+    if(part>0){assert.equal(await review.locator('.a2-speak-point-review').evaluate(el=>el.open),false);assert.equal(await review.locator('.a2-speak-point-review .a2-speak-task-row').count(),4);}
     assert.equal(await review.locator('.a2-speak-model').isVisible(),false);
     assert.equal(await review.getByText('Suggested corrected version',{exact:true}).count(),0);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Speaking UI exceeds viewport '+width);
