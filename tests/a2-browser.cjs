@@ -22,4 +22,39 @@ await go('a2-exam-preparation.html?mode=guide');assert.equal(await page.locator(
 await go('a2-exam-preparation.html?mode=read');await page.locator('.exam-choice').first().click();await page.waitForSelector('.reading-pilot');assert.equal(await page.locator('.reading-pilot-questions input:checked').count(),1);
 await go('a2-exam-preparation.html?mode=home');await go('a2-exam-preparation.html?mode=read&set=1');await page.waitForSelector('.reading-pilot');assert.equal(await page.locator('.reading-pilot-questions input:checked').count(),1);
 await page.evaluate(()=>localStorage.removeItem('hallo-a2-exam-session-v4'));await go('a2-exam-preparation.html?mode=read&set=2');await page.locator('.workspace-hero button.primary').click();assert.equal(await page.locator('.reading-pilot').count(),1);
+// Speaking: deliberately invalid transcripts must not be accepted just because they contain topic words.
+for(const set of (width===1440?Array.from({length:10},(_,i)=>i+1):[1])){
+  await page.evaluate(()=>localStorage.removeItem('hallo-a2-exam-session-v4'));
+  await go('a2-exam-preparation.html?mode=speaking&set='+set);
+  // Deterministically validate the no-AI fallback on every device.
+  await page.evaluate(()=>Object.defineProperty(window,'LanguageModel',{value:undefined,configurable:true}));
+  await page.locator('.workspace-hero button.primary').click();
+  assert.equal(await page.locator('.part-nav button').count(),3);
+  assert.equal(await page.locator('.a2-speak-mic').count(),1);
+  for(let part=0;part<3;part++){
+    await page.locator('.part-nav button').nth(part).click();
+    const input=page.locator('.a2-speak-transcript'),review=page.locator('.a2-speak-review');
+    assert.equal(await review.isVisible(),false);
+    assert.equal(await page.locator('.a2-speak-example').count(),0);
+    const task=await page.evaluate(([i,p])=>window.A2Speaking.getTask(window.HALLO_A2_EXAM.speaking[i-1],p),[set,part]);
+    if(part===0){
+      const wrong=set===1?'hallo was machen so seien sie für Fragen super dann Wohnort Beruf Familie Vollzeit ist fest der nicht was was':task.criteria.map(c=>c.label).join(' ');
+      await input.fill(wrong);await page.locator('.a2-speak-submit-button').click();
+      assert.match(await review.locator('.a2-speak-outcome').innerText(),/Task not demonstrated/);
+      assert.equal(await review.locator('.a2-speak-task-row.verified').count(),0);
+      assert.equal(await review.locator('.a2-speak-model').isVisible(),false);
+      await review.locator('.a2-speak-example summary').click();assert.ok(await review.locator('.a2-speak-model').isVisible());
+      assert.equal(await review.locator('.a2-speak-model .a2-speak-text').innerText(),task.model);
+    }
+    await input.fill(task.model);assert.equal(await review.isVisible(),false);
+    await page.locator('.a2-speak-submit-button').click();
+    assert.match(await review.locator('.a2-speak-outcome').innerText(),/Recognized valid practice answer/);
+    assert.equal(await review.locator('.a2-speak-model').isVisible(),false);
+    assert.equal(await review.getByText('Suggested corrected version',{exact:true}).count(),0);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Speaking UI exceeds viewport '+width);
+  }
+  await page.locator('#app .actions button').last().click();
+  await page.waitForSelector('.a2-speak-result-part');assert.equal(await page.locator('.a2-speak-result-part').count(),3);
+  assert.equal(await page.locator('.a2-speak-result-part .a2-speak-example[open]').count(),0);
+}
 assert.deepEqual(errors,[],width+'px browser errors');await page.close()}console.log('Browser smoke checks completed: '+visits+' page visits. Microphone and physical-device audio require separate testing.')}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

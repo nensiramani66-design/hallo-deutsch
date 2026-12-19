@@ -40,16 +40,32 @@
 .a2-exam-page .a2-speak-review[hidden]{display:none!important}
 .a2-exam-page .a2-speak-review h4{font-size:1rem;line-height:1.4;margin:16px 0 9px;color:#3a2c50}
 .a2-exam-page .a2-speak-feedback-copy{margin:13px 0;line-height:1.65;overflow-wrap:anywhere}
-.a2-exam-page .a2-speak-verdict{background:#eee7f6;border-radius:10px;font-weight:700;padding:10px 12px;color:#463162}
-.a2-exam-page .a2-speak-coverage{padding:13px;border:1px solid #ddd4eb;border-radius:12px;background:#f8f5fb}
-.a2-exam-page .a2-speak-coverage ul{padding:0;margin:10px 0 0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.a2-exam-page .a2-speak-coverage li{min-width:0;padding:10px;border-radius:8px;background:#fff;border:1px solid #e0d8ed;display:flex;gap:5px;flex-direction:column;overflow-wrap:anywhere}
-.a2-exam-page .a2-speak-coverage li small{font-weight:650;color:#876228}
-.a2-exam-page .a2-speak-coverage li.is-found small{color:#24613b}
-.a2-exam-page .a2-speak-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
-.a2-exam-page .a2-speak-answer,.a2-exam-page .a2-speak-model{min-width:0;background:#f7f5fa;border:1px solid #ddd5e7;padding:15px;border-radius:12px}
-.a2-exam-page .a2-speak-answer h4,.a2-exam-page .a2-speak-model h4{margin-top:0}
-.a2-exam-page .a2-speak-corrected{background:#f1f8f2;border-color:#cddfd0}
+/* Results distinguish verified questions, uncertain evidence and missing task actions. */
+.a2-exam-page .a2-speak-outcome{border:1px solid #d5ccdf;border-left:4px solid #76638e;background:#f8f5fb;border-radius:10px;padding:13px 15px;margin:14px 0 12px;color:#33274b}
+.a2-exam-page .a2-speak-outcome strong{display:block;font-size:1.04rem;line-height:1.35}
+.a2-exam-page .a2-speak-outcome p{margin:5px 0 0;line-height:1.55;font-size:.95rem;overflow-wrap:anywhere}
+.a2-exam-page .a2-speak-outcome.attention{border-color:#e6c6c7;border-left-color:#a03943;background:#fff3f2;color:#772b34}
+.a2-exam-page .a2-speak-outcome.review{border-color:#e9d8b8;border-left-color:#9c6a22;background:#fff9ed;color:#6b461c}
+.a2-exam-page .a2-speak-outcome.success{border-color:#cce0d4;border-left-color:#3a8052;background:#f1f8f3;color:#23543a}
+.a2-exam-page .a2-speak-task-review{list-style:none;padding:0;margin:12px 0;border:1px solid #ded5e8;border-radius:10px;overflow:hidden}
+.a2-exam-page .a2-speak-task-row{padding:10px 12px;min-width:0;background:#fff;border-bottom:1px solid #e8e1ee}
+.a2-exam-page .a2-speak-task-row:last-child{border-bottom:0}
+.a2-exam-page .a2-speak-task-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.a2-exam-page .a2-speak-task-line strong{font-size:.94rem;color:#3b2b61;overflow-wrap:anywhere}
+.a2-exam-page .a2-speak-task-status{font-size:.78rem;font-weight:700;line-height:1.35;padding:3px 7px;border-radius:5px;background:#f2eff4;color:#65586e;overflow-wrap:anywhere}
+.a2-exam-page .a2-speak-task-row.verified .a2-speak-task-status{color:#24613b;background:#e6f3e8}
+.a2-exam-page .a2-speak-task-row.review .a2-speak-task-status{color:#865c1e;background:#fff2d6}
+.a2-exam-page .a2-speak-task-row .a2-speak-evidence{font-size:.95rem;margin:5px 0 0;color:#34284b;white-space:pre-wrap;overflow-wrap:anywhere}
+.a2-exam-page .a2-speak-check-detail{font-size:.83rem;color:#5d5568;margin:3px 0 0;overflow-wrap:anywhere}
+.a2-exam-page .a2-speak-review-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:15px 0 0}
+.a2-exam-page .a2-speak-example{width:100%;min-width:0;margin:0}
+.a2-exam-page .a2-speak-example summary,.a2-exam-page .a2-speak-transcript-disclosure summary{cursor:pointer;color:#543a76;font-size:.94rem;font-weight:750;text-decoration:underline;text-underline-offset:3px;line-height:1.5;padding:7px 0;min-height:44px;display:list-item}
+.a2-exam-page .a2-speak-example summary:focus-visible,.a2-exam-page .a2-speak-transcript-disclosure summary:focus-visible{outline:2px solid #604780;outline-offset:3px;border-radius:3px}
+.a2-exam-page .a2-speak-example .a2-speak-model{min-width:0;padding:15px;border-radius:12px;margin-top:3px}
+.a2-exam-page .a2-speak-transcript-disclosure{margin:10px 0;padding:6px 10px;border:1px solid #ddd5e7;border-radius:9px}
+.a2-exam-page .a2-speak-transcript-disclosure .a2-speak-text{padding:6px 0 12px}
+.a2-exam-page .a2-speak-question-guide{font-size:.88rem;color:#493861;background:#f2edf8;border-radius:8px;padding:8px 11px;margin:8px 0;line-height:1.5}
+.a2-exam-page .a2-speak-method{margin-top:12px}
 .a2-exam-page .a2-speak-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;margin:0;color:#2d2839}
 .a2-exam-page .a2-speak-errors{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .a2-exam-page .a2-speak-errors li{background:#fbf8f7;border:1px solid #eadbd7;border-radius:10px;padding:11px;overflow-wrap:anywhere}
@@ -57,7 +73,7 @@
 .a2-exam-page .a2-speak-before{color:#a03943;text-decoration:line-through}
 .a2-exam-page .a2-speak-after{color:#23613f}
 .a2-exam-page .a2-speak-errors li p{margin:5px 0 0;font-size:.88rem;line-height:1.5}
-.a2-exam-page .a2-speak-model{margin-top:15px;background:#f0ebf9;border-color:#d5c6e7}
+.a2-exam-page .a2-speak-model{margin-top:15px;background:#f0ebf9;border:1px solid #d5c6e7;border-radius:12px;padding:15px}.a2-exam-page .a2-speak-model h4{margin-top:0}
 .a2-exam-page .a2-speak-ai-status{border-radius:8px;padding:10px 12px;background:#f1ebf8;color:#4c356f;font-weight:650}
 .a2-exam-page .a2-speak-small{font-size:.87rem}
 .a2-exam-page .a2-speak-result-part{padding:16px 0;border-top:1px solid #ddd4e8}
@@ -65,11 +81,9 @@
 .a2-exam-page .a2-speak-result-part>p{margin-top:0}
 @media(max-width:600px){
  .a2-exam-page .a2-speak-controls .a2-speak-mic{flex-basis:100%}
- .a2-exam-page .a2-speak-comparison{grid-template-columns:1fr}
  .a2-exam-page .a2-speak-submit-button{flex-basis:100%}
  .a2-exam-page .a2-speaking-task .labels{gap:8px}
  .a2-exam-page .a2-speaking-task .labels .label{padding:10px;font-size:.95rem;min-height:53px}
  .a2-exam-page .a2-speak-studio,.a2-exam-page .a2-speak-review{padding:12px}
- .a2-exam-page .a2-speak-coverage li{padding:8px}
 }
-@media(max-width:360px){.a2-exam-page .a2-speak-controls .a2-speak-small,.a2-exam-page .a2-speak-controls .a2-speak-stop{flex-basis:100%}.a2-exam-page .a2-speak-coverage ul{grid-template-columns:1fr}}
+@media(max-width:360px){.a2-exam-page .a2-speak-controls .a2-speak-small,.a2-exam-page .a2-speak-controls .a2-speak-stop{flex-basis:100%}.a2-exam-page .a2-speak-task-line{align-items:flex-start}}

@@ -18,3 +18,6 @@ assert.equal(objectiveQuestions,600);assert.equal(w.HALLO_A2_EXAM.writing.length
 for(const q of [...w.HALLO_A2_EXAM.writing,...w.HALLO_A2_EXAM.mockWriting]){const n=q.model.trim().split(/\s+/).length;assert.ok(n>=q.min&&n<=q.max)}
 const home=read('index.html').match(/<section[^>]*id="a2"[\s\S]*?<\/section>/)[0];assert.equal((home.match(/class="a1-choice-card /g)||[]).length,6);
 console.log(JSON.stringify({html:html.length,js:js.length,verbs:161,grammar:160,vocabulary,games,images,objectiveQuestions,writing:30,speakingSets:15},null,2));
+// Speaking review regressions: task fulfilment, examples, recording and saved sessions.
+require('./a2-speaking-review.cjs');
+require('./a2-speaking-interaction.cjs');
