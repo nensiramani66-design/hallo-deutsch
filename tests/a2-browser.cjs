@@ -19,8 +19,8 @@ await go('a2-exam-preparation.html');assert.equal(await page.locator('.hub-modul
 for(const [mode,count] of [['listen',10],['read',10],['writing',10],['speaking',10],['mock',5]]){await go('a2-exam-preparation.html?mode='+mode);assert.equal(await page.locator('.exam-choice').count(),count);assert.equal(await page.locator('.reading-pilot').count(),0);}
 await go('a2-exam-preparation.html?mode=landing');assert.equal(await page.locator('.landing-hero').count(),1);
 await go('a2-exam-preparation.html?mode=guide');assert.equal(await page.locator('.skill-guide').count(),4);
-await go('a2-exam-preparation.html?mode=read');await page.locator('.exam-choice').first().click();await page.waitForSelector('.reading-pilot');assert.equal(await page.locator('.reading-pilot-questions input:checked').count(),1);
-await go('a2-exam-preparation.html?mode=home');await go('a2-exam-preparation.html?mode=read&set=1');await page.waitForSelector('.reading-pilot');assert.equal(await page.locator('.reading-pilot-questions input:checked').count(),1);
+await go('a2-exam-preparation.html?mode=read');await page.locator('.exam-choice').first().click();assert.equal(await page.locator('.reading-pilot').count(),0);await page.locator('.workspace-hero button.primary').click();await page.waitForSelector('.reading-pilot');assert.equal(await page.locator('.reading-pilot-questions input:checked').count(),0);assert.match(await page.locator('#answer-progress').innerText(),/^0 \/ 20/);
+await go('a2-exam-preparation.html?mode=home');await go('a2-exam-preparation.html?mode=read&set=1');assert.equal(await page.locator('.reading-pilot').count(),0);await page.locator('.workspace-hero button.primary').click();await page.waitForSelector('.reading-pilot');assert.equal(await page.locator('.reading-pilot-questions input:checked').count(),0);
 await page.evaluate(()=>localStorage.removeItem('hallo-a2-exam-session-v4'));await go('a2-exam-preparation.html?mode=read&set=2');await page.locator('.workspace-hero button.primary').click();assert.equal(await page.locator('.reading-pilot').count(),1);
 // Speaking: deliberately invalid transcripts must not be accepted just because they contain topic words.
 for(const set of (width===1440?Array.from({length:10},(_,i)=>i+1):[1])){
@@ -78,4 +78,68 @@ for(const set of (width===1440?Array.from({length:10},(_,i)=>i+1):[1])){
   await page.waitForSelector('.a2-speak-result-part');assert.equal(await page.locator('.a2-speak-result-part').count(),3);
   assert.equal(await page.locator('.a2-speak-result-part .a2-speak-example[open]').count(),0);
 }
+// A2 exam attempts are ephemeral. Cover all forty module sets and five
+// full mocks on desktop, plus each module on phone and tablet.
+const urlFor=(kind,set)=>'a2-exam-preparation.html?mode='+kind+'&set='+set;
+const key='hallo-a2-exam-session-v4';
+const introStart=page.locator('.workspace-hero button.primary');
+const partCard=page.locator('.part-card');
+const assertIntro=async()=>{assert.equal(await partCard.count(),0);assert.ok(await introStart.isVisible());assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null)};
+const assertFresh=async(kind)=>{
+  assert.match(await page.locator('#answer-progress').innerText(),/^0 \/ (20|2|3)\b/,kind+' starts empty');
+  assert.equal(await page.locator('.part-nav button[aria-current="true"]').innerText(),'Part 1');
+  assert.equal(await partCard.locator('input:checked').count(),0);
+  assert.ok(await partCard.locator('select').evaluateAll(els=>els.every(el=>el.value==='')));
+  assert.ok(await partCard.locator('textarea').evaluateAll(els=>els.every(el=>el.value==='')));
+  assert.equal(await page.locator('.a2-speak-review:not([hidden]),.a2-speak-draft.is-submitted,.a2-speak-playback audio').count(),0);
+  assert.equal(await page.locator('#timer').count(),kind==='mock'?1:0);
+  assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null);
+};
+const fillOne=async(kind)=>{
+  if(kind==='writing'){await page.locator('#response').fill('Dies ist ein Testantworttext.')}
+  else if(kind==='speaking'){
+    await page.locator('.a2-speak-transcript').fill('Wo wohnen Sie?');
+    await page.locator('.a2-speak-submit-button').click();
+    assert.ok(await page.locator('.a2-speak-draft.is-submitted').isVisible());
+  }else{
+    const radio=partCard.locator('.question input[type=radio]').first();
+    if(await radio.count())await radio.check();
+    else await partCard.locator('.question select').first().selectOption({index:1});
+  }
+  assert.match(await page.locator('#answer-progress').innerText(),/^1 \/ (20|2|3)\b/);
+  assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null);
+};
+// Reproduce the user's old saved speaking response from the previous release.
+await go(urlFor('speaking',1));
+await page.evaluate(k=>{const item=window.HALLO_A2_EXAM.speaking[0];localStorage.setItem(k,JSON.stringify({view:'speaking',session:{mock:false,index:0,stage:0,stages:[{kind:'speaking',part:0,item,answers:{},transcripts:{0:'old saved answer'},completed:{0:true},submittedTexts:{0:'old saved answer'}}],finished:false,deadline:null}}))},key);
+await page.reload();await assertIntro();await introStart.click();await assertFresh('speaking');
+// Reload, Back, Forward and restoration from a browser-cached page all
+// return to a brand-new intro, never an old result or live timer.
+await fillOne('speaking');await page.reload();await assertIntro();await introStart.click();await assertFresh('speaking');
+await fillOne('speaking');await page.goBack();await assertIntro();await page.goForward();await assertIntro();await introStart.click();await assertFresh('speaking');
+await fillOne('speaking');await page.evaluate(()=>{window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true}));window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true}))});await assertIntro();await introStart.click();await assertFresh('speaking');
+await fillOne('speaking');await go('index.html#a2');await page.goBack();await assertIntro();await introStart.click();await assertFresh('speaking');
+let freshCount=0;
+for(const [kind,total] of [['read',10],['listen',10],['writing',10],['speaking',10],['mock',5]]){
+  for(let set=1;set<=(width===1440?total:1);set++){
+    await go(urlFor(kind,set));await assertIntro();
+    if(kind!=='mock')await page.locator('.exam-info input[type=checkbox]').check();
+    await introStart.click();assert.equal(await page.locator('#timer').count(),1);
+    // Timed speaking stores the answer in this attempt but does not display a review.
+    await fillOne(kind);
+    // In-session navigation does NOT discard the current answers.
+    await page.locator('.part-nav button').nth(1).click();await page.locator('.part-nav button').first().click();
+    assert.match(await page.locator('#answer-progress').innerText(),/^1 \/ (20|2|3)\b/);
+    if(kind==='mock'){
+      await page.locator('#app .actions button').last().click();
+      assert.equal(await page.locator('.part-type').innerText(),'Fünf kurze Ansagen oder Nachrichten');
+    }
+    await page.getByRole('button',{name:'← All modules',exact:true}).click();
+    await page.waitForSelector('.hub-module-grid');assert.equal(await partCard.count(),0);
+    await go(urlFor(kind,set));await assertIntro();
+    if(kind!=='mock')assert.equal(await page.locator('.exam-info input[type=checkbox]').isChecked(),false);
+    await introStart.click();await assertFresh(kind);freshCount++;
+  }
+}
+console.log(width+'px: '+freshCount+' A2 exam sets confirmed fresh after exit; legacy data, reload, history navigation and cached-page return checked.');
 assert.deepEqual(errors,[],width+'px browser errors');await page.close()}console.log('Browser smoke checks completed: '+visits+' page visits. Microphone and physical-device audio require separate testing.')}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
