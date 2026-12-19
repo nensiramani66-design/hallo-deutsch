@@ -101,25 +101,35 @@ function readingPilot(panel,part){
  const passage=g('p',part.text,fixed,'text reading-card reading-'+part.format);
  const questions=el('div',null,work,'reading-pilot-questions');questions.setAttribute('role','region');questions.setAttribute('aria-label',l[1]);questions.tabIndex=0;
  const hint=el('p',l[1],questions,'reading-pilot-hint');
+ // Keep the passage in normal flow and scroll only the question pane.
+ // Match the A1 height caps; on small screens with a long passage, keep
+ // the questions scrollable below it rather than hiding or clipping text.
+ work.classList.add('is-pinned');
+ let frame=0;
  function sync(){
+  frame=0;
   if(!work.isConnected)return;
-  // Measure the full, naturally sized passage. Never constrain its own height.
   const wide=window.matchMedia('(min-width:900px)').matches;
   const viewport=Math.floor(window.visualViewport?.height||window.innerHeight);
-  work.classList.add('is-pinned');
   const passageHeight=Math.ceil(fixed.getBoundingClientRect().height);
-  const available=wide?viewport-24:viewport-passageHeight-36;
-  const fits=wide?passageHeight<=viewport-24:available>=148;
-  const active=fits;
-  work.classList.toggle('is-pinned',active);
-  work.style.setProperty('--reading-question-height',Math.max(148,available)+'px');
-  hint.hidden=!active;questions.tabIndex=active?0:-1;
+  const room=wide?viewport-32:viewport-passageHeight-40;
+  const cap=wide?440:360;
+  const usable=room>=148?room:viewport-32;
+  work.style.setProperty('--reading-question-height',Math.min(cap,Math.max(148,usable))+'px');
  }
- window.addEventListener('resize',sync);window.visualViewport?.addEventListener('resize',sync);
- const observer=typeof ResizeObserver==='function'?new ResizeObserver(sync):null;observer?.observe(work);observer?.observe(passage);
- readingPilotCleanup=()=>{observer?.disconnect();window.removeEventListener('resize',sync);window.visualViewport?.removeEventListener('resize',sync)};
- // Questions are appended by the unchanged question renderer before the first measurement.
- requestAnimationFrame(sync);
+ function schedule(){if(!frame)frame=requestAnimationFrame(sync)}
+ window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule);
+ const observer=typeof ResizeObserver==='function'?new ResizeObserver(schedule):null;observer?.observe(fixed);
+ questions.addEventListener('focusin',event=>{
+  if(!event.target.matches('input,select'))return;
+  const target=event.target.getBoundingClientRect(),box=questions.getBoundingClientRect();
+  const top=box.top+hint.getBoundingClientRect().height+8;
+  if(target.top<top)questions.scrollTop+=target.top-top;
+  else if(target.bottom>box.bottom-8)questions.scrollTop+=target.bottom-box.bottom+8;
+ });
+ readingPilotCleanup=()=>{observer?.disconnect();if(frame)cancelAnimationFrame(frame);window.removeEventListener('resize',schedule);window.visualViewport?.removeEventListener('resize',schedule)};
+ // Questions are appended by the unchanged question renderer before measurement.
+ schedule();
  return questions;
 }
 
